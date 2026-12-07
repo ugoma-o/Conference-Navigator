@@ -11459,11 +11459,11 @@ window.RISE_DATA = {
     }
   ],
   "monitorStatus": {
-    "lastCheckedAt": "2026-11-30T21:26:04.521969+00:00",
-    "sourcesAttempted": 416,
-    "sourcesReachable": 343,
-    "proposalsFound": 28,
+    "lastCheckedAt": "2026-12-07T21:53:39.085019+00:00",
+    "sourcesAttempted": 414,
+    "sourcesReachable": 339,
+    "proposalsFound": 31,
     "publishedChanges": 0,
-    "conflictsHeld": 13
+    "conflictsHeld": 12
   }
 };
