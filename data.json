@@ -11563,11 +11563,11 @@
     }
   ],
   "monitorStatus": {
-    "lastCheckedAt": "2026-12-07T21:53:39.085019+00:00",
-    "sourcesAttempted": 414,
-    "sourcesReachable": 339,
-    "proposalsFound": 31,
+    "lastCheckedAt": "2026-12-09T23:33:34.592615+00:00",
+    "sourcesAttempted": 416,
+    "sourcesReachable": 342,
+    "proposalsFound": 12,
     "publishedChanges": 0,
-    "conflictsHeld": 12
+    "conflictsHeld": 15
   }
 }
