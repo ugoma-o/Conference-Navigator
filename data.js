@@ -1,6 +1,6 @@
 /* Curated snapshot — verify dates against society sources. */
 window.RISE_DATA = {
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-09",
   "conferences": [
     {
       "id": "aaaa27",
@@ -143,7 +143,7 @@ window.RISE_DATA = {
       "end": "2027-05-16",
       "city": "San Diego, CA",
       "open": "2026-08-10",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-04",
       "deadlineTime": "11:59 PM ET",
       "limit": 3300,
       "limitType": "characters_with_spaces",
@@ -162,7 +162,16 @@ window.RISE_DATA = {
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "Regular abstract submission site closes December 4, 2026 at 11:59 PM EST.",
+          "confidence": "direct_official_edition_statement"
+        }
+      }
     },
     {
       "id": "aacr27",
@@ -1427,9 +1436,9 @@ window.RISE_DATA = {
       "name": "ACG Annual Scientific Meeting 2027",
       "society": "American College of Gastroenterology",
       "specialty": "Gastroenterology",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
+      "start": "2027-10-22",
+      "end": "2027-10-27",
+      "city": "San Antonio, TX",
       "open": null,
       "deadline": null,
       "deadlineTime": null,
@@ -1443,15 +1452,32 @@ window.RISE_DATA = {
       ],
       "url": "https://acgmeetings.gi.org/abstracts-closed/",
       "guideline": null,
-      "evidence": "unannounced",
-      "note": "The official ACG 2026 submission portal expressly states the ACG 2027 submission period will OPEN SPRING 2027 and CLOSE EARLY JUNE 2027. Exact dates are not published. The March 2–June 1 calendar on the ACG abstract page is for 2026, not 2027; do not copy it.",
-      "flag": "unannounced",
+      "evidence": "official",
+      "note": "2027 meeting October 22–27, San Antonio. Abstract submission expected spring 2027 through early June; exact opening and closing dates not yet verified.",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "additionalSources": [
-        "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=STDAYIWX"
-      ]
+        "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=STDAYIWX",
+        "https://gi.org/education/educational-resources/"
+      ],
+      "fieldSources": {
+        "start": {
+          "url": "https://gi.org/education/educational-resources/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "ACG 2027 Annual Scientific Meeting and Postgraduate Course: October 22–27, 2027.",
+          "confidence": "direct_official_edition_statement"
+        },
+        "end": {
+          "url": "https://gi.org/education/educational-resources/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "ACG 2027 Annual Scientific Meeting and Postgraduate Course: October 22–27, 2027.",
+          "confidence": "direct_official_edition_statement"
+        }
+      }
     },
     {
       "id": "acgme-conclave28",
@@ -3993,8 +4019,8 @@ window.RISE_DATA = {
       "end": "2027-06-14",
       "city": "Helsinki, Finland",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-01-11",
+      "deadlineTime": "23:59 CET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -4003,9 +4029,9 @@ window.RISE_DATA = {
         "Scientific program / submission categories to confirm"
       ],
       "url": "https://eaaci.org/events_congress/eaaci-congress-2027/",
-      "guideline": null,
+      "guideline": "https://eaaci.org/events_congress/eaaci-congress-2027/abstracts-scholarships/abstract-submission/",
       "evidence": "official",
-      "note": "2027 meeting dates confirmed by the organizing society. Regular abstract submission eligibility/deadline must be checked on the official page; other proposal deadlines are not automatically abstract deadlines.",
+      "note": "Regular abstract submission deadline January 11, 2027, 23:59 CET. Exact opening day not verified.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4020,6 +4046,13 @@ window.RISE_DATA = {
           "url": "https://eaaci.org/events_congress/eaaci-congress-2027/",
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
+        },
+        "deadline": {
+          "url": "https://eaaci.org/events_congress/eaaci-congress-2027/abstracts-scholarships/abstract-submission/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "Abstract Submission: DEADLINE: MONDAY 11 JANUARY 2027 at 23:59 CET.",
+          "confidence": "direct_official_edition_statement"
         }
       }
     },
@@ -4139,18 +4172,18 @@ window.RISE_DATA = {
       "start": "2027-06-10",
       "end": "2027-06-13",
       "city": "To be announced",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2027-01-01",
+      "deadline": "2027-03-01",
+      "deadlineTime": "23:59 CET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
       "url": "https://ehaweb.org/connect-network/future-congresses",
-      "guideline": null,
+      "guideline": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-abstract-submission",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "Regular 2027 abstract window January 1–March 1, 2027; separate late-breaking dates excluded.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4167,8 +4200,25 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "open": {
+          "url": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-details-and-deadlines",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "January 1, 2027: Abstract submission opens. March 1, 2027 (23:59 CET): Deadline for abstract submission.",
+          "confidence": "direct_official_edition_statement"
+        },
+        "deadline": {
+          "url": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-details-and-deadlines",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "January 1, 2027: Abstract submission opens. March 1, 2027 (23:59 CET): Deadline for abstract submission.",
+          "confidence": "direct_official_edition_statement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://ehaweb.org/connect-network/eha2027-congress/eha2027-details-and-deadlines"
+      ]
     },
     {
       "id": "endo27",
@@ -4370,8 +4420,8 @@ window.RISE_DATA = {
       "end": "2027-09-14",
       "city": "Milan, Italy",
       "open": "2026-12-01",
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-02-04",
+      "deadlineTime": "23:59 CET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -4382,7 +4432,7 @@ window.RISE_DATA = {
       "url": "https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/",
       "guideline": null,
       "evidence": "official",
-      "note": "ERS Congress 2027 regular abstracts open December 1, 2026; the official 2027 regular abstract deadline is not yet announced. The submission table currently shown on the official ERS page ('First round abstracts' December 1, 2025–February 12, 2026, extended) belongs to ERS Congress 2026, not 2027. Do not carry dates forward. Regular abstracts only; separate late-breaking and RCT windows excluded.",
+      "note": "Regular first-round ERS Congress 2027 abstracts: December 1, 2026–February 4, 2027. Separate late-breaking and RCT windows excluded.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4402,6 +4452,13 @@ window.RISE_DATA = {
           "url": "https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/",
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
+        },
+        "deadline": {
+          "url": "https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "First-round abstracts: 1 December 2026 – 4 February 2027, 23:59 CET.",
+          "confidence": "direct_official_edition_statement"
         }
       }
     },
@@ -4858,8 +4915,8 @@ window.RISE_DATA = {
       "start": "2027-04-09",
       "end": "2027-04-11",
       "city": "Orlando, FL",
-      "open": null,
-      "deadline": null,
+      "open": "2026-11-06",
+      "deadline": "2027-01-11",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -4869,9 +4926,9 @@ window.RISE_DATA = {
         "Family medicine CME / scholarly submissions to confirm"
       ],
       "url": "https://www.fafp.org/education-and-events",
-      "guideline": null,
+      "guideline": "https://www.fafp.org/abstract-submission",
       "evidence": "official",
-      "note": "Florida regional meeting. Caribe Royale Orlando; submission track and dates not announced.",
+      "note": "Florida regional meeting. Spring Forum regular abstract window November 6, 2026–January 11, 2027. January 15 is abstract review, not deadline.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -4893,6 +4950,20 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+        },
+        "open": {
+          "url": "https://www.fafp.org/abstract-submission",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "November 6, 2026: Abstract Submission Site Opens. January 11, 2027: Abstract Submission Deadline.",
+          "confidence": "direct_official_edition_statement"
+        },
+        "deadline": {
+          "url": "https://www.fafp.org/abstract-submission",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "November 6, 2026: Abstract Submission Site Opens. January 11, 2027: Abstract Submission Deadline.",
+          "confidence": "direct_official_edition_statement"
         }
       }
     },
@@ -4991,8 +5062,8 @@ window.RISE_DATA = {
       "end": "2026-12-13",
       "city": "Palm Beach, FL",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2026-09-15",
+      "deadlineTime": "Midnight (organizer lists EST)",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -5001,9 +5072,9 @@ window.RISE_DATA = {
         "Plastic surgery research and clinical education (submission rules to verify)"
       ],
       "url": "https://www.fsps.org/meetings/",
-      "guideline": null,
+      "guideline": "https://www.fsps.org/meetings/abstract-submission/",
       "evidence": "official",
-      "note": "Florida regional meeting. The Breakers, Palm Beach; official page confirms 2026 event.",
+      "note": "Florida regional resident abstract submission deadline September 15, 2026. Meeting December 10–13, 2026.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -5025,6 +5096,13 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+        },
+        "deadline": {
+          "url": "https://www.fsps.org/meetings/abstract-submission/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "The deadline to submit your abstract is September 15, 2026 at Midnight EST.",
+          "confidence": "direct_official_edition_statement"
         }
       }
     },
@@ -5891,7 +5969,7 @@ window.RISE_DATA = {
       "start": "2027-06-11",
       "end": "2027-06-13",
       "city": "Palm Beach, FL",
-      "open": null,
+      "open": "2026-10-02",
       "deadline": "2027-02-26",
       "deadlineTime": null,
       "limit": null,
@@ -5905,7 +5983,7 @@ window.RISE_DATA = {
       "url": "https://fsahq.org/2027-annual-meeting/",
       "guideline": null,
       "evidence": "official",
-      "note": "Florida regional meeting. Abstract call listed as October 2026 on one organizer page and November 2026 on another. Exact submission opening/day and deadline unconfirmed. FSA 2027 organizer timeline specifies Call for Abstracts October 2026 (month only, exact day unannounced) and deadline February 26, 2027. Call for Topics September–October 2026 is a separate category.",
+      "note": "Florida regional meeting. October 2, 2026 opening; final February 26, 2027 deadline. January 6 is optional early submission.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -5928,22 +6006,21 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         },
-        "openMonth": {
-          "url": "https://fsahq.org/2027-annual-meeting/",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE direct manual inspection of official 2027 meeting timeline",
-          "source_quote": "Call for Abstracts: October 2026; Call for Abstracts Deadline: February 26, 2027.",
-          "confidence": "official_month_only"
-        },
         "deadline": {
           "url": "https://fsahq.org/2027-annual-meeting/",
           "checked_at": "2026-11-02",
           "verified_by": "RISE direct manual inspection of official 2027 meeting timeline",
           "source_quote": "Call for Abstracts: October 2026; Call for Abstracts Deadline: February 26, 2027.",
           "confidence": "direct_official_edition_statement"
+        },
+        "open": {
+          "url": "https://fsahq.org/2027-annual-meeting/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "Call for Abstracts open: October 2, 2026. Final Call for Abstracts Deadline: February 26, 2027.",
+          "confidence": "direct_official_edition_statement"
         }
-      },
-      "openMonth": "2026-10"
+      }
     },
     {
       "id": "gsa27",
@@ -7685,17 +7762,20 @@ window.RISE_DATA = {
       "end": "2027-05-05",
       "city": "Chicago, IL",
       "open": null,
-      "deadline": null,
+      "deadline": "2027-01-04",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
-      "types": [],
+      "types": [
+        "Trainee completed research posters",
+        "Trainee works-in-progress research posters"
+      ],
       "url": "https://stfm.org/conferences/annual/overview/",
       "guideline": "https://www.stfm.org/annualcfp",
       "evidence": "official",
-      "note": "The 2027 STFM Annual Spring Conference general presentation/session proposal call closed September 4, 2026. This is NOT the separate Fellow/Resident/Student completed or work-in-progress research poster call, which the official organizer states will open later in 2026. Its abstract/poster deadline remains unannounced; do not label September 4 as the research poster deadline.",
+      "note": "2027 fellow/resident/student completed or works-in-progress research poster call closes January 4, 2027. The general session proposal call is separate. Exact research poster opening date not verified.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7712,6 +7792,13 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "deadline": {
+          "url": "https://www.stfm.org/annualcfp",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "Fellow, Resident, and Student Completed or Works-in-Progress Research Posters: January 4, 2027.",
+          "confidence": "direct_official_edition_statement"
         }
       }
     },
@@ -8489,12 +8576,12 @@ window.RISE_DATA = {
       "society": "American Association of Clinical Endocrinology",
       "amount": "Up to $1,000 (2 domestic awards)",
       "category": "Travel award",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-04",
       "opens": "2026-08-10",
       "eligibility": "Up to two domestic residents/fellows receive travel awards based on the scientific merit of accepted AACE 2027 abstracts; not a separate standalone grant application.",
       "url": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
       "conferenceId": "aace27",
-      "note": "Awarded through regular conference abstract review. Regular abstracts due December 1, 2026; this is not a separate travel-grant application deadline.",
+      "note": "Awarded through regular abstract review; regular abstracts closed December 4, 2026. This is not a separate application deadline.",
       "flag": null,
       "specialties": [
         "Endocrinology"
@@ -8502,10 +8589,18 @@ window.RISE_DATA = {
       "scope": "conference",
       "open": "2026-08-10",
       "deadlineLabel": "Regular abstract submission deadline",
-      "lastVerified": "2026-10-12",
+      "lastVerified": "2026-12-09",
       "verificationSource": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
       "verificationNote": "2027 award amount, eligibility, and regular abstract window confirmed from AACE organizer.",
-      "fieldSources": {}
+      "fieldSources": {
+        "deadline": {
+          "url": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "Regular abstract submission site closes December 4, 2026 at 11:59 PM EST.",
+          "confidence": "direct_official_edition_statement"
+        }
+      }
     },
     {
       "id": "aacr-global27",
@@ -8548,7 +8643,7 @@ window.RISE_DATA = {
       "society": "American Association for Cancer Research",
       "amount": "Meeting attendance support",
       "category": "Travel award",
-      "deadline": "2026-11-10",
+      "deadline": "2026-11-18",
       "opens": "2026-09-28",
       "open": "2026-09-28",
       "eligibility": "AACR Associate Member trainees including eligible medical students, residents, clinical fellows, graduate students, and postdocs with a regular first-author AACR abstract.",
@@ -8566,16 +8661,21 @@ window.RISE_DATA = {
       "applicationProcess": "myAACR: submit abstract/control number, CV, personal statement, and lay summary; not late-breaking.",
       "deadlineLabel": "Award application deadline",
       "relatedConferenceId": null,
-      "lastVerified": "2026-10-24",
-      "verificationSource": "https://www.aacr.org/professionals/meetings/aacr-travel-grants/scholar-in-training-awards-annual-meeting/",
+      "lastVerified": "2026-12-09",
+      "verificationSource": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/",
       "verificationNote": "Official society award information reviewed; dates only shown when confirmed for stated cycle.",
       "fieldSources": {
         "deadline": {
-          "url": "https://www.aacr.org/professionals/meetings/aacr-travel-grants/scholar-in-training-awards-annual-meeting/",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official society website"
+          "url": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "November 18, 2026: Award Application Deadlines (Extended Deadline): AACR Scholar-in-Training Awards.",
+          "confidence": "direct_official_edition_statement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/"
+      ]
     },
     {
       "id": "aacr-wicr27",
@@ -8583,7 +8683,7 @@ window.RISE_DATA = {
       "society": "American Association for Cancer Research",
       "amount": "Meeting attendance support",
       "category": "Travel award",
-      "deadline": "2026-11-10",
+      "deadline": "2026-11-18",
       "opens": "2026-09-28",
       "open": "2026-09-28",
       "eligibility": "Women in Cancer Research member trainees including medical students, residents, fellows and postdocs who are first-author presenters of an AACR abstract.",
@@ -8601,16 +8701,21 @@ window.RISE_DATA = {
       "applicationProcess": "Apply via AACR and meet WICR membership and abstract criteria.",
       "deadlineLabel": "Award application deadline",
       "relatedConferenceId": null,
-      "lastVerified": "2026-10-24",
-      "verificationSource": "https://www.aacr.org/professionals/meetings/aacr-travel-grants/women-in-cancer-research-scholar-awards/",
+      "lastVerified": "2026-12-09",
+      "verificationSource": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/",
       "verificationNote": "Official society award information reviewed; dates only shown when confirmed for stated cycle.",
       "fieldSources": {
         "deadline": {
-          "url": "https://www.aacr.org/professionals/meetings/aacr-travel-grants/women-in-cancer-research-scholar-awards/",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official society website"
+          "url": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/",
+          "checked_at": "2026-12-09",
+          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "source_quote": "November 18, 2026: extended award application deadline for WICR Scholar Awards.",
+          "confidence": "direct_official_edition_statement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/"
+      ]
     },
     {
       "id": "aad-health-disparities",
