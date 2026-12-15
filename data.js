@@ -11564,10 +11564,10 @@ window.RISE_DATA = {
     }
   ],
   "monitorStatus": {
-    "lastCheckedAt": "2026-12-09T23:33:34.592615+00:00",
-    "sourcesAttempted": 416,
-    "sourcesReachable": 342,
-    "proposalsFound": 12,
+    "lastCheckedAt": "2026-12-15T05:05:53.358881+00:00",
+    "sourcesAttempted": 418,
+    "sourcesReachable": 341,
+    "proposalsFound": 10,
     "publishedChanges": 0,
     "conflictsHeld": 15
   }
