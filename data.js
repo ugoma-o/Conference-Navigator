@@ -1,6 +1,6 @@
 /* Curated snapshot — verify dates against society sources. */
 window.RISE_DATA = {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-21",
   "conferences": [
     {
       "id": "aaaa27",
@@ -3137,8 +3137,8 @@ window.RISE_DATA = {
       "name": "ASH Annual Meeting 2027",
       "society": "American Society of Hematology",
       "specialty": "Hematology & Oncology",
-      "start": null,
-      "end": null,
+      "start": "2027-12-04",
+      "end": "2027-12-07",
       "city": "To be announced",
       "open": null,
       "deadline": null,
@@ -3154,15 +3154,37 @@ window.RISE_DATA = {
       ],
       "url": "https://www.hematology.org/meetings/annual-meeting/abstracts",
       "guideline": null,
-      "evidence": "unannounced",
+      "evidence": "official",
       "note": "The official ASH annual-meeting website currently describes the December 12–15, 2026 edition. Meeting and abstract dates for ASH 2027 have not been verified; do not carry 2026 dates forward.",
-      "flag": "unannounced",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "additionalSources": [
         "https://www.hematology.org/meetings/annual-meeting"
-      ]
+      ],
+      "fieldSources": {
+        "end": {
+          "url": "https://www.hematology.org/meetings/annual-meeting",
+          "checked_at": "2026-12-21T18:04:44.381295+00:00",
+          "verified_by": "RISE conservative auto-publisher",
+          "source_quote": ". . Become an exhibitor at the 69th ASH Annual Meeting & Exposition in San Diego, California — or virtually — from December 4-7, 2027.",
+          "confidence": "explicit_statement",
+          "corroborating_sources": [
+            "https://www.hematology.org/meetings/annual-meeting"
+          ]
+        },
+        "start": {
+          "url": "https://www.hematology.org/meetings/annual-meeting",
+          "checked_at": "2026-12-21T18:04:44.381295+00:00",
+          "verified_by": "RISE conservative auto-publisher",
+          "source_quote": ". . Become an exhibitor at the 69th ASH Annual Meeting & Exposition in San Diego, California — or virtually — from December 4-7, 2027.",
+          "confidence": "explicit_statement",
+          "corroborating_sources": [
+            "https://www.hematology.org/meetings/annual-meeting"
+          ]
+        }
+      }
     },
     {
       "id": "asmmicrobe27",
@@ -11564,11 +11586,11 @@ window.RISE_DATA = {
     }
   ],
   "monitorStatus": {
-    "lastCheckedAt": "2026-12-15T05:05:53.358881+00:00",
+    "lastCheckedAt": "2026-12-21T17:55:32.775642+00:00",
     "sourcesAttempted": 418,
-    "sourcesReachable": 341,
+    "sourcesReachable": 335,
     "proposalsFound": 10,
-    "publishedChanges": 0,
+    "publishedChanges": 2,
     "conflictsHeld": 15
   }
 };
