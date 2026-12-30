@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Endocrinology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-idf27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Abstracts open · IDF World Diabetes Congress 2027
+DESCRIPTION:IDF World Diabetes Congress 2027\nAbstracts open · 2026-06-15\
+ nhttps://idf2027.org/
+URL:https://idf2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aace27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Abstracts open · AACE Annual Meeting 2027
+DESCRIPTION:AACE Annual Meeting 2027\nAbstracts open · 2026-08-10\nhttps:/
+ /pro.aace.com/events/2027/annual-meeting/call-for-abstracts
+URL:https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ada27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Abstracts open · ADA Scientific Sessions 2027
+DESCRIPTION:ADA Scientific Sessions 2027\nAbstracts open · 2026-09-28\nhtt
+ ps://professional.diabetes.org/scientific-sessions/abstracts/abstracts-faq
+URL:https://professional.diabetes.org/scientific-sessions/abstracts/abstrac
+ ts-faq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-idf27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Abstract deadline · IDF World Diabetes Congress 2027
+DESCRIPTION:IDF World Diabetes Congress 2027\nAbstract deadline · 2026-09-
+ 30\nCheck the organizer’s cutoff time.\nhttps://idf2027.org/
+URL:https://idf2027.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-endo27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Abstracts open · ENDO 2027
+DESCRIPTION:ENDO 2027\nAbstracts open · 2026-11-10\nhttps://endo2027.endoc
+ rine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJzdHJhY3QgSW5mb3JtYXRpb24
+URL:https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJ
+ zdHJhY3QgSW5mb3JtYXRpb24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aace27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Abstract deadline · AACE Annual Meeting 2027 · 11:59 PM ET
+DESCRIPTION:AACE Annual Meeting 2027\nAbstract deadline · 2026-12-04\nClos
+ ing time · 11:59 PM ET\nhttps://pro.aace.com/events/2027/annual-meeting/c
+ all-for-abstracts
+URL:https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ada27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Abstract deadline · ADA Scientific Sessions 2027 · 5:00 PM ET
+DESCRIPTION:ADA Scientific Sessions 2027\nAbstract deadline · 2027-01-05\n
+ Closing time · 5:00 PM ET\nhttps://professional.diabetes.org/scientific-s
+ essions/abstracts/abstracts-faq
+URL:https://professional.diabetes.org/scientific-sessions/abstracts/abstrac
+ ts-faq
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ADA Scientific Sessions 2027 · 5
+ :00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ADA Scientific Sessions 2027 · 5:00
+  PM ET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-endo27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Abstract deadline · ENDO 2027 · 1:00 PM ET
+DESCRIPTION:ENDO 2027\nAbstract deadline · 2027-01-14\nClosing time · 1:0
+ 0 PM ET\nhttps://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyN
+ TBAQWJzdHJhY3QgSW5mb3JtYXRpb24
+URL:https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJ
+ zdHJhY3QgSW5mb3JtYXRpb24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ENDO 2027 · 1:00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ENDO 2027 · 1:00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ENDO 2027 · 1:00 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

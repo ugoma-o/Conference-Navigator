@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Rheumatology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-eular27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Abstracts open · EULAR Congress 2027
+DESCRIPTION:EULAR Congress 2027\nAbstracts open · 2026-10-01\nhttps://cong
+ ress.eular.org/abstractgeneralinfo
+URL:https://congress.eular.org/abstractgeneralinfo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-eular27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Abstract deadline · EULAR Congress 2027 · 23:59 CET
+DESCRIPTION:EULAR Congress 2027\nAbstract deadline · 2027-01-15\nClosing t
+ ime · 23:59 CET\nhttps://congress.eular.org/abstractgeneralinfo
+URL:https://congress.eular.org/abstractgeneralinfo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · EULAR Congress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · EULAR Congress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · EULAR Congress 2027 · 23:59 CET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acr27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Abstracts open · ACR Convergence 2027
+DESCRIPTION:ACR Convergence 2027\nAbstracts open · 2027-02-15\nhttps://rhe
+ umatology.org/annual-meeting
+URL:https://rheumatology.org/annual-meeting
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · ACR Convergence 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acr27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Abstract deadline · ACR Convergence 2027
+DESCRIPTION:ACR Convergence 2027\nAbstract deadline · 2027-04-05\nCheck th
+ e organizer’s cutoff time.\nhttps://rheumatology.org/annual-meeting
+URL:https://rheumatology.org/annual-meeting
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ACR Convergence 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ACR Convergence 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ACR Convergence 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

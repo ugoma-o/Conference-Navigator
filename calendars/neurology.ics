@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Neurology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-actrims27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Abstracts open · ACTRIMS Forum 2027
+DESCRIPTION:ACTRIMS Forum 2027\nAbstracts open · 2026-08-03\nhttps://www.f
+ orum.actrims.org/submit
+URL:https://www.forum.actrims.org/submit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-isc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Abstract deadline · International Stroke Conference 2027 · 11:59 
+ PM CDT
+DESCRIPTION:International Stroke Conference 2027\nAbstract deadline · 2026
+ -08-18\nClosing time · 11:59 PM CDT\nhttps://professional.heart.org/en/me
+ etings/international-stroke-conference/submit-science
+URL:https://professional.heart.org/en/meetings/international-stroke-confere
+ nce/submit-science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aan27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Abstracts open · AAN Annual Meeting 2027
+DESCRIPTION:AAN Annual Meeting 2027\nAbstracts open · 2026-08-27\nhttps://
+ www.aan.com/events/annual-meeting/abstracts
+URL:https://www.aan.com/events/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asent27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Abstracts open · ASENT Annual Meeting 2027
+DESCRIPTION:ASENT Annual Meeting 2027\nAbstracts open · 2026-09-07\nhttps:
+ //www.asent.org/event-6830500
+URL:https://www.asent.org/event-6830500
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aan27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Abstract deadline · AAN Annual Meeting 2027 · 11:59 PM CT
+DESCRIPTION:AAN Annual Meeting 2027\nAbstract deadline · 2026-10-13\nClosi
+ ng time · 11:59 PM CT\nhttps://www.aan.com/events/annual-meeting/abstract
+ s
+URL:https://www.aan.com/events/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ean27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Abstracts open · EAN Congress 2027
+DESCRIPTION:EAN Congress 2027\nAbstracts open · 2026-10-29\nhttps://www.ea
+ n.org/congress2027/abstracts/public-submission-instructions
+URL:https://www.ean.org/congress2027/abstracts/public-submission-instructio
+ ns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-actrims27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Abstract deadline · ACTRIMS Forum 2027
+DESCRIPTION:ACTRIMS Forum 2027\nAbstract deadline · 2026-11-06\nCheck the 
+ organizer’s cutoff time.\nhttps://www.forum.actrims.org/submit
+URL:https://www.forum.actrims.org/submit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asent27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Abstract deadline · ASENT Annual Meeting 2027 · 11:59 PM ET
+DESCRIPTION:ASENT Annual Meeting 2027\nAbstract deadline · 2026-11-20\nClo
+ sing time · 11:59 PM ET\nhttps://www.asent.org/event-6830500
+URL:https://www.asent.org/event-6830500
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-neuro27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Abstract deadline · Florida Society of Neurology Annual Meeting 20
+ 27
+DESCRIPTION:Florida Society of Neurology Annual Meeting 2027\nAbstract dead
+ line · 2026-12-01\nCheck the organizer’s cutoff time.\nhttps://fsneuro.
+ org/abstract-submissions/
+URL:https://fsneuro.org/abstract-submissions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ahs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Abstracts open · 69th American Headache Society Annual Scientific 
+ Meeting
+DESCRIPTION:69th American Headache Society Annual Scientific Meeting\nAbstr
+ acts open · 2027-01-05\nhttps://americanheadachesociety.org/events/69th-a
+ nnual-scientific-meeting/abstracts
+URL:https://americanheadachesociety.org/events/69th-annual-scientific-meeti
+ ng/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · 69th American Headache Society Annual S
+ cientific Meeting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ean27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Abstract deadline · EAN Congress 2027 · 11:59 PM CET
+DESCRIPTION:EAN Congress 2027\nAbstract deadline · 2027-01-14\nClosing tim
+ e · 11:59 PM CET\nhttps://www.ean.org/congress2027/abstracts/public-submi
+ ssion-instructions
+URL:https://www.ean.org/congress2027/abstracts/public-submission-instructio
+ ns
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · EAN Congress 2027 · 11:59 PM CE
+ T
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · EAN Congress 2027 · 11:59 PM CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · EAN Congress 2027 · 11:59 PM CET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ahs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Abstract deadline · 69th American Headache Society Annual Scientif
+ ic Meeting
+DESCRIPTION:69th American Headache Society Annual Scientific Meeting\nAbstr
+ act deadline · 2027-02-15\nCheck the organizer’s cutoff time.\nhttps://
+ americanheadachesociety.org/events/69th-annual-scientific-meeting/abstract
+ s
+URL:https://americanheadachesociety.org/events/69th-annual-scientific-meeti
+ ng/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · 69th American Headache Society A
+ nnual Scientific Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · 69th American Headache Society An
+ nual Scientific Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · 69th American Headache Society Annua
+ l Scientific Meeting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-mds27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Abstract deadline · International Congress of Parkinson’s Diseas
+ e and Movement Disorders 2027
+DESCRIPTION:International Congress of Parkinson’s Disease and Movement Di
+ sorders 2027\nAbstract deadline · 2027-03-15\nCheck the organizer’s cut
+ off time.\nhttps://www.mdscongress.org/Abstracts/Submissions
+URL:https://www.mdscongress.org/Abstracts/Submissions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · International Congress of Parkin
+ son’s Disease and Movement Disorders 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · International Congress of Parkins
+ on’s Disease and Movement Disorders 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · International Congress of Parkinson
+ ’s Disease and Movement Disorders 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

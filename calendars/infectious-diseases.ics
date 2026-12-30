@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Infectious Diseases
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-croi27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Abstracts open · Conference on Retroviruses and Opportunistic Infe
+ ctions 2027
+DESCRIPTION:Conference on Retroviruses and Opportunistic Infections 2027\nA
+ bstracts open · 2026-08-27\nhttps://www.croiconference.org/about/croi-202
+ 7-preliminary-important-dates-and-deadlines/
+URL:https://www.croiconference.org/about/croi-2027-preliminary-important-da
+ tes-and-deadlines/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-croi27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Abstract deadline · Conference on Retroviruses and Opportunistic I
+ nfections 2027 · 5:00 PM PT
+DESCRIPTION:Conference on Retroviruses and Opportunistic Infections 2027\nA
+ bstract deadline · 2026-10-01\nClosing time · 5:00 PM PT\nhttps://www.cr
+ oiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines
+ /
+URL:https://www.croiconference.org/about/croi-2027-preliminary-important-da
+ tes-and-deadlines/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-shea27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Abstracts open · SHEA Spring Conference 2027
+DESCRIPTION:SHEA Spring Conference 2027\nAbstracts open · 2026-10-01\nhttp
+ s://sheaspring.org/about/faqs/
+URL:https://sheaspring.org/about/faqs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asmmicrobe27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Abstracts open · ASM Microbe 2027
+DESCRIPTION:ASM Microbe 2027\nAbstracts open · 2026-12-02\nhttps://asm.org
+ /events/asm-microbe/present
+URL:https://asm.org/events/asm-microbe/present
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-shea27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abstract deadline · SHEA Spring Conference 2027 · 11:59 PM EST
+DESCRIPTION:SHEA Spring Conference 2027\nAbstract deadline · 2027-01-04\nC
+ losing time · 11:59 PM EST\nhttps://sheaspring.org/attendees/abstracts/
+URL:https://sheaspring.org/attendees/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · SHEA Spring Conference 2027 · 11
+ :59 PM EST
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · SHEA Spring Conference 2027 · 11:59
+  PM EST
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asmmicrobe27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Abstract deadline · ASM Microbe 2027 · 2:00 PM ET
+DESCRIPTION:ASM Microbe 2027\nAbstract deadline · 2027-01-20\nClosing time
+  · 2:00 PM ET\nhttps://asm.org/events/asm-microbe/present
+URL:https://asm.org/events/asm-microbe/present
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ASM Microbe 2027 · 2:00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ASM Microbe 2027 · 2:00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ASM Microbe 2027 · 2:00 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

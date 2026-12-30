@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Pulmonary & Critical Care
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-sccm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Abstracts open · SCCM Critical Care Congress 2027
+DESCRIPTION:SCCM Critical Care Congress 2027\nAbstracts open · 2026-06-01\
+ nhttps://www.sccm.org/annual-congress/abstracts-and-case-reports
+URL:https://www.sccm.org/annual-congress/abstracts-and-case-reports
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sccm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:Abstract deadline · SCCM Critical Care Congress 2027 · 11:59 p.m.
+  CT
+DESCRIPTION:SCCM Critical Care Congress 2027\nAbstract deadline · 2026-09-
+ 03\nClosing time · 11:59 p.m. CT\nhttps://www.sccm.org/annual-congress/ab
+ stracts-and-case-reports
+URL:https://www.sccm.org/annual-congress/abstracts-and-case-reports
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ats27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Abstract deadline · ATS International Conference 2027 · 5:00 PM E
+ T
+DESCRIPTION:ATS International Conference 2027\nAbstract deadline · 2026-11
+ -04\nClosing time · 5:00 PM ET\nhttps://site.thoracic.org/conference/prog
+ ram/call-for-scientific-abstracts-and-case-reports/submission-criteria
+URL:https://site.thoracic.org/conference/program/call-for-scientific-abstra
+ cts-and-case-reports/submission-criteria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ers27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Abstracts open · European Respiratory Society Congress 2027
+DESCRIPTION:European Respiratory Society Congress 2027\nAbstracts open · 2
+ 026-12-01\nhttps://www.ersnet.org/congress-and-events/congress/abstract-an
+ d-clinical-case-submission/
+URL:https://www.ersnet.org/congress-and-events/congress/abstract-and-clinic
+ al-case-submission/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ers27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Abstract deadline · European Respiratory Society Congress 2027 · 
+ 23:59 CET
+DESCRIPTION:European Respiratory Society Congress 2027\nAbstract deadline 
+ · 2027-02-04\nClosing time · 23:59 CET\nhttps://www.ersnet.org/congress-
+ and-events/congress/abstract-and-clinical-case-submission/
+URL:https://www.ersnet.org/congress-and-events/congress/abstract-and-clinic
+ al-case-submission/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · European Respiratory Society Con
+ gress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · European Respiratory Society Cong
+ ress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · European Respiratory Society Congres
+ s 2027 · 23:59 CET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-chest27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Abstract deadline · CHEST Annual Meeting 2027 · 3:00 PM CT
+DESCRIPTION:CHEST Annual Meeting 2027\nAbstract deadline · 2027-02-24\nClo
+ sing time · 3:00 PM CT\nhttps://info.chestnet.org/chest-call-for-abstract
+ s
+URL:https://info.chestnet.org/chest-call-for-abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · CHEST Annual Meeting 2027 · 3:0
+ 0 PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · CHEST Annual Meeting 2027 · 3:00
+  PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · CHEST Annual Meeting 2027 · 3:00 PM
+  CT
+END:VALARM
+END:VEVENT
+END:VCALENDAR

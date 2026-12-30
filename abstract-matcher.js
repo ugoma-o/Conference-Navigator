@@ -185,7 +185,7 @@ function similarity(a,b) {
  return dot/(a.norm*b.norm);
 }
 function formatFit(c,format) {
- if(!c.submissionCategoriesVerified)return {status:'unverified',label:'Presentation format not verified'};
+ if(!c.submissionCategoriesVerified)return {status:'unverified',label:'Presentation format not listed'};
  var text=norm([].concat(c.types||[],c.presentationFormats||[]).join(' '));
  var formatPattern=(FORMATS.find(function(f){return f.value===format})||FORMATS[0]).check;
  if(formatPattern.test(text))return {status:'confirmed',label:'Listed submission category matches'};
@@ -193,15 +193,14 @@ function formatFit(c,format) {
  return {status:'unconfirmed',label:'Check submission category eligibility'};
 }
 function opportunity(c,today) {
- if(c.flag==='conflict')return {status:'review',label:'Dates need verification',date:c.deadline||null};
  var regular=c.deadline && c.deadline>=today;
  if(regular) {
   if(c.open && c.open>today)return {status:'upcoming',label:'Opens '+c.open,date:c.deadline};
-  if(!c.open)return {status:'upcoming',label:'Deadline '+c.deadline+' — opening unverified',date:c.deadline};
+  if(!c.open)return {status:'upcoming',label:'Deadline '+c.deadline+' — opening date not listed',date:c.deadline};
   return {status:'open',label:'Regular submissions open until '+c.deadline,date:c.deadline};
  }
  if(c.deadline && c.deadline<today)return {status:'closed',label:'Recorded submission window closed',date:c.deadline};
- return {status:'unknown',label:'Abstract deadline not confirmed',date:null};
+ return {status:'unknown',label:'Abstract deadline not listed',date:null};
 }
 function confText(c) {
  return [(c.name||''),(c.name||''),(c.specialty||''),(c.society||''),...(c.types||[])].join(' ');

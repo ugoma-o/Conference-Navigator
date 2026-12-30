@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Preventive Medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-acpm-pm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Abstract deadline · ACPM Preventive Medicine (PM2027) Conference 
+ · 11:59 PM ET
+DESCRIPTION:ACPM Preventive Medicine (PM2027) Conference\nAbstract deadline
+  · 2026-12-04\nClosing time · 11:59 PM ET\nhttps://pm2027.acpm.org/Call-
+ for-Abstracts
+URL:https://pm2027.acpm.org/Call-for-Abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Interventional Radiology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-sir27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:Abstracts open · SIR Annual Scientific Meeting 2027
+DESCRIPTION:SIR Annual Scientific Meeting 2027\nAbstracts open · 2026-07-2
+ 7\nhttps://www.sirmeeting.org/aaStatic.asp?SFP=Uk1WUVNXQlNAMjY2MjVAQ2FsbCB
+ mb3IgYWJzdHJhY3RzIC0gRkFR
+URL:https://www.sirmeeting.org/aaStatic.asp?SFP=Uk1WUVNXQlNAMjY2MjVAQ2FsbCB
+ mb3IgYWJzdHJhY3RzIC0gRkFR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sio27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Abstracts open · SIO Annual Scientific Meeting 2027
+DESCRIPTION:SIO Annual Scientific Meeting 2027\nAbstracts open · 2026-08-0
+ 3\nhttps://www.sio-central.org/Events/Annual-Scientific-Meeting/Abstracts
+URL:https://www.sio-central.org/Events/Annual-Scientific-Meeting/Abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sir27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Abstract deadline · SIR Annual Scientific Meeting 2027 · 5 PM ET
+DESCRIPTION:SIR Annual Scientific Meeting 2027\nAbstract deadline · 2026-0
+ 9-24\nClosing time · 5 PM ET\nhttps://www.sirmeeting.org/aaStatic.asp?SFP
+ =Uk1WUVNXQlNAMjY2MjVAQ2FsbCBmb3IgYWJzdHJhY3RzIC0gRkFR
+URL:https://www.sirmeeting.org/aaStatic.asp?SFP=Uk1WUVNXQlNAMjY2MjVAQ2FsbCB
+ mb3IgYWJzdHJhY3RzIC0gRkFR
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sio27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Abstract deadline · SIO Annual Scientific Meeting 2027
+DESCRIPTION:SIO Annual Scientific Meeting 2027\nAbstract deadline · 2026-1
+ 0-02\nCheck the organizer’s cutoff time.\nhttps://www.sio-central.org/Ev
+ ents/Annual-Scientific-Meeting/Abstracts
+URL:https://www.sio-central.org/Events/Annual-Scientific-Meeting/Abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

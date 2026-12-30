@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Plastic Surgery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-asrm-micro27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:Abstract deadline · ASRM Reconstructive Microsurgery Annual Meetin
+ g 2027 · 11:59 p.m. CT
+DESCRIPTION:ASRM Reconstructive Microsurgery Annual Meeting 2027\nAbstract 
+ deadline · 2026-07-16\nClosing time · 11:59 p.m. CT\nhttps://studio.m-an
+ age.com/aahsaspnasrm/2027/cfp.cgi
+URL:https://studio.m-anage.com/aahsaspnasrm/2027/cfp.cgi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-fsps26-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Abstract deadline · Florida Society of Plastic Surgeons Annual Mee
+ ting 2026 · Midnight (organizer lists EST)
+DESCRIPTION:Florida Society of Plastic Surgeons Annual Meeting 2026\nAbstra
+ ct deadline · 2026-09-15\nClosing time · Midnight (organizer lists EST)\
+ nhttps://www.fsps.org/meetings/abstract-submission/
+URL:https://www.fsps.org/meetings/abstract-submission/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-pstm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Abstract deadline · Plastic Surgery The Meeting 2027
+DESCRIPTION:Plastic Surgery The Meeting 2027\nAbstract deadline · 2027-02-
+ 25\nCheck the organizer’s cutoff time.\nhttps://www.plasticsurgerythemee
+ ting.com/programming/2027-abstract-proposals
+URL:https://www.plasticsurgerythemeeting.com/programming/2027-abstract-prop
+ osals
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Plastic Surgery The Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Plastic Surgery The Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Plastic Surgery The Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

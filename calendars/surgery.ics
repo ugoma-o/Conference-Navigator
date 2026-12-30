@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Surgery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-ascrs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Abstracts open · ASCRS Tripartite Meeting 2027
+DESCRIPTION:ASCRS Tripartite Meeting 2027\nAbstracts open · 2026-05-08\nht
+ tps://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxMTY
+URL:https://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxM
+ TY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asc27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Abstracts open · Academic Surgical Congress 2027
+DESCRIPTION:Academic Surgical Congress 2027\nAbstracts open · 2026-06-20\n
+ https://academicsurgicalcongress.us/
+URL:https://academicsurgicalcongress.us/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Abstract deadline · Academic Surgical Congress 2027 · 11:59 PM ET
+DESCRIPTION:Academic Surgical Congress 2027\nAbstract deadline · 2026-08-1
+ 7\nClosing time · 11:59 PM ET\nhttps://academicsurgicalcongress.us/
+URL:https://academicsurgicalcongress.us/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sages27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Abstract deadline · SAGES Annual Meeting 2027 · 11:59 PM PDT
+DESCRIPTION:SAGES Annual Meeting 2027\nAbstract deadline · 2026-09-11\nClo
+ sing time · 11:59 PM PDT\nhttps://www.sages.org/wp-content/uploads/2026/0
+ 6/SAGES2027SSAbsRulesGuide.pdf
+URL:https://www.sages.org/wp-content/uploads/2026/06/SAGES2027SSAbsRulesGui
+ de.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascrs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Abstract deadline · ASCRS Tripartite Meeting 2027 · 11:59 PM ET
+DESCRIPTION:ASCRS Tripartite Meeting 2027\nAbstract deadline · 2026-10-13\
+ nClosing time · 11:59 PM ET\nhttps://ascrsasm2027.eventscribe.net/aaStati
+ c.asp?SFP=UUdZUlFHQ1pAMjYxMTY
+URL:https://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxM
+ TY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-acs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Abstracts open · Florida ACS Annual Meeting & Copeland Resident Re
+ search Symposium 2027
+DESCRIPTION:Florida ACS Annual Meeting & Copeland Resident Research Symposi
+ um 2027\nAbstracts open · 2026-11-02\nhttps://www.floridafacs.org/2027-an
+ nual-meeting
+URL:https://www.floridafacs.org/2027-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asbrs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Abstract deadline · American Society of Breast Surgeons Annual Mee
+ ting 2027 · 11:59 PM ET
+DESCRIPTION:American Society of Breast Surgeons Annual Meeting 2027\nAbstra
+ ct deadline · 2026-11-04\nClosing time · 11:59 PM ET\nhttps://www.breast
+ surgeons.org/meeting/2027/abstracts
+URL:https://www.breastsurgeons.org/meeting/2027/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-acs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Abstract deadline · Florida ACS Annual Meeting & Copeland Resident
+  Research Symposium 2027
+DESCRIPTION:Florida ACS Annual Meeting & Copeland Resident Research Symposi
+ um 2027\nAbstract deadline · 2027-01-31\nCheck the organizer’s cutoff t
+ ime.\nhttps://www.floridafacs.org/abstract-submissions-1
+URL:https://www.floridafacs.org/abstract-submissions-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Florida ACS Annual Meeting & Cop
+ eland Resident Research Symposium 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Florida ACS Annual Meeting & Cope
+ land Resident Research Symposium 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Florida ACS Annual Meeting & Copelan
+ d Resident Research Symposium 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Abstract deadline · ACS Clinical Congress 2027 · 1:00 PM CT
+DESCRIPTION:ACS Clinical Congress 2027\nAbstract deadline · 2027-03-01\nCl
+ osing time · 1:00 PM CT\nhttps://www.facs.org/for-medical-professionals/c
+ onferences-and-meetings/clinical-congress-2027/contribute-to-clinical-cong
+ ress-2027/call-for-abstracts/
+URL:https://www.facs.org/for-medical-professionals/conferences-and-meetings
+ /clinical-congress-2027/contribute-to-clinical-congress-2027/call-for-abst
+ racts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ACS Clinical Congress 2027 · 1:
+ 00 PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ACS Clinical Congress 2027 · 1:0
+ 0 PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ACS Clinical Congress 2027 · 1:00 P
+ M CT
+END:VALARM
+END:VEVENT
+END:VCALENDAR

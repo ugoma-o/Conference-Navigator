@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Dermatology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aad27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:Abstracts open · AAD Annual Meeting 2027
+DESCRIPTION:AAD Annual Meeting 2027\nAbstracts open · 2026-06-10\nhttps://
+ www.aad.org/member/meetings-education/am27/faculty/abstracts
+URL:https://www.aad.org/member/meetings-education/am27/faculty/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aad27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:Abstract deadline · AAD Annual Meeting 2027 · 11:59 AM CST
+DESCRIPTION:AAD Annual Meeting 2027\nAbstract deadline · 2026-09-02\nClosi
+ ng time · 11:59 AM CST\nhttps://www.aad.org/member/meetings-education/am2
+ 7/faculty/abstracts
+URL:https://www.aad.org/member/meetings-education/am27/faculty/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-wcd27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Abstract deadline · World Congress of Dermatology 2027
+DESCRIPTION:World Congress of Dermatology 2027\nAbstract deadline · 2026-1
+ 0-12\nCheck the organizer’s cutoff time.\nhttps://www.wcd2027guadalajara
+ .org/faqs/
+URL:https://www.wcd2027guadalajara.org/faqs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sid27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Abstracts open · Society for Investigative Dermatology Annual Meet
+ ing 2027
+DESCRIPTION:Society for Investigative Dermatology Annual Meeting 2027\nAbst
+ racts open · 2026-11-02\nhttps://www.sidnet.org/annualmeeting/abstracts/
+URL:https://www.sidnet.org/annualmeeting/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sid27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Abstract deadline · Society for Investigative Dermatology Annual M
+ eeting 2027 · 11:59 PM ET
+DESCRIPTION:Society for Investigative Dermatology Annual Meeting 2027\nAbst
+ ract deadline · 2027-01-12\nClosing time · 11:59 PM ET\nhttps://www.sidn
+ et.org/annualmeeting/abstracts/
+URL:https://www.sidnet.org/annualmeeting/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Society for Investigative Dermat
+ ology Annual Meeting 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Society for Investigative Dermato
+ logy Annual Meeting 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Society for Investigative Dermatolog
+ y Annual Meeting 2027 · 11:59 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

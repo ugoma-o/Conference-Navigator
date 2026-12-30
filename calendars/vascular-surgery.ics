@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Vascular Surgery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-avf27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Abstract deadline · American Venous Forum Annual Meeting 2027
+DESCRIPTION:American Venous Forum Annual Meeting 2027\nAbstract deadline ·
+  2026-08-28\nCheck the organizer’s cutoff time.\nhttps://www.linkedin.co
+ m/company/venousforum
+URL:https://www.linkedin.com/company/venousforum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-fvs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Abstracts open · Florida Vascular Society Scientific Sessions 2027
+DESCRIPTION:Florida Vascular Society Scientific Sessions 2027\nAbstracts op
+ en · 2026-09-01\nhttps://fvs.org/fvs-annual-meeting/
+URL:https://fvs.org/fvs-annual-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-veith26-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Abstract deadline · VEITHsymposium 2026 · 5:00 PM ET
+DESCRIPTION:VEITHsymposium 2026\nAbstract deadline · 2026-09-30\nClosing t
+ ime · 5:00 PM ET\nhttps://frankjveithsociety.com/coming-soon-details-on-t
+ he-fjvis-session-at-the-veithsymposium-associate-faculty-program/
+URL:https://frankjveithsociety.com/coming-soon-details-on-the-fjvis-session
+ -at-the-veithsymposium-associate-faculty-program/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-fvs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Abstract deadline · Florida Vascular Society Scientific Sessions 2
+ 027
+DESCRIPTION:Florida Vascular Society Scientific Sessions 2027\nAbstract dea
+ dline · 2026-10-23\nCheck the organizer’s cutoff time.\nhttps://fvs.org
+ /
+URL:https://fvs.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-vam27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Abstracts open · Vascular Annual Meeting 2027
+DESCRIPTION:Vascular Annual Meeting 2027\nAbstracts open · 2026-11-18\nhtt
+ ps://vam.vascular.org/present-at-vam/
+URL:https://vam.vascular.org/present-at-vam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-vam27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Abstract deadline · Vascular Annual Meeting 2027
+DESCRIPTION:Vascular Annual Meeting 2027\nAbstract deadline · 2027-01-13\n
+ Check the organizer’s cutoff time.\nhttps://vam.vascular.org/present-at-
+ vam/
+URL:https://vam.vascular.org/present-at-vam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Vascular Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Vascular Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Vascular Annual Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

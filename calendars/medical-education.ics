@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Medical Education
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-acgme27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Abstracts open · ACGME Annual Educational Conference 2027
+DESCRIPTION:ACGME Annual Educational Conference 2027\nAbstracts open · 202
+ 6-08-17\nhttps://www.acgme.org/newsroom/e-communication/2026/august-3-2026
+ /
+URL:https://www.acgme.org/newsroom/e-communication/2026/august-3-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aaim27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Abstracts open · Academic Internal Medicine Week 2027
+DESCRIPTION:Academic Internal Medicine Week 2027\nAbstracts open · 2026-09
+ -08\nhttps://im.org/about/alliance-news/article/2026/08/19/aimw27-call-for
+ -poster-submissions-opens-soon
+URL:https://im.org/about/alliance-news/article/2026/08/19/aimw27-call-for-p
+ oster-submissions-opens-soon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aamc-innovation27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Abstract deadline · AAMC Medical Education Innovation Conference 2
+ 027 · 11:59 p.m. HST
+DESCRIPTION:AAMC Medical Education Innovation Conference 2027\nAbstract dea
+ dline · 2026-09-15\nClosing time · 11:59 p.m. HST\nhttps://www.abstracts
+ corecard.com/cfp/submit/login.asp?EventKey=IAEHWKDF
+URL:https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IAEHWKD
+ F
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acgme27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Abstract deadline · ACGME Annual Educational Conference 2027 · 5:
+ 00 PM CT
+DESCRIPTION:ACGME Annual Educational Conference 2027\nAbstract deadline · 
+ 2026-09-24\nClosing time · 5:00 PM CT\nhttps://www.acgme.org/newsroom/e-c
+ ommunication/2026/august-3-2026/
+URL:https://www.acgme.org/newsroom/e-communication/2026/august-3-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aaim27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Abstract deadline · Academic Internal Medicine Week 2027
+DESCRIPTION:Academic Internal Medicine Week 2027\nAbstract deadline · 2026
+ -09-30\nCheck the organizer’s cutoff time.\nhttps://im.org/about/allianc
+ e-news/article/2026/08/19/aimw27-call-for-poster-submissions-opens-soon
+URL:https://im.org/about/alliance-news/article/2026/08/19/aimw27-call-for-p
+ oster-submissions-opens-soon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aamc-lsl27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Abstract deadline · Learn Serve Lead 2027 · 11:59 p.m. PT
+DESCRIPTION:Learn Serve Lead 2027\nAbstract deadline · 2026-12-07\nClosing
+  time · 11:59 p.m. PT\nhttps://abstractscorecard.com/cfp/submit/login.asp
+ ?EventKey=AVDHHBQQ
+URL:https://abstractscorecard.com/cfp/submit/login.asp?EventKey=AVDHHBQQ
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

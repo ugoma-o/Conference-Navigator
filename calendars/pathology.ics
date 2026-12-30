@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Pathology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-uscap27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Abstract deadline · USCAP Annual Meeting 2027 · 11:00 AM PT / 2:0
+ 0 PM ET
+DESCRIPTION:USCAP Annual Meeting 2027\nAbstract deadline · 2026-09-24\nClo
+ sing time · 11:00 AM PT / 2:00 PM ET\nhttps://uscap.org/abstracts/
+URL:https://uscap.org/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-path27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Abstract deadline · Florida Society of Pathologists Annual Patholo
+ gy Conference 2027
+DESCRIPTION:Florida Society of Pathologists Annual Pathology Conference 202
+ 7\nAbstract deadline · 2026-12-01\nCheck the organizer’s cutoff time.\n
+ https://flpath.org/page/Poster_Submissions
+URL:https://flpath.org/page/Poster_Submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aapath27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Abstract deadline · AAPath Annual Meeting 2027 · 11:59 PM EST
+DESCRIPTION:AAPath Annual Meeting 2027\nAbstract deadline · 2026-12-07\nCl
+ osing time · 11:59 PM EST\nhttps://www.apcprods.org/AAPath2027-Abstracts
+URL:https://www.apcprods.org/AAPath2027-Abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-cap27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Abstracts open · CAP Annual Meeting 2027
+DESCRIPTION:CAP Annual Meeting 2027\nAbstracts open · 2026-12-07\nhttps://
+ events.cap.org/event/CAP27/abstract
+URL:https://events.cap.org/event/CAP27/abstract
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-cap27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Abstract deadline · CAP Annual Meeting 2027 · 5:00 PM CT
+DESCRIPTION:CAP Annual Meeting 2027\nAbstract deadline · 2027-02-12\nClosi
+ ng time · 5:00 PM CT\nhttps://events.cap.org/event/CAP27/abstract
+URL:https://events.cap.org/event/CAP27/abstract
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · CAP Annual Meeting 2027 · 5:00 
+ PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · CAP Annual Meeting 2027 · 5:00 P
+ M CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · CAP Annual Meeting 2027 · 5:00 PM C
+ T
+END:VALARM
+END:VEVENT
+END:VCALENDAR

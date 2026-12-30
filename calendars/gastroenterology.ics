@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Gastroenterology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-ddw27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Abstracts open · Digestive Disease Week 2027
+DESCRIPTION:Digestive Disease Week 2027\nAbstracts open · 2026-10-22\nhttp
+ s://news.ddw.org/news/prepare-to-submit-your-abstract-for-ddw-2027/
+URL:https://news.ddw.org/news/prepare-to-submit-your-abstract-for-ddw-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ddw27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Abstract deadline · Digestive Disease Week 2027 · 9:00 PM ET
+DESCRIPTION:Digestive Disease Week 2027\nAbstract deadline · 2026-12-02\nC
+ losing time · 9:00 PM ET\nhttps://news.ddw.org/news/prepare-to-submit-you
+ r-abstract-for-ddw-2027/
+URL:https://news.ddw.org/news/prepare-to-submit-your-abstract-for-ddw-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

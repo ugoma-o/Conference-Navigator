@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Anesthesiology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-fsa27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Abstracts open · Florida Society of Anesthesiologists Annual Meeti
+ ng 2027
+DESCRIPTION:Florida Society of Anesthesiologists Annual Meeting 2027\nAbstr
+ acts open · 2026-10-02\nhttps://fsahq.org/2027-annual-meeting/
+URL:https://fsahq.org/2027-annual-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fsa27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Abstract deadline · Florida Society of Anesthesiologists Annual Me
+ eting 2027
+DESCRIPTION:Florida Society of Anesthesiologists Annual Meeting 2027\nAbstr
+ act deadline · 2027-02-26\nCheck the organizer’s cutoff time.\nhttps://
+ fsahq.org/2027-annual-meeting/
+URL:https://fsahq.org/2027-annual-meeting/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Florida Society of Anesthesiolog
+ ists Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Florida Society of Anesthesiologi
+ sts Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Florida Society of Anesthesiologists
+  Annual Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

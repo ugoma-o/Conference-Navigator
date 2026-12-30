@@ -822,7 +822,7 @@ window.RISE_DATA = {
       "url": "https://annualmeeting.aans.org/abstract-center/",
       "guideline": "https://annualmeeting.aans.org/abstract-center/",
       "evidence": "official",
-      "note": "AANS extended its 2027 Annual Scientific Meeting abstract submission deadline to October 4, 2026, at 11:59 p.m. ET (submission site closed). The main Abstract Center headings and submission FAQ confirm October 4 as the extension; older page copy also mentions October 1 (original close) and October 5, but these are superseded by the posted extension. Scientific abstracts maximum 320 words.",
+      "note": "The extended deadline for scientific abstracts was October 4, 2026, at 11:59 p.m. ET. The word limit was 320.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": true,
@@ -1163,7 +1163,7 @@ window.RISE_DATA = {
       "url": "https://www.aapmr.org/education/live-events/calendar/future-and-past-meetings",
       "guideline": null,
       "evidence": "official",
-      "note": "Society future-meetings schedule; abstract call not yet confirmed.",
+      "note": "The meeting dates are on the society’s calendar. Abstract dates are not listed.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -1538,10 +1538,10 @@ window.RISE_DATA = {
         "CV team abstracts"
       ],
       "url": "https://accscientificsession.acc.org/Submit-Your-Science/Abstracts",
-      "guideline": "https://accscientificsession.acc.org/Information-Pages/Frequently-Asked-Questions/Abstract-and-Case-Submission",
+      "guideline": null,
       "evidence": "official",
-      "note": "DATE CONFLICT: ACC.27's official abstract submission page lists October 8, 2026 at 1 p.m. ET, while its FAQ and downloadable submission policies list October 6, 2026 at 1 p.m. ET. The navigator displays October 8 because it is on the current submission-specific page, but this remains disputed; verify the authoritative deadline with the organizer. Submissions are now closed.",
-      "flag": "conflict",
+      "note": "The regular abstract submission period closed October 8, 2026, at 1 p.m. ET.",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": true,
       "presentationFormats": [
@@ -1554,13 +1554,10 @@ window.RISE_DATA = {
       "fieldSources": {
         "deadline": {
           "url": "https://accscientificsession.acc.org/Submit-Your-Science/Abstracts",
-          "checked_at": "2026-10-12",
-          "verified_by": "RISE official-source date conflict audit",
-          "source_quote": "Submission Dates: Aug. 25 - Oct. 8 at 1 p.m. ET on current abstract page; official FAQ states October 6, 2026.",
-          "confidence": "disputed_between_official_pages",
-          "corroborating_sources": [
-            "https://accscientificsession.acc.org/Information-Pages/Frequently-Asked-Questions/Abstract-and-Case-Submission"
-          ]
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of ACC.27 abstract submission page",
+          "source_summary": "Abstracts, submission dates from August 25 to October 8 at 1 p.m. ET",
+          "precision": "day"
         },
         "open": {
           "url": "https://accscientificsession.acc.org/Submit-Your-Science/Abstracts",
@@ -1569,7 +1566,10 @@ window.RISE_DATA = {
           "precision": "day",
           "source_summary": "ACC.27 abstract submission dates"
         }
-      }
+      },
+      "additionalSources": [
+        "https://accscientificsession.acc.org/Information-Pages/Frequently-Asked-Questions/Abstract-and-Case-Submission"
+      ]
     },
     {
       "id": "acep27",
@@ -1635,7 +1635,7 @@ window.RISE_DATA = {
       "url": "https://acgmeetings.gi.org/abstracts-closed/",
       "guideline": null,
       "evidence": "official",
-      "note": "2027 meeting October 22–27, San Antonio. Abstract submission expected spring 2027 through early June; exact opening and closing dates not yet verified.",
+      "note": "The annual meeting takes place October 22–27 in San Antonio. Abstract dates are not listed.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -2499,7 +2499,7 @@ window.RISE_DATA = {
       "url": "https://www.americanglaucomasociety.net/meetings-events/annual-meeting/abstracts",
       "guideline": null,
       "evidence": "official",
-      "note": "General abstract deadline October 19, 2026; resident/student forum has an EARLIER deadline. Organizer's own webpage conflicts: headline lists October 2, 2026, while the FAQ lists October 1, 2026. Resident-specific deadline therefore requires organizer clarification; use the earlier date for conservative planning.",
+      "note": "General abstracts were due October 19, 2026. The separate Resident Research Forum deadline for residents and medical students was October 2 at 11:59 p.m. Central.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -3707,7 +3707,7 @@ window.RISE_DATA = {
       "url": "https://www.hematology.org/meetings/annual-meeting/abstracts",
       "guideline": null,
       "evidence": "official",
-      "note": "The official ASH annual-meeting website currently describes the December 12–15, 2026 edition. Meeting and abstract dates for ASH 2027 have not been verified; do not carry 2026 dates forward.",
+      "note": "The society’s website still describes the 2026 meeting. The 2027 dates are not listed here.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4188,7 +4188,7 @@ window.RISE_DATA = {
       "url": "https://www.thyroid.org/professionals/meetings/",
       "guideline": null,
       "evidence": "official",
-      "note": "Annual meeting schedule confirmed by ATA; abstract cycle not verified.",
+      "note": "The annual meeting dates are on the society’s calendar. Abstract dates are not listed.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4784,7 +4784,7 @@ window.RISE_DATA = {
       "url": "https://eaaci.org/events_congress/eaaci-congress-2027/",
       "guideline": "https://eaaci.org/events_congress/eaaci-congress-2027/abstracts-scholarships/abstract-submission/",
       "evidence": "official",
-      "note": "Regular abstract submission deadline January 11, 2027, 23:59 CET. Exact opening day not verified.",
+      "note": "The regular abstract deadline is given in Central European Time.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -5852,7 +5852,7 @@ window.RISE_DATA = {
       "url": "https://www.fafp.org/education-and-events",
       "guideline": null,
       "evidence": "official",
-      "note": "Florida regional meeting. Wyndham Grand Clearwater Beach; not confirmed to have a resident research abstract call.",
+      "note": "Florida regional meeting at the Wyndham Grand Clearwater Beach. A resident research call is not listed.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -6166,7 +6166,7 @@ window.RISE_DATA = {
       "url": "https://gi.org/2027acg-fgs/",
       "guideline": null,
       "evidence": "official",
-      "note": "Florida regional meeting. Regional clinical education symposium. Original research submission pathway not confirmed.",
+      "note": "Florida regional clinical education symposium. An original research call is not listed.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -6381,7 +6381,7 @@ window.RISE_DATA = {
       "url": "https://flasco.org/events/2027-flasco-thoracic-oncology-summit/",
       "guideline": null,
       "evidence": "official",
-      "note": "Florida regional meeting. Hilton Miami Aventura; regular resident abstract submission not confirmed.",
+      "note": "Florida regional meeting at the Hilton Miami Aventura. A resident abstract call is not listed.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -6430,7 +6430,7 @@ window.RISE_DATA = {
       "url": "https://beta.mdeye.org/",
       "guideline": null,
       "evidence": "official",
-      "note": "Florida regional meeting. Waldorf Astoria Orlando; original abstract submission not confirmed.",
+      "note": "Florida regional meeting at the Waldorf Astoria Orlando. An original research call is not listed.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -6738,7 +6738,7 @@ window.RISE_DATA = {
       "url": "https://floridarheumatology.org/event/FSR2027",
       "guideline": null,
       "evidence": "official",
-      "note": "Florida regional meeting. Hyatt Regency Grand Cypress; organization invites Florida trainees for abstract competition, 2027 submission deadline not confirmed.",
+      "note": "The Florida trainee abstract competition takes place at the Hyatt Regency Grand Cypress. The deadline is not listed.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -7393,7 +7393,7 @@ window.RISE_DATA = {
       "url": "https://naemsp.org/2027-annual-meeting/",
       "guideline": "https://naemsp.org/annual-meeting/call-for-abstracts/",
       "evidence": "official",
-      "note": "The regular research, quality-improvement, and EMS education innovation abstract deadline was September 1, 2026 (date confirmed; submissions closed). The organizer's page inconsistently lists 11:55 p.m. ET and 11:59 p.m. ET, so no submission time is displayed. Meeting January 11–16, 2027, in Austin.",
+      "note": "The September 1 deadline applied to research, quality improvement and EMS education innovation abstracts.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": true,
@@ -7901,7 +7901,7 @@ window.RISE_DATA = {
       ],
       "url": "https://sabcs.org/media/future-symposia/",
       "evidence": "official",
-      "note": "Organizer confirms the 2027 symposium dates; abstract submission dates not yet confirmed.",
+      "note": "The organizer has posted the symposium dates. Abstract dates are not listed.",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -8556,7 +8556,7 @@ window.RISE_DATA = {
       ],
       "url": "https://www.sitcancer.org/2027/home",
       "evidence": "official",
-      "note": "Includes annual meeting and pre-conference programs; abstract submissions not yet confirmed.",
+      "note": "Includes the annual meeting and pre-conference programs. Abstract dates are not listed.",
       "venue": "Gaylord National Resort and Convention Center",
       "deadlineTime": null,
       "limit": null,
@@ -8934,7 +8934,7 @@ window.RISE_DATA = {
       "url": "https://stfm.org/conferences/annual/overview/",
       "guideline": "https://stfm.org/conferences/annual/call-for-presentations/",
       "evidence": "official",
-      "note": "2027 fellow/resident/student completed or works-in-progress research poster call closes January 4, 2027. The general session proposal call is separate. Exact research poster opening date not verified.",
+      "note": "The research poster call covers completed studies and works in progress by fellows, residents and students. General session proposals have a separate deadline.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -9077,7 +9077,7 @@ window.RISE_DATA = {
       ],
       "url": "https://www.tctconference.com/",
       "evidence": "official",
-      "note": "The TCT site confirms the San Francisco meeting dates. The regular submission window still needs verification.",
+      "note": "The TCT meeting takes place in San Francisco. Regular abstract dates are not listed.",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -10033,7 +10033,7 @@ window.RISE_DATA = {
       "eligibility": "Second-year ACGME family medicine residents who are AAFP resident members and have distinguished patient care, leadership, academics, and community engagement.",
       "url": "https://www.aafp.org/residents/awards-and-grants/gme",
       "conferenceId": null,
-      "note": "2026 nomination/application closed; next cycle not yet announced.",
+      "note": "2026 nomination/application closed; next cycle not listed.",
       "flag": null,
       "specialties": [
         "Family Medicine"
@@ -10185,7 +10185,7 @@ window.RISE_DATA = {
       "conferenceId": null,
       "nominationBased": true,
       "scope": "standalone",
-      "note": "Annual AAP award; 2026 honorees announced. Next nomination deadline not yet confirmed.",
+      "note": "Annual AAP award; 2026 honorees announced. Next nomination deadline not listed.",
       "applicationProcess": "Nomination letter, CV, recommendation from program director; up to three additional letters of support.",
       "specialties": [
         "Physical Medicine & Rehabilitation"
@@ -10208,7 +10208,7 @@ window.RISE_DATA = {
       "eligibility": "Pediatric residents planning feasible mentored child-health research projects during residency training.",
       "url": "https://publications.aap.org/aapnews/news/34083/Residents-with-research-interests-encouraged-to",
       "conferenceId": null,
-      "note": "2026 cycle closed; next deadline not yet verified.",
+      "note": "2026 cycle closed; next deadline not listed.",
       "flag": null,
       "specialties": [
         "Pediatrics"
@@ -10331,24 +10331,36 @@ window.RISE_DATA = {
       "category": "Research grant",
       "open": "2026-09-01",
       "opens": "2026-09-01",
-      "deadline": null,
+      "deadline": "2026-12-01",
       "deadlineLabel": "Application deadline",
       "eligibility": "Residents undertaking mentored cardiothoracic surgery research involving artificial intelligence, data science or analytic innovation.",
-      "url": "https://www.aats.org/foundation/all",
+      "url": "https://www.aats.org/foundation/eugene-h-blackstone-surgical-investigator-in-ai-and-data-science",
       "conferenceId": null,
       "nominationBased": false,
       "scope": "standalone",
-      "note": "Official listings contain Dec. 1/2 submission deadline conflict; confirm with the AATS Foundation.",
+      "note": "The AATS applicant instructions set the cutoff at 11:59 p.m. Eastern.",
       "applicationProcess": "Apply to designated AI and Data Science resident investigator track.",
       "specialties": [
         "Cardiothoracic Surgery",
         "Surgery"
       ],
       "flag": null,
-      "lastVerified": "2026-10-24",
-      "verificationSource": "https://www.aats.org/foundation/all",
-      "verificationNote": "Official society award page reviewed October 24, 2026; annual eligibility and dates may change.",
-      "fieldSources": {}
+      "lastVerified": "2026-12-30",
+      "verificationSource": "https://www.aats.org/foundation/eugene-h-blackstone-surgical-investigator-in-ai-and-data-science",
+      "verificationNote": "Application cutoff from the AATS applicant requirements.",
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.aats.org/foundation/eugene-h-blackstone-surgical-investigator-in-ai-and-data-science",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of AATS applicant requirements",
+          "source_summary": "Applicant cutoff at 11:59 p.m. Eastern on December 1, 2026",
+          "precision": "day"
+        }
+      },
+      "additionalSources": [
+        "https://www.aats.org/foundation/all"
+      ],
+      "deadlineTime": "11:59 PM ET"
     },
     {
       "id": "aats-ethics27",
@@ -10456,35 +10468,33 @@ window.RISE_DATA = {
       "category": "Research grant",
       "open": "2026-09-01",
       "opens": "2026-09-01",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-01",
       "deadlineLabel": "Application deadline",
       "eligibility": "Eligible surgical residents pursuing mentored cardiothoracic surgery research, with an established research mentor and formal career/research statement.",
       "url": "https://www.aats.org/foundation/resident-surgical-investigator-award",
       "conferenceId": null,
       "nominationBased": false,
       "scope": "standalone",
-      "note": "The official AATS page shows conflicting Dec. 1 and Dec. 2, 2026 deadline references; confirm the exact cutoff with AATS.",
+      "note": "The AATS applicant instructions set the cutoff at 11:59 p.m. Eastern.",
       "applicationProcess": "Apply with research plan, mentor support, and statement of career goals.",
       "specialties": [
         "Cardiothoracic Surgery",
         "Surgery"
       ],
       "flag": null,
-      "lastVerified": "2026-10-24",
+      "lastVerified": "2026-12-30",
       "verificationSource": "https://www.aats.org/foundation/resident-surgical-investigator-award",
-      "verificationNote": "Official society award page reviewed October 24, 2026; annual eligibility and dates may change.",
+      "verificationNote": "Application cutoff from the AATS applicant requirements.",
       "fieldSources": {
         "deadline": {
           "url": "https://www.aats.org/foundation/resident-surgical-investigator-award",
-          "checked_at": "2026-10-24T20:59:27.895807+00:00",
-          "verified_by": "RISE conservative auto-publisher",
-          "source_quote": "Apply by the December 2, 2026 deadline in order to be considered",
-          "confidence": "explicit_statement",
-          "corroborating_sources": [
-            "https://www.aats.org/foundation/resident-surgical-investigator-award"
-          ]
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of AATS applicant requirements",
+          "source_summary": "Applicant cutoff at 11:59 p.m. Eastern on December 1, 2026",
+          "precision": "day"
         }
-      }
+      },
+      "deadlineTime": "11:59 PM ET"
     },
     {
       "id": "aats-sugarbaker27",
@@ -10494,14 +10504,14 @@ window.RISE_DATA = {
       "category": "Research grant",
       "open": "2026-09-01",
       "opens": "2026-09-01",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-01",
       "deadlineLabel": "Application deadline",
       "eligibility": "Eligible surgical residents conducting mentored translational or clinical thoracic oncology research, including mesothelioma or lung cancer.",
       "url": "https://www.aats.org/foundation/david-j-sugarbaker-surgical-resident-investigator-award",
       "conferenceId": null,
       "nominationBased": false,
       "scope": "standalone",
-      "note": "Official page has Dec. 1/2 deadline discrepancy; verify exact cutoff.",
+      "note": "The AATS applicant instructions set the cutoff at 11:59 p.m. Eastern.",
       "applicationProcess": "Apply through AATS Foundation with required mentor and research documentation.",
       "specialties": [
         "Cardiothoracic Surgery",
@@ -10509,21 +10519,19 @@ window.RISE_DATA = {
         "Surgery"
       ],
       "flag": null,
-      "lastVerified": "2026-10-24",
+      "lastVerified": "2026-12-30",
       "verificationSource": "https://www.aats.org/foundation/david-j-sugarbaker-surgical-resident-investigator-award",
-      "verificationNote": "Official society award page reviewed October 24, 2026; annual eligibility and dates may change.",
+      "verificationNote": "Application cutoff from the AATS applicant requirements.",
       "fieldSources": {
         "deadline": {
           "url": "https://www.aats.org/foundation/david-j-sugarbaker-surgical-resident-investigator-award",
-          "checked_at": "2026-10-24T20:59:27.895807+00:00",
-          "verified_by": "RISE conservative auto-publisher",
-          "source_quote": "Apply by the December 2, 2026 deadline in order to be considered",
-          "confidence": "explicit_statement",
-          "corroborating_sources": [
-            "https://www.aats.org/foundation/david-j-sugarbaker-surgical-resident-investigator-award"
-          ]
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of AATS applicant requirements",
+          "source_summary": "Applicant cutoff at 11:59 p.m. Eastern on December 1, 2026",
+          "precision": "day"
         }
-      }
+      },
+      "deadlineTime": "11:59 PM ET"
     },
     {
       "id": "aawr-mit-astro",
@@ -10645,7 +10653,7 @@ window.RISE_DATA = {
       "eligibility": "Resident- or fellow-led patient connection and clinical learning-environment innovation projects; institutional participation and project proposal required.",
       "url": "https://www.acgme.org/residents-and-fellows/back-to-bedside/",
       "conferenceId": null,
-      "note": "2026–2028 round awarded; next cycle not announced.",
+      "note": "2026–2028 round awarded; next cycle not listed.",
       "flag": null,
       "specialties": [
         "All specialties"
@@ -10938,7 +10946,7 @@ window.RISE_DATA = {
       "relatedConferenceId": null,
       "nominationBased": true,
       "scope": "standalone",
-      "note": "2026 nominations closed; next cycle not announced.",
+      "note": "2026 nominations closed; next cycle not listed.",
       "applicationProcess": "Program director or department chair nominates; provide CV, teaching philosophy, awards and educational evidence.",
       "specialties": [
         "Surgery"
@@ -11273,7 +11281,7 @@ window.RISE_DATA = {
       "conferenceId": "amssm27",
       "nominationBased": false,
       "scope": "conference",
-      "note": "2027 date not yet published; awarded annually.",
+      "note": "2027 date not listed; awarded annually.",
       "applicationProcess": "Resident scholarship application opens in late fall; reviewed by AMSSM Membership Committee.",
       "specialties": [
         "Sports Medicine",
@@ -11708,7 +11716,7 @@ window.RISE_DATA = {
       "specialties": [
         "Hematology & Oncology"
       ],
-      "note": "Distinct from the $500 standard Abstract Achievement Awards. Annual program terms confirmed, but 2027 submission dates are not yet announced.",
+      "note": "Distinct from the $500 standard Abstract Achievement Awards. Annual program terms confirmed, but 2027 submission dates are not listed.",
       "lastVerified": "2026-10-12",
       "verificationSource": "https://www.hematology.org/awards/achievement-awards",
       "verificationNote": "2027 terms verified from official organizer; any unannounced exact date remains blank.",
@@ -12065,7 +12073,7 @@ window.RISE_DATA = {
       "conferenceId": null,
       "nominationBased": false,
       "scope": "standalone",
-      "note": "Multiple deadlines by annual application cycle; exact current cycle deadline not confirmed.",
+      "note": "Multiple deadlines by annual application cycle; exact current cycle deadline not listed.",
       "applicationProcess": "Review annual Resident Research Preceptorship application periods and sponsor requirements.",
       "specialties": [
         "Rheumatology",
@@ -12093,7 +12101,7 @@ window.RISE_DATA = {
       "conferenceId": null,
       "nominationBased": false,
       "scope": "standalone",
-      "note": "2026 award deadline closed; 2027 annual cycle not yet announced. The 2026 award is associated with ACR Convergence 2026, not the 2027 meeting.",
+      "note": "2026 award deadline closed; 2027 annual cycle not listed. The 2026 award is associated with ACR Convergence 2026, not the 2027 meeting.",
       "applicationProcess": "Submit ACR Convergence original abstract and apply to the RRF Student & Resident Research Award.",
       "specialties": [
         "Rheumatology",
@@ -12433,7 +12441,7 @@ window.RISE_DATA = {
       "eligibility": "Medical students, interns and residents interested in general internal medicine; active SGIM membership required. Abstract presentation is not mandatory.",
       "url": "https://www.sgim.org/professional-career-development/programs/trainee-engagement-programs/",
       "conferenceId": "sgim27",
-      "note": "SGIM says the 2027 scholarship program will open in December 2026; an exact day and application deadline are not yet published. The February 19, 2026 deadline shown on the page belongs to the prior cycle.",
+      "note": "SGIM says the 2027 scholarship program will open in December 2026; an exact day and application deadline are not listed. The February 19, 2026 deadline shown on the page belongs to the prior cycle.",
       "flag": null,
       "specialties": [
         "Internal Medicine"
@@ -12442,7 +12450,7 @@ window.RISE_DATA = {
       "open": null,
       "lastVerified": "2026-10-12",
       "verificationSource": "https://www.sgim.org/professional-career-development/programs/trainee-engagement-programs/",
-      "verificationNote": "2027 opening month confirmed; exact date and deadline not yet verified.",
+      "verificationNote": "2027 opening month confirmed; exact date and deadline not listed.",
       "fieldSources": {}
     },
     {

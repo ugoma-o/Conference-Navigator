@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Cardiology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-epi27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Abstracts open · AHA EPI|Lifestyle 2027
+DESCRIPTION:AHA EPI|Lifestyle 2027\nAbstracts open · 2026-07-29\nhttps://p
+ rofessional.heart.org/en/meetings/epi-lifestyle/abstracts-and-awards
+URL:https://professional.heart.org/en/meetings/epi-lifestyle/abstracts-and-
+ awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acc27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Abstracts open · ACC.27 / World Congress of Cardiology
+DESCRIPTION:ACC.27 / World Congress of Cardiology\nAbstracts open · 2026-0
+ 8-25\nhttps://accscientificsession.acc.org/Submit-Your-Science/Abstracts
+URL:https://accscientificsession.acc.org/Submit-Your-Science/Abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-hrs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Abstracts open · Heart Rhythm 2027
+DESCRIPTION:Heart Rhythm 2027\nAbstracts open · 2026-10-01\nhttps://hrsonl
+ ine.my.site.com/helpcenter/s/article/What-are-the-important-dates-and-dead
+ lines-for-Heart-Rhythm-2027
+URL:https://hrsonline.my.site.com/helpcenter/s/article/What-are-the-importa
+ nt-dates-and-deadlines-for-Heart-Rhythm-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Abstract deadline · ACC.27 / World Congress of Cardiology · 1:00 
+ PM ET
+DESCRIPTION:ACC.27 / World Congress of Cardiology\nAbstract deadline · 202
+ 6-10-08\nClosing time · 1:00 PM ET\nhttps://accscientificsession.acc.org/
+ Submit-Your-Science/Abstracts
+URL:https://accscientificsession.acc.org/Submit-Your-Science/Abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-epi27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Abstract deadline · AHA EPI|Lifestyle 2027 · 6:00 PM CT
+DESCRIPTION:AHA EPI|Lifestyle 2027\nAbstract deadline · 2026-10-14\nClosin
+ g time · 6:00 PM CT\nhttps://professional.heart.org/en/professional-membe
+ rship/awards-and-lectures/epi-council-early-career-travel-stipend-for-epi-
+ lifetstyle-scientific-sessions-abstract-required
+URL:https://professional.heart.org/en/professional-membership/awards-and-le
+ ctures/epi-council-early-career-travel-stipend-for-epi-lifetstyle-scientif
+ ic-sessions-abstract-required
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-flacc27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Abstracts open · Florida ACC FIT Forum & Jeopardy 2027
+DESCRIPTION:Florida ACC FIT Forum & Jeopardy 2027\nAbstracts open · 2026-1
+ 1-09\nhttps://www.accfl.org/Fit-Forum
+URL:https://www.accfl.org/Fit-Forum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-scai27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Abstracts open · SCAI Scientific Sessions 2027
+DESCRIPTION:SCAI Scientific Sessions 2027\nAbstracts open · 2026-11-17\nht
+ tps://www.scai.org/education-and-events/events-schedule/scai-2027-scientif
+ ic-sessions-avls-annual-congress/call
+URL:https://www.scai.org/education-and-events/events-schedule/scai-2027-sci
+ entific-sessions-avls-annual-congress/call
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-flacc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Abstract deadline · Florida ACC FIT Forum & Jeopardy 2027
+DESCRIPTION:Florida ACC FIT Forum & Jeopardy 2027\nAbstract deadline · 202
+ 6-12-07\nCheck the organizer’s cutoff time.\nhttps://accfl.org/Fit-Forum
+URL:https://accfl.org/Fit-Forum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-esc27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Abstracts open · ESC Congress 2027
+DESCRIPTION:ESC Congress 2027\nAbstracts open · 2026-12-15\nhttps://www.es
+ cardio.org/events/congresses/esc-congress/call-for-science/abstracts/
+URL:https://www.escardio.org/events/congresses/esc-congress/call-for-scienc
+ e/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-hrs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Abstract deadline · Heart Rhythm 2027 · 11:59 PM EST
+DESCRIPTION:Heart Rhythm 2027\nAbstract deadline · 2026-12-16\nClosing tim
+ e · 11:59 PM EST\nhttps://hrsonline.my.site.com/helpcenter/s/article/What
+ -are-the-important-dates-and-deadlines-for-Heart-Rhythm-2027
+URL:https://hrsonline.my.site.com/helpcenter/s/article/What-are-the-importa
+ nt-dates-and-deadlines-for-Heart-Rhythm-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-scai27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Abstract deadline · SCAI Scientific Sessions 2027
+DESCRIPTION:SCAI Scientific Sessions 2027\nAbstract deadline · 2027-01-12\
+ nCheck the organizer’s cutoff time.\nhttps://www.scai.org/education-and-
+ events/events-schedule/scai-2027-scientific-sessions-avls-annual-congress/
+ call
+URL:https://www.scai.org/education-and-events/events-schedule/scai-2027-sci
+ entific-sessions-avls-annual-congress/call
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · SCAI Scientific Sessions 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · SCAI Scientific Sessions 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · SCAI Scientific Sessions 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ahabcvs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Abstracts open · AHA Basic Cardiovascular Sciences Sessions 2027
+DESCRIPTION:AHA Basic Cardiovascular Sciences Sessions 2027\nAbstracts open
+  · 2027-01-20\nhttps://professional.heart.org/en/meetings/basic-cardiovas
+ cular-sciences/abstracts-and-awards
+URL:https://professional.heart.org/en/meetings/basic-cardiovascular-science
+ s/abstracts-and-awards
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · AHA Basic Cardiovascular Sciences Sessi
+ ons 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ahavascular27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Abstracts open · AHA Vascular Discovery 2027
+DESCRIPTION:AHA Vascular Discovery 2027\nAbstracts open · 2027-01-20\nhttp
+ s://professional.heart.org/en/meetings/vascular-discovery-from-genes-to-me
+ dicine
+URL:https://professional.heart.org/en/meetings/vascular-discovery-from-gene
+ s-to-medicine
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · AHA Vascular Discovery 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-esc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Abstract deadline · ESC Congress 2027 · 12:00 PM CET
+DESCRIPTION:ESC Congress 2027\nAbstract deadline · 2027-03-01\nClosing tim
+ e · 12:00 PM CET\nhttps://www.escardio.org/events/congresses/esc-congress
+ /call-for-science/abstracts/
+URL:https://www.escardio.org/events/congresses/esc-congress/call-for-scienc
+ e/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ESC Congress 2027 · 12:00 PM CE
+ T
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ESC Congress 2027 · 12:00 PM CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ESC Congress 2027 · 12:00 PM CET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ahabcvs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Abstract deadline · AHA Basic Cardiovascular Sciences Sessions 202
+ 7
+DESCRIPTION:AHA Basic Cardiovascular Sciences Sessions 2027\nAbstract deadl
+ ine · 2027-03-17\nCheck the organizer’s cutoff time.\nhttps://professio
+ nal.heart.org/en/meetings/basic-cardiovascular-sciences/abstracts-and-awar
+ ds
+URL:https://professional.heart.org/en/meetings/basic-cardiovascular-science
+ s/abstracts-and-awards
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · AHA Basic Cardiovascular Science
+ s Sessions 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · AHA Basic Cardiovascular Sciences
+  Sessions 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · AHA Basic Cardiovascular Sciences Se
+ ssions 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ahavascular27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Abstract deadline · AHA Vascular Discovery 2027
+DESCRIPTION:AHA Vascular Discovery 2027\nAbstract deadline · 2027-03-17\nC
+ heck the organizer’s cutoff time.\nhttps://professional.heart.org/en/mee
+ tings/vascular-discovery-from-genes-to-medicine
+URL:https://professional.heart.org/en/meetings/vascular-discovery-from-gene
+ s-to-medicine
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · AHA Vascular Discovery 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · AHA Vascular Discovery 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · AHA Vascular Discovery 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

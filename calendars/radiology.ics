@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Radiology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-arrs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Abstract deadline · ARRS Annual Meeting 2027
+DESCRIPTION:ARRS Annual Meeting 2027\nAbstract deadline · 2026-08-28\nChec
+ k the organizer’s cutoff time.\nhttps://www2.arrs.org/am27/call-for-abst
+ racts-arrs-2027/
+URL:https://www2.arrs.org/am27/call-for-abstracts-arrs-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-assr27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Abstract deadline · American Society of Spine Radiology Annual Sym
+ posium 2027
+DESCRIPTION:American Society of Spine Radiology Annual Symposium 2027\nAbst
+ ract deadline · 2026-10-25\nCheck the organizer’s cutoff time.\nhttps:/
+ /www.theassr.org/call-for-abstracts
+URL:https://www.theassr.org/call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asnr27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Abstract deadline · ASHNR/ASNR Joint Annual Meeting 2027 · 11:59 
+ PM ET
+DESCRIPTION:ASHNR/ASNR Joint Annual Meeting 2027\nAbstract deadline · 2026
+ -11-11\nClosing time · 11:59 PM ET\nhttps://www.asnr.org/ashnr-asnr-2027-
+ call-for-abstracts/
+URL:https://www.asnr.org/ashnr-asnr-2027-call-for-abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-radiology27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abstracts open · Florida Radiological Society Annual Meeting 2027
+DESCRIPTION:Florida Radiological Society Annual Meeting 2027\nAbstracts ope
+ n · 2027-01-04\nhttps://www.flrad.org/resident-poster-session/
+URL:https://www.flrad.org/resident-poster-session/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · Florida Radiological Society Annual Mee
+ ting 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-snmmi27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abstract deadline · SNMMI Annual Meeting 2027 · 11:59 PM ET
+DESCRIPTION:SNMMI Annual Meeting 2027\nAbstract deadline · 2027-01-11\nClo
+ sing time · 11:59 PM ET\nhttps://snmmi.org/AM/AM/Scientific-Program/Post_
+ Abstracts.aspx?hkey=78ce72fc-6bed-4475-8cda-7bebc806ae76
+URL:https://snmmi.org/AM/AM/Scientific-Program/Post_Abstracts.aspx?hkey=78c
+ e72fc-6bed-4475-8cda-7bebc806ae76
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · SNMMI Annual Meeting 2027 · 11:
+ 59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · SNMMI Annual Meeting 2027 · 11:5
+ 9 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · SNMMI Annual Meeting 2027 · 11:59 P
+ M ET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-rsna27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Abstracts open · RSNA Annual Meeting 2027
+DESCRIPTION:RSNA Annual Meeting 2027\nAbstracts open · 2027-02-17\nhttps:/
+ /www.rsna.org/annual-meeting/abstract-submission
+URL:https://www.rsna.org/annual-meeting/abstract-submission
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · RSNA Annual Meeting 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-rsna27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Abstract deadline · RSNA Annual Meeting 2027 · 12:00 PM CT
+DESCRIPTION:RSNA Annual Meeting 2027\nAbstract deadline · 2027-05-05\nClos
+ ing time · 12:00 PM CT\nhttps://www.rsna.org/annual-meeting/abstract-subm
+ ission
+URL:https://www.rsna.org/annual-meeting/abstract-submission
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · RSNA Annual Meeting 2027 · 12:0
+ 0 PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · RSNA Annual Meeting 2027 · 12:00
+  PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · RSNA Annual Meeting 2027 · 12:00 PM
+  CT
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-radiology27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Abstract deadline · Florida Radiological Society Annual Meeting 20
+ 27 · 12:00 PM ET
+DESCRIPTION:Florida Radiological Society Annual Meeting 2027\nAbstract dead
+ line · 2027-05-14\nClosing time · 12:00 PM ET\nhttps://www.flrad.org/res
+ ident-poster-session/
+URL:https://www.flrad.org/resident-poster-session/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Florida Radiological Society Ann
+ ual Meeting 2027 · 12:00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Florida Radiological Society Annu
+ al Meeting 2027 · 12:00 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Florida Radiological Society Annual 
+ Meeting 2027 · 12:00 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Allergy & Immunology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aaaa27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:Abstracts open · AAAAI Annual Meeting 2027
+DESCRIPTION:AAAAI Annual Meeting 2027\nAbstracts open · 2026-06-26\nhttps:
+ //annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.png
+URL:https://annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.pn
+ g
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aaaai-discovery27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:Abstracts open · AAAAI Discovery 2027
+DESCRIPTION:AAAAI Discovery 2027\nAbstracts open · 2026-06-26\nhttps://ann
+ ualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.png
+URL:https://annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.pn
+ g
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aaaa27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Abstract deadline · AAAAI Annual Meeting 2027 · 11:59 PM CT
+DESCRIPTION:AAAAI Annual Meeting 2027\nAbstract deadline · 2026-08-27\nClo
+ sing time · 11:59 PM CT\nhttps://annualmeeting.aaaai.org/UserFiles/file/A
+ bstractSubmissionGuide.pdf
+URL:https://annualmeeting.aaaai.org/UserFiles/file/AbstractSubmissionGuide.
+ pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aaaai-discovery27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Abstract deadline · AAAAI Discovery 2027 · 11:59 PM CT
+DESCRIPTION:AAAAI Discovery 2027\nAbstract deadline · 2026-11-02\nClosing 
+ time · 11:59 PM CT\nhttps://annualmeeting.aaaai.org/attendee/discovery-pr
+ ogram
+URL:https://annualmeeting.aaaai.org/attendee/discovery-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-eaaci27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abstract deadline · EAACI Congress 2027 · 23:59 CET
+DESCRIPTION:EAACI Congress 2027\nAbstract deadline · 2027-01-11\nClosing t
+ ime · 23:59 CET\nhttps://eaaci.org/events_congress/eaaci-congress-2027/ab
+ stracts-scholarships/abstract-submission/
+URL:https://eaaci.org/events_congress/eaaci-congress-2027/abstracts-scholar
+ ships/abstract-submission/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · EAACI Congress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · EAACI Congress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · EAACI Congress 2027 · 23:59 CET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

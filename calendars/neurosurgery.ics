@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Neurosurgery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aans27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:Abstracts open · AANS Annual Scientific Meeting 2027
+DESCRIPTION:AANS Annual Scientific Meeting 2027\nAbstracts open · 2026-07-
+ 22\nhttps://annualmeeting.aans.org/abstract-center/
+URL:https://annualmeeting.aans.org/abstract-center/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aans27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Abstract deadline · AANS Annual Scientific Meeting 2027 · 11:59 p
+ .m. ET
+DESCRIPTION:AANS Annual Scientific Meeting 2027\nAbstract deadline · 2026-
+ 10-04\nClosing time · 11:59 p.m. ET\nhttps://annualmeeting.aans.org/abstr
+ act-center/
+URL:https://annualmeeting.aans.org/abstract-center/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-wfns27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Abstracts open · WFNS World Congress of Neurosurgery 2027
+DESCRIPTION:WFNS World Congress of Neurosurgery 2027\nAbstracts open · 202
+ 6-11-16\nhttps://www.wfns2027bali.org/submission
+URL:https://www.wfns2027bali.org/submission
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-wfns27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Abstract deadline · WFNS World Congress of Neurosurgery 2027
+DESCRIPTION:WFNS World Congress of Neurosurgery 2027\nAbstract deadline · 
+ 2027-06-30\nCheck the organizer’s cutoff time.\nhttps://www.wfns2027bali
+ .org/submission
+URL:https://www.wfns2027bali.org/submission
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · WFNS World Congress of Neurosurg
+ ery 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · WFNS World Congress of Neurosurge
+ ry 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · WFNS World Congress of Neurosurgery 
+ 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

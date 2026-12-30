@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Cardiothoracic Surgery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-sts27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Abstract deadline · STS Annual Meeting 2027
+DESCRIPTION:STS Annual Meeting 2027\nAbstract deadline · 2026-08-31\nCheck
+  the organizer’s cutoff time.\nhttps://www.sts.org/annual-meeting-faq
+URL:https://www.sts.org/annual-meeting-faq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aats27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Abstract deadline · AATS 107th Annual Meeting 2027
+DESCRIPTION:AATS 107th Annual Meeting 2027\nAbstract deadline · 2026-10-13
+ \nCheck the organizer’s cutoff time.\nhttps://events.aats.org/am27
+URL:https://events.aats.org/am27
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

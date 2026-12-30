@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Obstetrics & Gynecology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-smfm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:Abstracts open · SMFM Pregnancy Meeting 2027
+DESCRIPTION:SMFM Pregnancy Meeting 2027\nAbstracts open · 2026-07-10\nhttp
+ s://smfm2027.eventscribe.net/aaStatic.asp?SFP=WUZHRU1WTUZAMjY1NDVAQWJzdHJh
+ Y3Rz
+URL:https://smfm2027.eventscribe.net/aaStatic.asp?SFP=WUZHRU1WTUZAMjY1NDVAQ
+ WJzdHJhY3Rz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sgo27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:Abstracts open · SGO Annual Meeting on Gynecologic Cancer 2027
+DESCRIPTION:SGO Annual Meeting on Gynecologic Cancer 2027\nAbstracts open 
+ · 2026-07-13\nhttps://www.sgo.org/events/abstracts/
+URL:https://www.sgo.org/events/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-creog-apgo27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Abstract deadline · CREOG & APGO Annual Meeting 2027 · 5:00 PM ET
+DESCRIPTION:CREOG & APGO Annual Meeting 2027\nAbstract deadline · 2026-08-
+ 04\nClosing time · 5:00 PM ET\nhttps://apgo.org/news/729549/2027-CREOG--A
+ PGO-Annual-Meeting-Submit-an-Abstract.htm
+URL:https://apgo.org/news/729549/2027-CREOG--APGO-Annual-Meeting-Submit-an-
+ Abstract.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-smfm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Abstract deadline · SMFM Pregnancy Meeting 2027 · 9:00 PM ET
+DESCRIPTION:SMFM Pregnancy Meeting 2027\nAbstract deadline · 2026-09-14\nC
+ losing time · 9:00 PM ET\nhttps://smfm2027.eventscribe.net/aaStatic.asp?S
+ FP=WUZHRU1WTUZAMjY1NDVAQWJzdHJhY3Rz
+URL:https://smfm2027.eventscribe.net/aaStatic.asp?SFP=WUZHRU1WTUZAMjY1NDVAQ
+ WJzdHJhY3Rz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sgo27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Abstract deadline · SGO Annual Meeting on Gynecologic Cancer 2027 
+ · 11:59 PM CT
+DESCRIPTION:SGO Annual Meeting on Gynecologic Cancer 2027\nAbstract deadlin
+ e · 2026-09-21\nClosing time · 11:59 PM CT\nhttps://www.sgo.org/events/a
+ bstracts/
+URL:https://www.sgo.org/events/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Emergency Medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aaem27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:Abstracts open · AAEM Scientific Assembly 2027
+DESCRIPTION:AAEM Scientific Assembly 2027\nAbstracts open · 2026-08-19\nht
+ tps://www.aaem.org/aaem27/education/research-abstracts-case-reports/
+URL:https://www.aaem.org/aaem27/education/research-abstracts-case-reports/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-naemsp27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Abstract deadline · NAEMSP Annual Meeting 2027
+DESCRIPTION:NAEMSP Annual Meeting 2027\nAbstract deadline · 2026-09-01\nCh
+ eck the organizer’s cutoff time.\nhttps://naemsp.org/annual-meeting/call
+ -for-abstracts/
+URL:https://naemsp.org/annual-meeting/call-for-abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aaem27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Abstract deadline · AAEM Scientific Assembly 2027 · 10:59 PM CT
+DESCRIPTION:AAEM Scientific Assembly 2027\nAbstract deadline · 2026-09-23\
+ nClosing time · 10:59 PM CT\nhttps://www.aaem.org/aaem27/education/resear
+ ch-abstracts-case-reports/
+URL:https://www.aaem.org/aaem27/education/research-abstracts-case-reports/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-saem27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Abstracts open · SAEM Annual Meeting 2027
+DESCRIPTION:SAEM Annual Meeting 2027\nAbstracts open · 2026-11-02\nhttps:/
+ /www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation
+ /education/abstracts
+URL:https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-
+ navigation/education/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-saem27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Abstract deadline · SAEM Annual Meeting 2027
+DESCRIPTION:SAEM Annual Meeting 2027\nAbstract deadline · 2027-01-05\nChec
+ k the organizer’s cutoff time.\nhttps://www.saem.org/meetings-and-events
+ /annual-meeting/annual-meeting-navigation/education/abstracts
+URL:https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-
+ navigation/education/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · SAEM Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · SAEM Annual Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

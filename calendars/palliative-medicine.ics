@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Palliative Medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aahpm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Abstracts open · AAHPM Annual Assembly of Hospice and Palliative C
+ are 2027
+DESCRIPTION:AAHPM Annual Assembly of Hospice and Palliative Care 2027\nAbst
+ racts open · 2026-06-15\nhttps://aahpm.org/education-events/annual-assemb
+ ly/summer-abstract-call/
+URL:https://aahpm.org/education-events/annual-assembly/summer-abstract-call
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aahpm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:Abstract deadline · AAHPM Annual Assembly of Hospice and Palliativ
+ e Care 2027 · 11:59 p.m. PT
+DESCRIPTION:AAHPM Annual Assembly of Hospice and Palliative Care 2027\nAbst
+ ract deadline · 2026-07-07\nClosing time · 11:59 p.m. PT\nhttps://aahpm.
+ org/education-events/annual-assembly/summer-abstract-call/
+URL:https://aahpm.org/education-events/annual-assembly/summer-abstract-call
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

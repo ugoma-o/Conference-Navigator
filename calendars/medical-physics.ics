@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Medical Physics
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aapmspring27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:Abstracts open · AAPM Spring Clinical Meeting 2027
+DESCRIPTION:AAPM Spring Clinical Meeting 2027\nAbstracts open · 2026-08-05
+ \nhttps://site.aapm.org/springclinical/2027/program
+URL:https://site.aapm.org/springclinical/2027/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aapmspring27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Abstract deadline · AAPM Spring Clinical Meeting 2027 · 8:00 PM E
+ T
+DESCRIPTION:AAPM Spring Clinical Meeting 2027\nAbstract deadline · 2026-09
+ -16\nClosing time · 8:00 PM ET\nhttps://site.aapm.org/springclinical/2027
+ /program
+URL:https://site.aapm.org/springclinical/2027/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aapm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Abstracts open · AAPM Annual Meeting & Exhibition 2027
+DESCRIPTION:AAPM Annual Meeting & Exhibition 2027\nAbstracts open · 2026-1
+ 1-10\nhttps://site.aapm.org/annual-meeting/2027
+URL:https://site.aapm.org/annual-meeting/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aapm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Abstract deadline · AAPM Annual Meeting & Exhibition 2027
+DESCRIPTION:AAPM Annual Meeting & Exhibition 2027\nAbstract deadline · 202
+ 7-01-26\nCheck the organizer’s cutoff time.\nhttps://site.aapm.org/annua
+ l-meeting/2027
+URL:https://site.aapm.org/annual-meeting/2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · AAPM Annual Meeting & Exhibition
+  2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · AAPM Annual Meeting & Exhibition 
+ 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · AAPM Annual Meeting & Exhibition 202
+ 7
+END:VALARM
+END:VEVENT
+END:VCALENDAR

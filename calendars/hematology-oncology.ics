@@ -1,0 +1,354 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Hematology & Oncology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-ash26-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:Abstracts open · ASH Annual Meeting 2026
+DESCRIPTION:ASH Annual Meeting 2026\nAbstracts open · 2026-06-02\nhttps://
+ www.hematology.org/meetings/annual-meeting/abstracts
+URL:https://www.hematology.org/meetings/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascogi27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:Abstracts open · ASCO GI Cancers Symposium 2027
+DESCRIPTION:ASCO GI Cancers Symposium 2027\nAbstracts open · 2026-07-28\nh
+ ttps://www.asco.org/meetings-education/meetings/abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ash26-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Abstract deadline · ASH Annual Meeting 2026 · 11:59 p.m. Pacific 
+ time
+DESCRIPTION:ASH Annual Meeting 2026\nAbstract deadline · 2026-08-04\nClosi
+ ng time · 11:59 p.m. Pacific time\nhttps://www.hematology.org/meetings/an
+ nual-meeting/abstracts
+URL:https://www.hematology.org/meetings/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-tandem27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Abstracts open · Tandem Transplantation & Cellular Therapy Meeting
+ s 2027
+DESCRIPTION:Tandem Transplantation & Cellular Therapy Meetings 2027\nAbstra
+ cts open · 2026-08-18\nhttps://www.tandemmeetings.com/Abstracts/Abstract-
+ Information
+URL:https://www.tandemmeetings.com/Abstracts/Abstract-Information
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascogu27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:Abstracts open · ASCO GU Cancers Symposium 2027
+DESCRIPTION:ASCO GU Cancers Symposium 2027\nAbstracts open · 2026-08-19\nh
+ ttps://www.asco.org/meetings-education/meetings/abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascogi27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Abstract deadline · ASCO GI Cancers Symposium 2027 · 11:59 PM ET
+DESCRIPTION:ASCO GI Cancers Symposium 2027\nAbstract deadline · 2026-09-22
+ \nClosing time · 11:59 PM ET\nhttps://www.asco.org/meetings-education/mee
+ tings/abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aacr27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Abstracts open · AACR Annual Meeting 2027
+DESCRIPTION:AACR Annual Meeting 2027\nAbstracts open · 2026-09-28\nhttps:/
+ /www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/
+URL:https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-tandem27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Abstract deadline · Tandem Transplantation & Cellular Therapy Meet
+ ings 2027 · 11:59 PM CT
+DESCRIPTION:Tandem Transplantation & Cellular Therapy Meetings 2027\nAbstra
+ ct deadline · 2026-10-09\nClosing time · 11:59 PM CT\nhttps://www.tandem
+ meetings.com/Abstracts/Abstract-Information
+URL:https://www.tandemmeetings.com/Abstracts/Abstract-Information
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascogu27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Abstract deadline · ASCO GU Cancers Symposium 2027 · 11:59 PM ET
+DESCRIPTION:ASCO GU Cancers Symposium 2027\nAbstract deadline · 2026-10-13
+ \nClosing time · 11:59 PM ET\nhttps://www.asco.org/meetings-education/mee
+ tings/abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asco27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Abstracts open · ASCO Annual Meeting 2027
+DESCRIPTION:ASCO Annual Meeting 2027\nAbstracts open · 2026-11-04\nhttps:/
+ /www.asco.org/meetings-education/meetings/abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aacrras27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Abstract deadline · AACR Special Conference: Targeting RAS 2027 ·
+  1:00 PM ET
+DESCRIPTION:AACR Special Conference: Targeting RAS 2027\nAbstract deadline 
+ · 2026-11-09\nClosing time · 1:00 PM ET\nhttps://www.aacr.org/meeting/aa
+ cr-special-conference-in-cancer-research-targeting-ras-mechanisms-novel-th
+ erapeutics-and-clinical-impact/
+URL:https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research
+ -targeting-ras-mechanisms-novel-therapeutics-and-clinical-impact/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aacr27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Abstract deadline · AACR Annual Meeting 2027 · 11:59 PM ET
+DESCRIPTION:AACR Annual Meeting 2027\nAbstract deadline · 2026-11-10\nClos
+ ing time · 11:59 PM ET\nhttps://www.aacr.org/meeting/aacr-annual-meeting-
+ 2027/key-dates/
+URL:https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-isth27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Abstracts open · ISTH Congress 2027
+DESCRIPTION:ISTH Congress 2027\nAbstracts open · 2026-11-23\nhttps://www.i
+ sthcongress.org/abstracts
+URL:https://www.isthcongress.org/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascobr27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Abstracts open · ASCO Breakthrough 2027
+DESCRIPTION:ASCO Breakthrough 2027\nAbstracts open · 2026-12-02\nhttps://w
+ ww.asco.org/meetings-education/meetings/abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-eha27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Abstracts open · EHA Congress 2027
+DESCRIPTION:EHA Congress 2027\nAbstracts open · 2027-01-01\nhttps://ehaweb
+ .org/connect-network/eha2027-congress/eha2027-details-and-deadlines
+URL:https://ehaweb.org/connect-network/eha2027-congress/eha2027-details-and
+ -deadlines
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · EHA Congress 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-isth27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abstract deadline · ISTH Congress 2027 · 5:00 PM EST
+DESCRIPTION:ISTH Congress 2027\nAbstract deadline · 2027-01-11\nClosing ti
+ me · 5:00 PM EST\nhttps://www.isthcongress.org/abstracts
+URL:https://www.isthcongress.org/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ISTH Congress 2027 · 5:00 PM ES
+ T
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ISTH Congress 2027 · 5:00 PM EST
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ISTH Congress 2027 · 5:00 PM EST
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asco27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Abstract deadline · ASCO Annual Meeting 2027 · 11:59 PM ET
+DESCRIPTION:ASCO Annual Meeting 2027\nAbstract deadline · 2027-01-26\nClos
+ ing time · 11:59 PM ET\nhttps://www.asco.org/meetings-education/meetings/
+ abstract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ASCO Annual Meeting 2027 · 11:5
+ 9 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ASCO Annual Meeting 2027 · 11:59
+  PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ASCO Annual Meeting 2027 · 11:59 PM
+  ET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ascobr27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Abstract deadline · ASCO Breakthrough 2027 · 11:59 PM ET
+DESCRIPTION:ASCO Breakthrough 2027\nAbstract deadline · 2027-02-23\nClosin
+ g time · 11:59 PM ET\nhttps://www.asco.org/meetings-education/meetings/ab
+ stract-submissions
+URL:https://www.asco.org/meetings-education/meetings/abstract-submissions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ASCO Breakthrough 2027 · 11:59 
+ PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ASCO Breakthrough 2027 · 11:59 P
+ M ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ASCO Breakthrough 2027 · 11:59 PM E
+ T
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-eha27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Abstract deadline · EHA Congress 2027 · 23:59 CET
+DESCRIPTION:EHA Congress 2027\nAbstract deadline · 2027-03-01\nClosing tim
+ e · 23:59 CET\nhttps://ehaweb.org/connect-network/eha2027-congress/eha202
+ 7-details-and-deadlines
+URL:https://ehaweb.org/connect-network/eha2027-congress/eha2027-details-and
+ -deadlines
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · EHA Congress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · EHA Congress 2027 · 23:59 CET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · EHA Congress 2027 · 23:59 CET
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-esmo27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Abstract deadline · ESMO Congress 2027 · 14:00 UTC
+DESCRIPTION:ESMO Congress 2027\nAbstract deadline · 2027-05-11\nClosing ti
+ me · 14:00 UTC\nhttps://www.esmo.org/meeting-calendar/esmo-congress-2027/
+ abstracts
+URL:https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ESMO Congress 2027 · 14:00 UTC
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ESMO Congress 2027 · 14:00 UTC
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ESMO Congress 2027 · 14:00 UTC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

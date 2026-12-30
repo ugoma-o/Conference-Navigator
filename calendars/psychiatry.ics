@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Psychiatry
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-acnp27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Abstract deadline · ACNP Annual Meeting 2027 · 5:00 p.m. CT
+DESCRIPTION:ACNP Annual Meeting 2027\nAbstract deadline · 2026-08-27\nClos
+ ing time · 5:00 p.m. CT\nhttps://acnp.org/annual-meeting/submissions/
+URL:https://acnp.org/annual-meeting/submissions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-epa27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Abstract deadline · European Congress of Psychiatry 2027
+DESCRIPTION:European Congress of Psychiatry 2027\nAbstract deadline · 2026
+ -10-07\nCheck the organizer’s cutoff time.\nhttps://epa-congress.org/abs
+ tract-submission/
+URL:https://epa-congress.org/abstract-submission/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-apa27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Abstracts open · APA Annual Meeting 2027
+DESCRIPTION:APA Annual Meeting 2027\nAbstracts open · 2026-11-12\nhttps://
+ www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelin
+ es/annual-meeting-submission-guidelines/frequently-asked-questions
+URL:https://www.psychiatry.org/psychiatrists/education/meeting-submission-a
+ nd-guidelines/annual-meeting-submission-guidelines/frequently-asked-questi
+ ons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sobp27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Abstract deadline · Society of Biological Psychiatry Annual Meetin
+ g 2027 · 5:00 PM CT
+DESCRIPTION:Society of Biological Psychiatry Annual Meeting 2027\nAbstract 
+ deadline · 2026-11-30\nClosing time · 5:00 PM CT\nhttps://sobp.societyco
+ nference.com/v2/
+URL:https://sobp.societyconference.com/v2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-apa27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Abstract deadline · APA Annual Meeting 2027 · 5:00 PM ET (New Res
+ earch posters)
+DESCRIPTION:APA Annual Meeting 2027\nAbstract deadline · 2027-01-08\nClosi
+ ng time · 5:00 PM ET (New Research posters)\nhttps://www.psychiatry.org/p
+ sychiatrists/education/meeting-submission-and-guidelines/annual-meeting-su
+ bmission-guidelines/frequently-asked-questions
+URL:https://www.psychiatry.org/psychiatrists/education/meeting-submission-a
+ nd-guidelines/annual-meeting-submission-guidelines/frequently-asked-questi
+ ons
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · APA Annual Meeting 2027 · 5:00 
+ PM ET (New Research posters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · APA Annual Meeting 2027 · 5:00 P
+ M ET (New Research posters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · APA Annual Meeting 2027 · 5:00 PM E
+ T (New Research posters)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-psych27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Abstract deadline · Florida Psychiatric Society Spring CME Meeting
+  2027
+DESCRIPTION:Florida Psychiatric Society Spring CME Meeting 2027\nAbstract d
+ eadline · 2027-01-22\nCheck the organizer’s cutoff time.\nhttps://www.f
+ loridapsych.org/general/custom.asp?page=JohnEAdamsAward
+URL:https://www.floridapsych.org/general/custom.asp?page=JohnEAdamsAward
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Florida Psychiatric Society Spri
+ ng CME Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Florida Psychiatric Society Sprin
+ g CME Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Florida Psychiatric Society Spring C
+ ME Meeting 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aacap27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Abstract deadline · AACAP Annual Meeting 2027
+DESCRIPTION:AACAP Annual Meeting 2027\nAbstract deadline · 2027-02-11\nChe
+ ck the organizer’s cutoff time.\nhttps://aacap.org/AACAP/AACAP/CME_and_M
+ eetings/Annual_Meeting/AM27.aspx
+URL:https://aacap.org/AACAP/AACAP/CME_and_Meetings/Annual_Meeting/AM27.aspx
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · AACAP Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · AACAP Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · AACAP Annual Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Ophthalmology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-agsglaucoma27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:Abstracts open · American Glaucoma Society Annual Meeting 2027
+DESCRIPTION:American Glaucoma Society Annual Meeting 2027\nAbstracts open 
+ · 2026-09-02\nhttps://www.americanglaucomasociety.net/meetings-events/ann
+ ual-meeting/abstracts
+URL:https://www.americanglaucomasociety.net/meetings-events/annual-meeting/
+ abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-arvo27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Abstracts open · ARVO Annual Meeting 2027
+DESCRIPTION:ARVO Annual Meeting 2027\nAbstracts open · 2026-10-16\nhttps:/
+ /www.arvo.org/annual-meeting/about
+URL:https://www.arvo.org/annual-meeting/about
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-agsglaucoma27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Abstract deadline · American Glaucoma Society Annual Meeting 2027 
+ · 11:59 PM CT (general submissions)
+DESCRIPTION:American Glaucoma Society Annual Meeting 2027\nAbstract deadlin
+ e · 2026-10-19\nClosing time · 11:59 PM CT (general submissions)\nhttps:
+ //www.americanglaucomasociety.net/meetings-events/annual-meeting/abstracts
+URL:https://www.americanglaucomasociety.net/meetings-events/annual-meeting/
+ abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-wgc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Abstract deadline · World Glaucoma Congress 2027 · 23:59 CET
+DESCRIPTION:World Glaucoma Congress 2027\nAbstract deadline · 2026-10-19\n
+ Closing time · 23:59 CET\nhttps://worldglaucomacongress.org/abstracts/
+URL:https://worldglaucomacongress.org/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asrs27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Abstracts open · ASRS Annual Meeting 2027
+DESCRIPTION:ASRS Annual Meeting 2027\nAbstracts open · 2026-12-03\nhttps:/
+ /www.asrs.org/annual-meeting
+URL:https://www.asrs.org/annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-arvo27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Abstract deadline · ARVO Annual Meeting 2027 · 5:00 PM ET
+DESCRIPTION:ARVO Annual Meeting 2027\nAbstract deadline · 2026-12-04\nClos
+ ing time · 5:00 PM ET\nhttps://www.arvo.org/annual-meeting/about
+URL:https://www.arvo.org/annual-meeting/about
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asrs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Abstract deadline · ASRS Annual Meeting 2027 · 11:59 PM CT
+DESCRIPTION:ASRS Annual Meeting 2027\nAbstract deadline · 2027-01-28\nClos
+ ing time · 11:59 PM CT\nhttps://www.asrs.org/annual-meeting/abstracts
+URL:https://www.asrs.org/annual-meeting/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ASRS Annual Meeting 2027 · 11:5
+ 9 PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ASRS Annual Meeting 2027 · 11:59
+  PM CT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ASRS Annual Meeting 2027 · 11:59 PM
+  CT
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aao-oph27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Abstracts open · AAO Annual Meeting 2027 (Ophthalmology)
+DESCRIPTION:AAO Annual Meeting 2027 (Ophthalmology)\nAbstracts open · 2027
+ -03-11\nhttps://www.aao.org/annual-meeting/presenter/paper-submission-inst
+ ructions
+URL:https://www.aao.org/annual-meeting/presenter/paper-submission-instructi
+ ons
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · AAO Annual Meeting 2027 (Ophthalmology)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aao-oph27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Abstract deadline · AAO Annual Meeting 2027 (Ophthalmology)
+DESCRIPTION:AAO Annual Meeting 2027 (Ophthalmology)\nAbstract deadline · 2
+ 027-04-13\nCheck the organizer’s cutoff time.\nhttps://www.aao.org/annua
+ l-meeting/presenter/paper-submission-instructions
+URL:https://www.aao.org/annual-meeting/presenter/paper-submission-instructi
+ ons
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · AAO Annual Meeting 2027 (Ophthal
+ mology)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · AAO Annual Meeting 2027 (Ophthalm
+ ology)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · AAO Annual Meeting 2027 (Ophthalmolo
+ gy)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

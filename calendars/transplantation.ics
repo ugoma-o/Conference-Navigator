@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Transplantation
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-ishlt27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Abstracts open · ISHLT 47th Annual Meeting & Scientific Sessions 2
+ 027
+DESCRIPTION:ISHLT 47th Annual Meeting & Scientific Sessions 2027\nAbstracts
+  open · 2026-08-03\nhttps://www.ishlt.org/annual-meeting
+URL:https://www.ishlt.org/annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-atc27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:Abstracts open · American Transplant Congress 2027
+DESCRIPTION:American Transplant Congress 2027\nAbstracts open · 2026-08-24
+ \nhttps://www.atcmeeting.org/Learn/Calls-for-Content/Abstract-Program
+URL:https://www.atcmeeting.org/Learn/Calls-for-Content/Abstract-Program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ishlt27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:Abstract deadline · ISHLT 47th Annual Meeting & Scientific Session
+ s 2027 · 11:59 PM ET
+DESCRIPTION:ISHLT 47th Annual Meeting & Scientific Sessions 2027\nAbstract 
+ deadline · 2026-09-29\nClosing time · 11:59 PM ET\nhttps://www.ishlt.org
+ /about/news-detail/2026/08/03/now-open--ishlt2027-call-for-abstracts
+URL:https://www.ishlt.org/about/news-detail/2026/08/03/now-open--ishlt2027-
+ call-for-abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-atc27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Abstract deadline · American Transplant Congress 2027 · 11:59 PM 
+ PT
+DESCRIPTION:American Transplant Congress 2027\nAbstract deadline · 2026-11
+ -19\nClosing time · 11:59 PM PT\nhttps://www.atcmeeting.org/Learn/Calls-f
+ or-Content/Abstract-Program
+URL:https://www.atcmeeting.org/Learn/Calls-for-Content/Abstract-Program
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

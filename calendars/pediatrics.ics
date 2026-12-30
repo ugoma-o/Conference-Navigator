@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Pediatrics
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-pas27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:Abstracts open · Pediatric Academic Societies Meeting 2027
+DESCRIPTION:Pediatric Academic Societies Meeting 2027\nAbstracts open · 20
+ 26-08-12\nhttps://www.pas-meeting.org/2027-key-dates/
+URL:https://www.pas-meeting.org/2027-key-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-pas27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Abstract deadline · Pediatric Academic Societies Meeting 2027 · 1
+ 1:59 PM CT
+DESCRIPTION:Pediatric Academic Societies Meeting 2027\nAbstract deadline ·
+  2026-11-02\nClosing time · 11:59 PM CT\nhttps://www.pas-meeting.org/2027
+ -key-dates/
+URL:https://www.pas-meeting.org/2027-key-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-phm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abstracts open · Pediatric Hospital Medicine Meeting 2027
+DESCRIPTION:Pediatric Hospital Medicine Meeting 2027\nAbstracts open · 202
+ 7-01-11\nhttps://www.academicpeds.org/events/phmmeeting/phmmeeting2027-key
+ dates/
+URL:https://www.academicpeds.org/events/phmmeeting/phmmeeting2027-keydates/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · Pediatric Hospital Medicine Meeting 202
+ 7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-phm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Abstract deadline · Pediatric Hospital Medicine Meeting 2027
+DESCRIPTION:Pediatric Hospital Medicine Meeting 2027\nAbstract deadline · 
+ 2027-02-10\nCheck the organizer’s cutoff time.\nhttps://www.academicpeds
+ .org/events/phmmeeting/phmmeeting2027-keydates/
+URL:https://www.academicpeds.org/events/phmmeeting/phmmeeting2027-keydates/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Pediatric Hospital Medicine Meet
+ ing 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Pediatric Hospital Medicine Meeti
+ ng 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Pediatric Hospital Medicine Meeting 
+ 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aap27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Abstract deadline · AAP National Conference & Exhibition 2027
+DESCRIPTION:AAP National Conference & Exhibition 2027\nAbstract deadline ·
+  2027-04-09\nCheck the organizer’s cutoff time.\nhttps://aapexperience.o
+ rg/abstracts/
+URL:https://aapexperience.org/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · AAP National Conference & Exhibi
+ tion 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · AAP National Conference & Exhibit
+ ion 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · AAP National Conference & Exhibition
+  2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

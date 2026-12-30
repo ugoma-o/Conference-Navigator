@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Geriatrics
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-ags27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Abstract deadline · AGS Annual Scientific Meeting 2027 · 11:59 PM
+  ET
+DESCRIPTION:AGS Annual Scientific Meeting 2027\nAbstract deadline · 2026-1
+ 2-02\nClosing time · 11:59 PM ET\nhttps://www.meeting.americangeriatrics.
+ org/submissions
+URL:https://www.meeting.americangeriatrics.org/submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-gsa27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Abstracts open · GSA Annual Scientific Meeting 2027
+DESCRIPTION:GSA Annual Scientific Meeting 2027\nAbstracts open · 2027-02-0
+ 1\nhttps://www.geron.org/home-original
+URL:https://www.geron.org/home-original
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstracts open today · GSA Annual Scientific Meeting 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-geriatric27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Abstract deadline · Florida Geriatrics Society Annual Symposium 20
+ 27 · 11:59 PM ET
+DESCRIPTION:Florida Geriatrics Society Annual Symposium 2027\nAbstract dead
+ line · 2027-03-31\nClosing time · 11:59 PM ET\nhttps://www.floridageriat
+ ricssociety.org/Call-for-Abstracts
+URL:https://www.floridageriatricssociety.org/Call-for-Abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Florida Geriatrics Society Annua
+ l Symposium 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Florida Geriatrics Society Annual
+  Symposium 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Florida Geriatrics Society Annual Sy
+ mposium 2027 · 11:59 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

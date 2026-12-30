@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Otolaryngology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-ans-neurotology27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Abstracts open · American Neurotology Society Spring Meeting 2027
+DESCRIPTION:American Neurotology Society Spring Meeting 2027\nAbstracts ope
+ n · 2026-09-01\nhttps://www.americanneurotologysociety.com/ans-abstract-s
+ ubmission-instructions-2027
+URL:https://www.americanneurotologysociety.com/ans-abstract-submission-inst
+ ructions-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aao-hns27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Abstracts open · AAO-HNSF Annual Meeting & OTO EXPO 2027
+DESCRIPTION:AAO-HNSF Annual Meeting & OTO EXPO 2027\nAbstracts open · 2026
+ -10-17\nhttps://www.entnet.org/events/annual-meeting/call-for-science/
+URL:https://www.entnet.org/events/annual-meeting/call-for-science/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ans-neurotology27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Abstract deadline · American Neurotology Society Spring Meeting 20
+ 27 · 11:59 PM PT
+DESCRIPTION:American Neurotology Society Spring Meeting 2027\nAbstract dead
+ line · 2026-10-22\nClosing time · 11:59 PM PT\nhttps://www.americanneuro
+ tologysociety.com/ans-abstract-submission-instructions-2027
+URL:https://www.americanneurotologysociety.com/ans-abstract-submission-inst
+ ructions-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-ent26-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Abstract deadline · Florida Combined Otolaryngology Meeting 2026
+DESCRIPTION:Florida Combined Otolaryngology Meeting 2026\nAbstract deadline
+  · 2026-10-24\nCheck the organizer’s cutoff time.\nhttps://fcomnow.com/
+ poster-portal/
+URL:https://fcomnow.com/poster-portal/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aao-hns27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Abstract deadline · AAO-HNSF Annual Meeting & OTO EXPO 2027
+DESCRIPTION:AAO-HNSF Annual Meeting & OTO EXPO 2027\nAbstract deadline · 2
+ 026-12-16\nCheck the organizer’s cutoff time.\nhttps://www.entnet.org/ev
+ ents/annual-meeting/call-for-science/
+URL:https://www.entnet.org/events/annual-meeting/call-for-science/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

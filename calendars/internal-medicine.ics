@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Internal Medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-acp-fl26-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:Abstract deadline · ACP Florida Chapter Annual Scientific Meeting 
+ 2026 · 11:59 PM ET
+DESCRIPTION:ACP Florida Chapter Annual Scientific Meeting 2026\nAbstract de
+ adline · 2026-08-23\nClosing time · 11:59 PM ET\nhttps://www.acponline.o
+ rg/about-acp/chapters-regions/united-states/florida-chapter/news-meetings
+URL:https://www.acponline.org/about-acp/chapters-regions/united-states/flor
+ ida-chapter/news-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-shm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Abstracts open · SHM Converge 2027
+DESCRIPTION:SHM Converge 2027\nAbstracts open · 2026-09-11\nhttps://shmcon
+ verge.hospitalmedicine.org/
+URL:https://shmconverge.hospitalmedicine.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acp27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Abstracts open · ACP Internal Medicine Meeting 2027 & National Abs
+ tract Competitions
+DESCRIPTION:ACP Internal Medicine Meeting 2027 & National Abstract Competit
+ ions\nAbstracts open · 2026-10-01\nhttps://annualmeeting.acponline.org/ed
+ ucational-program/abstract-competition
+URL:https://annualmeeting.acponline.org/educational-program/abstract-compet
+ ition
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sgim27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Abstracts open · SGIM Annual Meeting 2027
+DESCRIPTION:SGIM Annual Meeting 2027\nAbstracts open · 2026-10-13\nhttps:/
+ /annualmeeting.sgim.org/present/scientific-abstracts/
+URL:https://annualmeeting.sgim.org/present/scientific-abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acp27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Abstract deadline · ACP Internal Medicine Meeting 2027 & National 
+ Abstract Competitions · 3:00 PM ET
+DESCRIPTION:ACP Internal Medicine Meeting 2027 & National Abstract Competit
+ ions\nAbstract deadline · 2026-11-19\nClosing time · 3:00 PM ET\nhttps:/
+ /annualmeeting.acponline.org/educational-program/abstract-competition
+URL:https://annualmeeting.acponline.org/educational-program/abstract-compet
+ ition
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-shm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Abstract deadline · SHM Converge 2027 · 11:59 PM ET
+DESCRIPTION:SHM Converge 2027\nAbstract deadline · 2026-11-23\nClosing tim
+ e · 11:59 PM ET\nhttps://www.abstractscorecard.com/cfp/submit/login.asp?E
+ ventKey=EQLVXWNI
+URL:https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=EQLVXWN
+ I
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-sgim27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Abstract deadline · SGIM Annual Meeting 2027
+DESCRIPTION:SGIM Annual Meeting 2027\nAbstract deadline · 2026-12-11\nChec
+ k the organizer’s cutoff time.\nhttps://annualmeeting.sgim.org/present/s
+ cientific-abstracts/
+URL:https://annualmeeting.sgim.org/present/scientific-abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acp-fl-spring27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Abstract deadline · ACP Florida Spring Resident & Medical Student 
+ Poster Competition 2027 · 11:59 PM ET
+DESCRIPTION:ACP Florida Spring Resident & Medical Student Poster Competitio
+ n 2027\nAbstract deadline · 2027-02-08\nClosing time · 11:59 PM ET\nhttp
+ s://www.acponline.org/sites/default/files/documents/about_acp/chapters/fl/
+ spring_2027_florida_chapter_resident_med_student_instructions.pdf
+URL:https://www.acponline.org/sites/default/files/documents/about_acp/chapt
+ ers/fl/spring_2027_florida_chapter_resident_med_student_instructions.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ACP Florida Spring Resident & Me
+ dical Student Poster Competition 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ACP Florida Spring Resident & Med
+ ical Student Poster Competition 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ACP Florida Spring Resident & Medica
+ l Student Poster Competition 2027 · 11:59 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

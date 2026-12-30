@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Nephrology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-wcn27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Abstracts open · World Congress of Nephrology 2027
+DESCRIPTION:World Congress of Nephrology 2027\nAbstracts open · 2026-06-22
+ \nhttps://www.theisn.org/wcn/about/deadlines/
+URL:https://www.theisn.org/wcn/about/deadlines/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-nkf27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Abstracts open · NKF Spring Clinical Meetings 2027
+DESCRIPTION:NKF Spring Clinical Meetings 2027\nAbstracts open · 2026-09-01
+ \nhttps://www.kidney.org/spring-clinical/abstracts
+URL:https://www.kidney.org/spring-clinical/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-wcn27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Abstract deadline · World Congress of Nephrology 2027
+DESCRIPTION:World Congress of Nephrology 2027\nAbstract deadline · 2026-10
+ -28\nCheck the organizer’s cutoff time.\nhttps://www.theisn.org/wcn/abou
+ t/deadlines/
+URL:https://www.theisn.org/wcn/about/deadlines/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-nephro27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Abstract deadline · Florida Society of Nephrology 60th Annual Meet
+ ing 2027
+DESCRIPTION:Florida Society of Nephrology 60th Annual Meeting 2027\nAbstrac
+ t deadline · 2026-11-01\nCheck the organizer’s cutoff time.\nhttps://ww
+ w.floridasocietyofnephrology.com/general/custom.asp?page=ResearchCompetiti
+ on
+URL:https://www.floridasocietyofnephrology.com/general/custom.asp?page=Rese
+ archCompetition
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-era27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Abstracts open · ERA Congress 2027 (European Renal Association)
+DESCRIPTION:ERA Congress 2027 (European Renal Association)\nAbstracts open 
+ · 2026-11-16\nhttps://www.era-online.org/events/rotterdam-2027/abstracts/
+URL:https://www.era-online.org/events/rotterdam-2027/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-nkf27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Abstract deadline · NKF Spring Clinical Meetings 2027 · 11:59 PM 
+ ET
+DESCRIPTION:NKF Spring Clinical Meetings 2027\nAbstract deadline · 2026-12
+ -01\nClosing time · 11:59 PM ET\nhttps://www.kidney.org/spring-clinical/a
+ bstracts
+URL:https://www.kidney.org/spring-clinical/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-era27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Abstract deadline · ERA Congress 2027 (European Renal Association)
+DESCRIPTION:ERA Congress 2027 (European Renal Association)\nAbstract deadli
+ ne · 2027-01-27\nCheck the organizer’s cutoff time.\nhttps://www.era-on
+ line.org/events/rotterdam-2027/abstracts/
+URL:https://www.era-online.org/events/rotterdam-2027/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ERA Congress 2027 (European Rena
+ l Association)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ERA Congress 2027 (European Renal
+  Association)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ERA Congress 2027 (European Renal As
+ sociation)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

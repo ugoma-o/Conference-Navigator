@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Orthopedic Surgery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-aaos27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:Abstract deadline · AAOS Annual Meeting 2027
+DESCRIPTION:AAOS Annual Meeting 2027\nAbstract deadline · 2026-06-08\nChec
+ k the organizer’s cutoff time.\nhttps://www.aaos.org/annual/explore-the-
+ program/abstracts-applications/
+URL:https://www.aaos.org/annual/explore-the-program/abstracts-applications/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ors27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Abstracts open · ORS Annual Meeting 2027
+DESCRIPTION:ORS Annual Meeting 2027\nAbstracts open · 2026-06-15\nhttps://
+ www.ors.org/futureannualmeetings/
+URL:https://www.ors.org/futureannualmeetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aossm27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Abstracts open · AOSSM Annual Meeting 2027
+DESCRIPTION:AOSSM Annual Meeting 2027\nAbstracts open · 2026-07-15\nhttps:
+ //www.sportsmed.org/education/abstract-and-instructional-course-submission
+ s
+URL:https://www.sportsmed.org/education/abstract-and-instructional-course-s
+ ubmissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-ors27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Abstract deadline · ORS Annual Meeting 2027
+DESCRIPTION:ORS Annual Meeting 2027\nAbstract deadline · 2026-08-31\nCheck
+  the organizer’s cutoff time.\nhttps://www.ors.org/futureannualmeetings/
+URL:https://www.ors.org/futureannualmeetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-aossm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Abstract deadline · AOSSM Annual Meeting 2027 · 1:00 p.m. ET
+DESCRIPTION:AOSSM Annual Meeting 2027\nAbstract deadline · 2026-09-09\nClo
+ sing time · 1:00 p.m. ET\nhttps://www.sportsmed.org/education/abstract-an
+ d-instructional-course-submissions
+URL:https://www.sportsmed.org/education/abstract-and-instructional-course-s
+ ubmissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-ortho27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Abstract deadline · Florida Orthopaedic Society FL OrthoCon 2027 
+ · 11:59 PM ET
+DESCRIPTION:Florida Orthopaedic Society FL OrthoCon 2027\nAbstract deadline
+  · 2027-01-08\nClosing time · 11:59 PM ET\nhttps://floridaorthopaedicsoc
+ iety.org/event/FLOrthoCon2027
+URL:https://floridaorthopaedicsociety.org/event/FLOrthoCon2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · Florida Orthopaedic Society FL O
+ rthoCon 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · Florida Orthopaedic Society FL Or
+ thoCon 2027 · 11:59 PM ET
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · Florida Orthopaedic Society FL Ortho
+ Con 2027 · 11:59 PM ET
+END:VALARM
+END:VEVENT
+END:VCALENDAR

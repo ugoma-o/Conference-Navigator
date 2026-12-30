@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Radiation Oncology
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-acro27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:Abstracts open · ACRO Radiation Oncology Summit 2027
+DESCRIPTION:ACRO Radiation Oncology Summit 2027\nAbstracts open · 2026-08-
+ 14\nhttps://acro.org/page/annualmeeting
+URL:https://acro.org/page/annualmeeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-acro27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Abstract deadline · ACRO Radiation Oncology Summit 2027
+DESCRIPTION:ACRO Radiation Oncology Summit 2027\nAbstract deadline · 2026-
+ 10-09\nCheck the organizer’s cutoff time.\nhttps://acro.org/page/annualm
+ eeting
+URL:https://acro.org/page/annualmeeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-estro27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Abstract deadline · ESTRO Congress 2027 · 11:59 PM CET
+DESCRIPTION:ESTRO Congress 2027\nAbstract deadline · 2026-11-11\nClosing t
+ ime · 11:59 PM CET\nhttps://www.estro.org/Congresses/ESTRO_20273718169791
+URL:https://www.estro.org/Congresses/ESTRO_20273718169791
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-astro27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Abstracts open · ASTRO Annual Meeting 2027
+DESCRIPTION:ASTRO Annual Meeting 2027\nAbstracts open · 2026-12-02\nhttps:
+ //www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/lea
+ rn/abstracts
+URL:https://www.astro.org/meetings-and-education/micro-sites/2027/annual-me
+ eting/learn/abstracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-astro27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Abstract deadline · ASTRO Annual Meeting 2027 · 11:59 PM PT
+DESCRIPTION:ASTRO Annual Meeting 2027\nAbstract deadline · 2027-03-01\nClo
+ sing time · 11:59 PM PT\nhttps://www.astro.org/meetings-and-education/mic
+ ro-sites/2027/annual-meeting/learn/abstracts
+URL:https://www.astro.org/meetings-and-education/micro-sites/2027/annual-me
+ eting/learn/abstracts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · ASTRO Annual Meeting 2027 · 11:
+ 59 PM PT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · ASTRO Annual Meeting 2027 · 11:5
+ 9 PM PT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · ASTRO Annual Meeting 2027 · 11:59 P
+ M PT
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-abs27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Abstract deadline · American Brachytherapy Society Annual Conferen
+ ce 2027 · 6:00 PM PT
+DESCRIPTION:American Brachytherapy Society Annual Conference 2027\nAbstract
+  deadline · 2027-03-04\nClosing time · 6:00 PM PT\nhttps://www.americanb
+ rachytherapy.org/meetings-events/2027-annual-conference/abstracts/
+URL:https://www.americanbrachytherapy.org/meetings-events/2027-annual-confe
+ rence/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · American Brachytherapy Society A
+ nnual Conference 2027 · 6:00 PM PT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · American Brachytherapy Society An
+ nual Conference 2027 · 6:00 PM PT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · American Brachytherapy Society Annua
+ l Conference 2027 · 6:00 PM PT
+END:VALARM
+END:VEVENT
+END:VCALENDAR

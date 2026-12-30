@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Sports Medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-amssm27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Abstract deadline · AMSSM Annual Meeting 2027 · 11:00 AM CT
+DESCRIPTION:AMSSM Annual Meeting 2027\nAbstract deadline · 2026-12-01\nClo
+ sing time · 11:00 AM CT\nhttps://www.amssm.org/Submissions.php
+URL:https://www.amssm.org/Submissions.php
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Family Medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-napcrg26-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:Abstract deadline · NAPCRG 54th Annual Meeting 2026 · 11:59 PM CT
+DESCRIPTION:NAPCRG 54th Annual Meeting 2026\nAbstract deadline · 2026-04-1
+ 9\nClosing time · 11:59 PM CT\nhttps://www.napcrg.org/conferences/annual/
+ call-for-papers/
+URL:https://www.napcrg.org/conferences/annual/call-for-papers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-stfm-mse27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Abstract deadline · STFM Conference on Medical Student Education 2
+ 027
+DESCRIPTION:STFM Conference on Medical Student Education 2027\nAbstract dea
+ dline · 2026-06-17\nCheck the organizer’s cutoff time.\nhttps://www.stf
+ m.org/conferences/mse/callforpresentations/
+URL:https://www.stfm.org/conferences/mse/callforpresentations/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-fm-spring27-abstract-open@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Abstracts open · FAFP Ignite Spring Forum 2027
+DESCRIPTION:FAFP Ignite Spring Forum 2027\nAbstracts open · 2026-11-06\nht
+ tps://www.fafp.org/abstract-submission
+URL:https://www.fafp.org/abstract-submission
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-stfm-spring27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Abstract deadline · STFM Annual Spring Conference 2027
+DESCRIPTION:STFM Annual Spring Conference 2027\nAbstract deadline · 2027-0
+ 1-04\nCheck the organizer’s cutoff time.\nhttps://stfm.org/conferences/a
+ nnual/call-for-presentations/
+URL:https://stfm.org/conferences/annual/call-for-presentations/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · STFM Annual Spring Conference 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · STFM Annual Spring Conference 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-fl-fm-spring27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Abstract deadline · FAFP Ignite Spring Forum 2027
+DESCRIPTION:FAFP Ignite Spring Forum 2027\nAbstract deadline · 2027-01-11\
+ nCheck the organizer’s cutoff time.\nhttps://www.fafp.org/abstract-submi
+ ssion
+URL:https://www.fafp.org/abstract-submission
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · FAFP Ignite Spring Forum 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · FAFP Ignite Spring Forum 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · FAFP Ignite Spring Forum 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-stfm-qi27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Abstract deadline · STFM Conference on Practice and Quality Improv
+ ement 2027
+DESCRIPTION:STFM Conference on Practice and Quality Improvement 2027\nAbstr
+ act deadline · 2027-02-09\nCheck the organizer’s cutoff time.\nhttps://
+ stfm.org/conferences/cpqi/callforpresentations/
+URL:https://stfm.org/conferences/cpqi/callforpresentations/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Abstract deadline in 7 days · STFM Conference on Practice and 
+ Quality Improvement 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Abstract deadline tomorrow · STFM Conference on Practice and Q
+ uality Improvement 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Abstract deadline today · STFM Conference on Practice and Qual
+ ity Improvement 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

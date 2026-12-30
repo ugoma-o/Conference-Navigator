@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RISE Collaborative//Abstract alerts//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RISE · Physical Medicine & Rehabilitation
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rise-physiatry27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:Abstract deadline · Physiatry '27 — AAP Annual Meeting · 11:59 
+ p.m. ET
+DESCRIPTION:Physiatry '27 — AAP Annual Meeting\nAbstract deadline · 2026
+ -09-10\nClosing time · 11:59 p.m. ET\nhttps://www.physiatry.org/meetings-
+ events/annual-meeting/abstracts/
+URL:https://www.physiatry.org/meetings-events/annual-meeting/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rise-asnr-rehab27-abstract-due@conference-navigator
+DTSTAMP:20261230T000000Z
+SEQUENCE:20261230
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Abstract deadline · American Society of Neurorehabilitation Annual
+  Meeting 2027 · 11:59 PM CST
+DESCRIPTION:American Society of Neurorehabilitation Annual Meeting 2027\nAb
+ stract deadline · 2026-11-29\nClosing time · 11:59 PM CST\nhttps://www.a
+ snr.com/asnr2027-poster-abstracts/
+URL:https://www.asnr.com/asnr2027-poster-abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
