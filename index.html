@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="abstract-matcher.css?v=4daf5e34dfee" />
 <link rel="stylesheet" href="accessibility.css?v=cd1c0b152627" />
 <link rel="stylesheet" href="editorial-design.css?v=99f30f939e1f" />
-<link rel="stylesheet" href="profile.css?v=dceea8214bfd" />
+<link rel="stylesheet" href="profile.css?v=e70c5bd63e50" />
 <script>if (new URLSearchParams(location.search).get("design") === "classic") { document.documentElement.dataset.design = "classic"; const editorialSheet = document.querySelector('link[href^="editorial-design.css"]'); if (editorialSheet) editorialSheet.disabled = true; }</script>
 </head>
 <body>
@@ -64,7 +64,20 @@
             <button class="featured-gme-action" type="button" id="featuredGmeOpen" aria-label="View AdventHealth GME Research Day 2027 conference details">View conference details</button>
           </div>
         </aside>
-        <div class="discovery-intro"><h1>Explore conferences</h1><p>Browse conferences, submission deadlines, and meeting dates.</p></div>
+        <div class="discovery-intro">
+          <div class="discovery-title-row">
+            <h1>Explore conferences</h1>
+            <button class="alert-settings" type="button" id="alertSettings" aria-haspopup="dialog" aria-controls="profileDialog">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 6-2.5 8h17C20.5 15 18 15 18 9M10 20a2.3 2.3 0 0 0 4 0M12 3V1.8"/></svg>
+              <span id="alertSettingsText">Abstract alerts</span>
+            </button>
+          </div>
+          <p>Browse conferences, submission deadlines, and meeting dates.</p>
+          <details id="abstractAlerts" class="abstract-alerts" hidden>
+            <summary><span class="alert-caption">My abstract alerts</span><span id="alertPreview" aria-live="polite"></span></summary>
+            <div id="alertList" class="alert-list"></div>
+          </details>
+        </div>
         
         <div class="section-header specialty-heading"><div><h2>Explore by specialty</h2></div><div class="specialty-heading-tools"><span class="specialty-hint">Select a specialty to filter</span><button type="button" id="clearConferenceSpecialties" class="specialty-clear-button hidden" aria-label="Clear all selected conference specialties">Clear all</button></div></div>
         <div class="chip-row" id="specialtyChips" role="group" aria-label="Conference specialties (select multiple)"></div><details class="mobile-specialty-picker specialty-multi-picker" id="mobileSpecialty"><summary id="mobileSpecialtySummary">All specialties</summary><div class="specialty-mobile-options" id="mobileSpecialtyOptions" role="group" aria-label="Select conference specialties"></div></details>
@@ -185,7 +198,7 @@
       <div><span class="profile-eyebrow">RISE Navigator profile</span><h2 id="profileTitle">Set up your profile</h2></div>
       <button type="button" class="profile-close" id="profileClose" aria-label="Close profile">×</button>
     </div>
-    <p class="profile-description" id="profileDescription">Select your residency program and the specialties you want to follow.</p>
+    <p class="profile-description" id="profileDescription">Choose your residency program, specialties and abstract alerts on this device.</p>
     <form id="profileForm">
       <label class="profile-field-label" for="profileProgram">Residency program</label>
       <select class="profile-select" id="profileProgram" required>
@@ -194,6 +207,30 @@
       <div class="profile-field-heading"><span class="profile-field-label" id="profileSpecialtyLabel">Specialty interests</span><span class="profile-interest-count" id="profileInterestCount">None selected</span></div>
       <p class="profile-field-help">Select multiple specialties. These become your default conference filters.</p>
       <div class="profile-specialty-options" id="profileSpecialtyOptions" role="group" aria-labelledby="profileSpecialtyLabel"></div>
+      <section class="profile-alerts" aria-labelledby="profileAlertsTitle">
+        <h3 id="profileAlertsTitle">Abstract alerts</h3>
+        <label class="profile-alert-toggle">
+          <input id="profileAlerts" type="checkbox">
+          <span>Show openings and deadlines for my specialties when I visit the Navigator</span>
+        </label>
+        <details id="calendarSetup">
+          <summary>Get reminders in my calendar</summary>
+          <p class="profile-field-help">Subscribe once per specialty for reminders on opening day, 7 days and 1 day before the deadline, and on deadline day.</p>
+          <div id="calendarChoices" hidden>
+            <label class="profile-field-label" for="calendarInterest">Specialty calendar</label>
+            <select class="profile-select" id="calendarInterest"></select>
+            <div class="calendar-subscribe-actions">
+              <a id="calendarSubscribe">Subscribe</a>
+              <button type="button" id="calendarCopy">Copy calendar link</button>
+            </div>
+            <input id="calendarAddress" aria-label="Calendar subscription address" type="text" readonly hidden>
+            <span id="calendarMessage" role="status"></span>
+            <p class="profile-field-help">Choose Subscribe for Apple Calendar. In Google Calendar or Outlook, add the copied link by URL. Turn on alerts for that calendar. Update frequency and reminder support vary by app.</p>
+            <p class="profile-field-help">Calendar subscriptions work independently of your profile. Unsubscribe in your calendar app to stop reminders.</p>
+          </div>
+          <p id="calendarUnavailable" class="profile-field-help"></p>
+        </details>
+      </section>
       <label class="profile-analytics-choice">
         <input id="profileAnalytics" type="checkbox" />
         <span><strong>Allow usage analytics (optional)</strong><small>Helps RISE understand which residency programs and specialties are represented and how residents use the Navigator. With your permission, Google Analytics collects usage statistics; abstracts, searches, and research plans are not sent.</small></span>
@@ -211,7 +248,7 @@
 <script src="abstract-matcher.js?v=f9e4ec3eff93"></script>
 <!-- Set a public GA4 Measurement ID (G-...) only after creating the RISE Analytics property. Never place private credentials here. -->
 <script>window.RISE_ANALYTICS_ID = '';</script>
-<script src="profile.js?v=4ee72de7099d"></script>
-<script src="app.js?v=3f974138e91b"></script>
+<script src="profile.js?v=2eb993de0643"></script>
+<script src="app.js?v=5950ab01446b"></script>
 </body>
 </html>

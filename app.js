@@ -21,8 +21,10 @@ if(lastCheckLabel && monitorStatus?.lastCheckedAt){
 }
 
 if(freshnessLabel && /^\d{4}-\d{2}-\d{2}$/.test(asOf||'')) freshnessLabel.textContent = new Date(asOf+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
-const today = (() => { const q = new URLSearchParams(location.search).get('demoDate'); return q && /^\d{4}-\d{2}-\d{2}$/.test(q) ? new Date(q+'T12:00:00') : new Date(); })();
-const todayKey = key(today);
+const demoDay = new URLSearchParams(location.search).get('demoDate');
+const fixedDay = /^\d{4}-\d{2}-\d{2}$/.test(demoDay || '');
+let today = fixedDay ? new Date(demoDay+'T12:00:00') : new Date();
+let todayKey = key(today);
 const state={view:'discover',exploreMode:'list', specialties:window.RISE_PROFILE?.getSpecialties() || [],search:'',status:'all',sort:'meeting',monthKey:null,dateTypes:[],calDate:new Date(today.getFullYear(),today.getMonth(),1),funding:'all', fundingSpecialties:[], selected:null,plan:null};
 function key(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function date(s){return s ? new Date(s+'T12:00:00'):null}
@@ -44,6 +46,78 @@ function status(c){
 function source(c){return c.evidence==='tracker'?'tracker':c.evidence==='unannounced'?'pending':'verified'}
 function sourceLabel(c){return ({tracker:'Meeting listing',pending:'Dates not listed',verified:'Official source'})[source(c)]}
 function daysAway(s){if(!s)return null;const a=date(todayKey),b=date(s);return Math.round((b-a)/86400000)}
+// Use saved interests, independent of any temporary filters in the directory.
+function abstractAlertEvents(records, interests, day) {
+ const events = [];
+ const since = key(shift(date(day), -7));
+ const until = key(shift(date(day), 30));
+ for (const record of records) {
+  if (!interests.includes(record.specialty)) continue;
+  for (const field of ['open','deadline']) {
+   const value = record[field];
+   if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '') || value < since) continue;
+   const days = Math.round((date(value) - date(day)) / 86400000);
+   const deadline = field === 'deadline';
+   const label = days < 0 ? (deadline ? 'Closed' : 'Opened')
+    : (deadline ? 'Deadline' : 'Opens') +
+      (days === 0 ? ' today' : days === 1 ? ' tomorrow' : days <= 7 ? ' in ' + days + ' days' : '');
+   events.push({record, value, days, label, deadline});
+  }
+ }
+ // Show the next date even between submission seasons, and keep ties together.
+ const upcoming = events.filter(e => e.days >= 0).sort((a,b) => a.days-b.days || b.deadline-a.deadline);
+ const recent = events.filter(e => e.days < 0).sort((a,b) => b.days-a.days);
+ return [...upcoming.filter(e => e.value <= until || e.value === upcoming[0].value), ...recent];
+}
+function renderAbstractAlerts() {
+ const panel = get('abstractAlerts');
+ const prefs = window.RISE_PROFILE;
+ panel.hidden = !prefs?.alertsEnabled?.();
+ if (panel.hidden) {
+  panel.open = false;
+  get('alertPreview').textContent = '';
+  get('alertList').textContent = '';
+  return;
+ }
+ const alerts = abstractAlertEvents(C, prefs.getSpecialties(), todayKey);
+ const active = alerts.filter(e => e.days >= 0 && e.days <= 7);
+ const primary = active[0] || alerts.find(e => e.days < 0) || alerts[0];
+ const description = e => fmt(e.value) + (e.deadline && e.record.deadlineTime ? ' · ' + e.record.deadlineTime : '');
+ get('alertPreview').textContent = primary
+  ? [primary.label,primary.record.name,description(primary)].join(' · ') + (active.length>1 ? '  (+'+(active.length-1)+' more within 7 days)' : '')
+  : 'No upcoming dates listed for your specialties.';
+ get('alertList').innerHTML = alerts.map(e =>
+  '<button type="button" class="alert-item" data-alert-meeting="'+escape(e.record.id)+'">' +
+  '<span class="alert-kind '+(e.days<0?'past':e.deadline?'due':'opens')+'">'+escape(e.label)+'</span>' +
+  '<strong>'+escape(e.record.name)+'</strong><span>'+escape(description(e))+'</span></button>'
+ ).join('') + '<div class="alert-help">'+escape(prefs.getSpecialties().join(', '))+' · '+
+  (alerts.length ? 'Select a meeting for submission details.' : 'Alerts will appear here as dates are added.')+'</div>';
+}
+get('alertList').addEventListener('click',event=>{
+ const button=event.target.closest('[data-alert-meeting]');
+ if(button)showConference(button.dataset.alertMeeting);
+});
+window.addEventListener('rise:alerts-saved',renderAbstractAlerts);
+function refreshDay() {
+ if (fixedDay || key(new Date()) === todayKey) return;
+ today = new Date();
+ todayKey = key(today);
+ renderAbstractAlerts();
+ renderHorizon();
+ renderDirectory();
+ if (state.exploreMode==='calendar') renderCalendar();
+ if (state.view==='funding') renderFunding();
+}
+if (!fixedDay) {
+ document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); });
+ window.addEventListener('pageshow',refreshDay);
+ const scheduleMidnight = () => {
+  const now = new Date(), tomorrow = shift(now,1);
+  tomorrow.setHours(0,0,1,0);
+  window.setTimeout(() => {refreshDay(); scheduleMidnight();}, tomorrow-now);
+ };
+ scheduleMidnight();
+}
 function deadlineOrder(c){return c.deadline && c.deadline>=todayKey?c.deadline:'9999-12-31'}
 function safeExternal(url,txt,cl='external-link'){return url ? `<a class="${cl}" target="_blank" rel="noopener noreferrer" href="${escape(url)}">${escape(txt)}</a>`:'<span class="muted">Contact local office</span>'}
 /* Keep the navigator in session history so Back/Forward return to views and
@@ -839,6 +913,7 @@ function restoreRoute(route){
 }
 window.addEventListener('popstate',event=>restoreRoute(event.state?.riseNavigator||routeFromHash()));
 initSummary();initSpecialties();renderHorizon();renderDirectory();initPlanner();
+renderAbstractAlerts();
 const initialRoute=history.state?.riseNavigator||routeFromHash();
 history.replaceState({...history.state,riseNavigator:initialRoute},'',location.href);
 restoreRoute(initialRoute);

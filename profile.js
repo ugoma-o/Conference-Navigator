@@ -9,6 +9,8 @@
   const allowed = [...new Set((window.RISE_DATA?.conferences || [])
     .map(item => item.specialty).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const specialtyChoices = [...allowed, 'Other / multidisciplinary', 'Undecided'];
+  const calendarSpecialties = new Set((window.RISE_DATA?.conferences || [])
+    .filter(item => item.open || item.deadline).map(item => item.specialty));
   const programs = [
     'Internal Medicine', 'General Surgery', 'Family Medicine',
     'Obstetrics & Gynecology', 'Pediatrics', 'Emergency Medicine',
@@ -51,6 +53,7 @@
         version: 2,
         residencyProgram: programs.includes(value.residencyProgram) ? value.residencyProgram : '',
         specialties,
+        abstractAlerts: value.abstractAlerts === true,
         analytics: value.analytics === true,
         skipped: value.skipped === true,
         promptedProgram: value.promptedProgram === true
@@ -149,18 +152,69 @@
   function refreshButton() {
     const program = profile?.residencyProgram;
     el('profileOpen').textContent = program ? 'Profile · ' + program : 'My profile';
-    el('profileOpen').setAttribute('aria-label', 'Edit residency program and specialty interests');
-    el('profileOpen').title = 'Edit residency program, specialty interests and analytics preference';
+    el('profileOpen').setAttribute('aria-label', 'My profile, specialties and abstract alerts');
+    el('profileOpen').title = 'Edit residency program, specialty interests, alerts and analytics preference';
+    el('alertSettingsText').textContent = profile?.abstractAlerts ? 'Manage alerts' : 'Abstract alerts';
   }
   function selectedInterests() {
     return [...el('profileSpecialtyOptions').querySelectorAll('input[type="checkbox"]:checked')]
       .map(input => input.value);
   }
+  // Match pipeline.alert_calendars.calendar_path. URLs contain no profile data.
+  function subscriptionAddress(specialty) {
+    const slug = specialty.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return new URL('calendars/' + slug + '.ics', location.href).href;
+  }
+  function renderSubscription() {
+    const specialty = el('calendarInterest').value;
+    const link = el('calendarSubscribe');
+    const address = el('calendarAddress');
+    el('calendarMessage').textContent = '';
+    address.hidden = true;
+    if (!calendarSpecialties.has(specialty)) {
+      address.value = '';
+      link.removeAttribute('href');
+      return;
+    }
+    address.value = subscriptionAddress(specialty);
+    link.href = address.value.replace(/^https?:/, 'webcal:');
+    link.setAttribute('aria-label', 'Subscribe to ' + specialty + ' abstract dates');
+  }
   function renderInterestCount() {
-    const count = selectedInterests().length;
-    el('profileInterestCount').textContent = count
-      ? count + (count === 1 ? ' selected' : ' selected')
-      : 'None selected';
+    const selected = selectedInterests();
+    el('profileInterestCount').textContent = selected.length ? selected.length + ' selected' : 'None selected';
+    const choices = selected.filter(s => calendarSpecialties.has(s));
+    const select = el('calendarInterest');
+    const previous = select.value;
+    select.textContent = '';
+    for (const specialty of choices) {
+      const option = document.createElement('option');
+      option.value = specialty;
+      option.textContent = specialty;
+      select.appendChild(option);
+    }
+    select.value = choices.includes(previous) ? previous : (choices[0] || '');
+    el('calendarChoices').hidden = !choices.length;
+    const unavailable = selected.filter(s => allowed.includes(s) && !calendarSpecialties.has(s));
+    el('calendarUnavailable').textContent = unavailable.length
+      ? 'No calendar yet for ' + unavailable.join(', ') + '. A subscription will be available once an exact date is listed.'
+      : choices.length ? '' : 'Choose a conference specialty above to see its calendar.';
+    renderSubscription();
+  }
+  async function copySubscription() {
+    const address = el('calendarAddress');
+    if (!address.value) return;
+    const current = address.value;
+    try {
+      await navigator.clipboard.writeText(current);
+      if (current === address.value) el('calendarMessage').textContent = 'Calendar link copied.';
+    } catch (_) {
+      if (current !== address.value) return;
+      address.hidden = false;
+      address.focus();
+      address.select();
+      el('calendarMessage').textContent = 'Copy the selected link into your calendar app.';
+    }
   }
   function closeProfile() {
     el('profileScrim').classList.add('hidden');
@@ -176,20 +230,27 @@
     storeProfile();
     if (opener && typeof opener.focus === 'function') opener.focus();
   }
-  function openProfile(firstVisit = false) {
+  function openProfile(firstVisit = false, alerts = false) {
     opener = firstVisit ? null : document.activeElement;
+    el('profileTitle').textContent = profile?.residencyProgram ? 'Edit your profile' : 'Set up your profile';
     el('profileProgram').value = profile?.residencyProgram || '';
     const selected = new Set(interests());
     el('profileSpecialtyOptions').querySelectorAll('input[type="checkbox"]').forEach(input => {
       input.checked = selected.has(input.value);
     });
     renderInterestCount();
+    el('profileAlerts').checked = profile?.abstractAlerts === true;
+    el('calendarSetup').open = alerts;
     el('profileAnalytics').checked = profile?.analytics === true;
     el('profileError').textContent = '';
     el('profileSkip').classList.toggle('hidden', !!profile?.residencyProgram);
     el('profileScrim').classList.remove('hidden');
     document.body.classList.add('profile-dialog-open');
-    el('profileProgram').focus();
+    el('profileDialog').scrollTop = 0;
+    if (alerts) {
+      el('profileAlerts').focus();
+      el('profileAlertsTitle').scrollIntoView({block:'start'});
+    } else el('profileProgram').focus();
   }
   function saveProfile(event) {
     event.preventDefault();
@@ -205,6 +266,12 @@
       el('profileSpecialtyOptions').querySelector('input[type="checkbox"]')?.focus();
       return;
     }
+    const abstractAlerts = el('profileAlerts').checked;
+    if (abstractAlerts && !specialties.some(s => allowed.includes(s))) {
+      el('profileError').textContent = 'Choose a conference specialty for abstract alerts.';
+      el('profileSpecialtyOptions').querySelector('input[type="checkbox"]')?.focus();
+      return;
+    }
     const hadProfile = !!profile?.residencyProgram;
     const oldInterests = interests();
     const oldProgram = profile?.residencyProgram || '';
@@ -213,6 +280,7 @@
       version: 2,
       residencyProgram,
       specialties,
+      abstractAlerts,
       analytics: el('profileAnalytics').checked,
       skipped: false,
       promptedProgram: true
@@ -226,6 +294,7 @@
         detail: { specialties: filterSpecialties() }
       }));
     }
+    window.dispatchEvent(new CustomEvent('rise:alerts-saved', { detail: { enabled: abstractAlerts } }));
     track('profile_saved', { profile_action: hadProfile ? 'updated' : 'created' });
     if (wasEnabled && (oldProgram !== residencyProgram ||
         oldInterests.join('\u001F') !== specialties.join('\u001F'))) {
@@ -256,6 +325,9 @@
     options.appendChild(label);
   }
   options.addEventListener('change', renderInterestCount);
+  el('alertSettings').addEventListener('click', () => openProfile(false, true));
+  el('calendarInterest').addEventListener('change', renderSubscription);
+  el('calendarCopy').addEventListener('click', copySubscription);
   el('profileForm').addEventListener('submit', saveProfile);
   el('profileOpen').addEventListener('click', () => openProfile());
   el('profileClose').addEventListener('click', closeProfile);
@@ -267,7 +339,7 @@
     if (event.key === 'Escape') { event.preventDefault(); closeProfile(); }
     if (event.key !== 'Tab') return;
     const focusables = [...el('profileDialog').querySelectorAll(
-      'button:not([disabled]):not(.hidden), input:not([disabled]), select:not([disabled])'
+      'button:not([disabled]):not(.hidden), input:not([disabled]), select:not([disabled]), summary, a[href]'
     )].filter(element => element.getClientRects().length);
     if (!focusables.length) return;
     const first = focusables[0], last = focusables[focusables.length - 1];
@@ -280,12 +352,15 @@
 
   window.RISE_PROFILE = Object.freeze({
     getSpecialties: filterSpecialties,
+    alertsEnabled: () => profile?.abstractAlerts === true,
     getResidencyProgram: () => profile?.residencyProgram || '',
     track
   });
   refreshButton();
   syncAnalytics();
   if (!profile || (!profile.residencyProgram && !profile.skipped && !profile.promptedProgram)) {
-    window.setTimeout(() => { if (!profile?.promptedProgram) openProfile(true); }, 450);
+    window.setTimeout(() => {
+      if (!profile?.promptedProgram && el('profileScrim').classList.contains('hidden')) openProfile(true);
+    }, 450);
   }
 })();
