@@ -1,6 +1,6 @@
 /* Curated snapshot — verify dates against society sources. */
 window.RISE_DATA = {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-30",
   "conferences": [
     {
       "id": "aaaa27",
@@ -10,9 +10,9 @@ window.RISE_DATA = {
       "start": "2027-02-19",
       "end": "2027-02-22",
       "city": "New Orleans, LA",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2026-06-26",
+      "deadline": "2026-08-27",
+      "deadlineTime": "11:59 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -23,9 +23,9 @@ window.RISE_DATA = {
         "Asthma"
       ],
       "url": "https://annualmeeting.aaaai.org/",
-      "guideline": "https://annualmeeting.aaaai.org/attendee/future-dates-locations",
+      "guideline": "https://annualmeeting.aaaai.org/UserFiles/file/AbstractSubmissionGuide.pdf",
       "evidence": "official",
-      "note": "The 2027 meeting location and dates are verified. The standard AAAAI Annual Meeting abstract deadline has not been independently verified and remains unannounced. AAAAI Discovery is a separate event.",
+      "note": "The Annual Meeting, Discovery and case reports have separate deadlines.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -35,9 +35,29 @@ window.RISE_DATA = {
           "url": "https://annualmeeting.aaaai.org/attendee/future-dates-locations",
           "checked_at": "2026-10-10",
           "verified_by": "Official organizer page"
+        },
+        "open": {
+          "url": "https://annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.png",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Annual Meeting timeline and regular abstract submission guide",
+          "source_quote": "Abstract sites open (AM Abstracts, Discovery, Case Reports)",
+          "confidence": "official_visual_timeline"
+        },
+        "deadline": {
+          "url": "https://annualmeeting.aaaai.org/UserFiles/file/AbstractSubmissionGuide.pdf",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Annual Meeting timeline and regular abstract submission guide"
         }
       },
-      "submissionSource": "https://annualmeeting.aaaai.org/attendee/discovery-program"
+      "additionalSources": [
+        "https://annualmeeting.aaaai.org/attendee/future-dates-locations",
+        "https://annualmeeting.aaaai.org/attendee/full-meeting-timeline",
+        "https://annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.png"
+      ]
     },
     {
       "id": "aaaai-discovery27",
@@ -49,7 +69,7 @@ window.RISE_DATA = {
       "city": "New Orleans, LA",
       "open": "2026-06-26",
       "deadline": "2026-11-02",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -57,9 +77,10 @@ window.RISE_DATA = {
       "types": [],
       "url": "https://annualmeeting.aaaai.org/",
       "additionalSources": [
-        "https://annualmeeting.aaaai.org/attendee/full-meeting-timeline"
+        "https://annualmeeting.aaaai.org/attendee/full-meeting-timeline",
+        "https://annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.png"
       ],
-      "guideline": null,
+      "guideline": "https://annualmeeting.aaaai.org/attendee/discovery-program",
       "evidence": "official",
       "note": "Research-focused AAAAI Discovery conference held February 18–20, 2027 alongside the Annual Meeting. Discovery abstracts opened June 26, 2026 (official meeting timeline image) and closed November 2, 2026.",
       "flag": null,
@@ -80,18 +101,20 @@ window.RISE_DATA = {
           "source_quote": "Official 2027 meeting dates"
         },
         "deadline": {
-          "url": "https://annualmeeting.aaaai.org/",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE conference-coverage audit",
-          "source_quote": "Official 2027 abstract submission dates"
+          "url": "https://annualmeeting.aaaai.org/attendee/discovery-program",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Discovery program and annual meeting timeline"
         },
         "open": {
           "url": "https://annualmeeting.aaaai.org/UserFiles/image/AMTimeline-Member_v2.png",
-          "checked_at": "2026-10-13",
-          "verified_by": "RISE manual review of official 2027 timeline graphic",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "June 26, 2026 — Abstract sites open (AM Abstracts, Discovery, Case Reports)",
           "confidence": "official_visual_timeline",
-          "precision": "day"
+          "precision": "day",
+          "source_summary": "Discovery program and annual meeting timeline"
         }
       }
     },
@@ -104,17 +127,17 @@ window.RISE_DATA = {
       "end": "2027-10-30",
       "city": "New York, NY",
       "open": null,
-      "deadline": null,
+      "deadline": "2027-02-11",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
-      "url": "https://www.aacap.org/AACAP/CME_and_Meetings/Future_Annual_Meetings.aspx",
-      "guideline": null,
+      "url": "https://aacap.org/AACAP/AACAP/CME_and_Meetings/Annual_Meeting/AM27.aspx",
+      "guideline": "https://aacap.org/AACAP/AACAP/CME_and_Meetings/Annual_Meeting/AM27.aspx",
       "evidence": "official",
-      "note": "Established child and adolescent psychiatry meeting; confirmed official 2027 meeting dates. Abstract deadline awaiting confirmation.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -131,8 +154,18 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "deadline": {
+          "url": "https://aacap.org/AACAP/AACAP/CME_and_Meetings/Annual_Meeting/AM27.aspx",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-02-11"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.aacap.org/AACAP/CME_and_Meetings/Future_Annual_Meetings.aspx"
+      ]
     },
     {
       "id": "aace27",
@@ -156,7 +189,7 @@ window.RISE_DATA = {
         "QI"
       ],
       "url": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
-      "guideline": null,
+      "guideline": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
       "evidence": "official",
       "note": "Domestic resident/fellow abstract travel grants up to $1,000.",
       "flag": null,
@@ -166,10 +199,19 @@ window.RISE_DATA = {
       "fieldSources": {
         "deadline": {
           "url": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
-          "checked_at": "2026-12-09",
-          "verified_by": "RISE direct review of official edition-specific organizer page",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "Regular abstract submission site closes December 4, 2026 at 11:59 PM EST.",
-          "confidence": "direct_official_edition_statement"
+          "confidence": "direct_official_edition_statement",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-12-04"
+        },
+        "open": {
+          "url": "https://pro.aace.com/events/2027/annual-meeting/call-for-abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-08-10"
         }
       }
     },
@@ -282,7 +324,7 @@ window.RISE_DATA = {
       "city": "San Francisco, CA",
       "open": "2026-06-10",
       "deadline": "2026-09-02",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 AM CST",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -292,25 +334,29 @@ window.RISE_DATA = {
         "Clinical case"
       ],
       "url": "https://www.aad.org/member/meetings-education/am27",
-      "guideline": null,
+      "guideline": "https://www.aad.org/member/meetings-education/am27/faculty/abstracts",
       "evidence": "official",
-      "note": "The AAD 2027 official meeting page lists its abstract proposal deadline as September 2, 2026. Confirm the cutoff time and category with the organizer. Regular 2027 AAD Annual Meeting abstract programs (Gross & Microscopic, Resident/Fellows, and Poster Exhibit): submissions open 2026-06-10.",
+      "note": "This window covers posters, resident and fellow presentations, and the Gross and Microscopic Symposium.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "fieldSources": {
         "deadline": {
-          "url": "https://www.aad.org/member/meetings-education/am27",
-          "checked_at": "2026-10-10",
-          "verified_by": "Official organizer page"
+          "url": "https://www.aad.org/member/meetings-education/am27/faculty/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Poster Exhibit, Gross and Microscopic Symposium, and resident and fellow sections"
         },
         "open": {
           "url": "https://www.aad.org/member/meetings-education/am27/faculty/abstracts",
-          "checked_at": "2026-10-13",
-          "verified_by": "RISE official-source opening-date audit",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "Submission timeline: June 10 - Sept. 2, 2026, at 11:59 a.m. CST",
-          "confidence": "explicit_statement"
+          "confidence": "explicit_statement",
+          "precision": "day",
+          "source_summary": "Poster Exhibit, Gross and Microscopic Symposium, and resident and fellow sections"
         }
       }
     },
@@ -334,13 +380,29 @@ window.RISE_DATA = {
         "Research abstract"
       ],
       "url": "https://www.aaem.org/aaem27/",
-      "guideline": null,
+      "guideline": "https://www.aaem.org/aaem27/education/research-abstracts-case-reports/",
       "evidence": "official",
       "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.aaem.org/aaem27/education/research-abstracts-case-reports/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-08-19"
+        },
+        "deadline": {
+          "url": "https://www.aaem.org/aaem27/education/research-abstracts-case-reports/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-23"
+        }
+      }
     },
     {
       "id": "aafpfmx27",
@@ -363,13 +425,16 @@ window.RISE_DATA = {
         "Clinical education"
       ],
       "url": "https://www.aafp.org/cme-and-events/in-person/fmx/what-is-fmx/faq",
-      "guideline": null,
+      "guideline": "https://www.aafp.org/cme-and-events/in-person/fmx/education/posters",
       "evidence": "official",
       "note": "Annual family medicine conference dates verified. Availability of a trainee abstract track for 2027 must be confirmed; not necessarily a general research-abstract meeting.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "additionalSources": [
+        "https://www.aafp.org/cme-and-events/in-person/fmx/education/poster-submissions"
+      ]
     },
     {
       "id": "aahpm27",
@@ -440,8 +505,8 @@ window.RISE_DATA = {
       "start": "2027-04-04",
       "end": "2027-04-07",
       "city": "Baltimore, MD",
-      "open": null,
-      "deadline": null,
+      "open": "2026-09-08",
+      "deadline": "2026-09-30",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -453,9 +518,9 @@ window.RISE_DATA = {
         "QI"
       ],
       "url": "https://www.im.org/learning/conferences/aimw",
-      "guideline": null,
+      "guideline": "https://im.org/about/alliance-news/article/2026/08/19/aimw27-call-for-poster-submissions-opens-soon",
       "evidence": "official",
-      "note": "",
+      "note": "AAIM members may submit research or programmatic innovation posters.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -480,8 +545,25 @@ window.RISE_DATA = {
           "corroborating_sources": [
             "https://www.im.org/"
           ]
+        },
+        "open": {
+          "url": "https://im.org/about/alliance-news/article/2026/08/19/aimw27-call-for-poster-submissions-opens-soon",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Academic Internal Medicine Week research and innovation posters"
+        },
+        "deadline": {
+          "url": "https://im.org/about/alliance-news/article/2026/08/19/aimw27-call-for-poster-submissions-opens-soon",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Academic Internal Medicine Week research and innovation posters"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.im.org/learning/conferences/call-for-submissions"
+      ]
     },
     {
       "id": "aaimfall27",
@@ -520,7 +602,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
         }
-      }
+      },
+      "additionalSources": [
+        "https://im.org/learning/conferences/apdim-fall"
+      ]
     },
     {
       "id": "aaimwinter27",
@@ -702,6 +787,13 @@ window.RISE_DATA = {
           "verified_by": "RISE manual review of official 2027 abstract page",
           "source_quote": "Abstract submissions will open on August 27, 2026. The submission deadline is October 13, 2026, at 11:59 p.m. CT.",
           "confidence": "direct_official_edition_statement"
+        },
+        "deadline": {
+          "url": "https://www.aan.com/events/annual-meeting/abstracts",
+          "checked_at": "2026-11-02",
+          "verified_by": "RISE manual review of official 2027 abstract page",
+          "source_quote": "Abstract submissions will open on August 27, 2026. The submission deadline is October 13, 2026, at 11:59 p.m. CT.",
+          "confidence": "direct_official_edition_statement"
         }
       }
     },
@@ -728,7 +820,7 @@ window.RISE_DATA = {
         "Neurosurgical oncology"
       ],
       "url": "https://annualmeeting.aans.org/abstract-center/",
-      "guideline": null,
+      "guideline": "https://annualmeeting.aans.org/abstract-center/",
       "evidence": "official",
       "note": "AANS extended its 2027 Annual Scientific Meeting abstract submission deadline to October 4, 2026, at 11:59 p.m. ET (submission site closed). The main Abstract Center headings and submission FAQ confirm October 4 as the extension; older page copy also mentions October 1 (original close) and October 5, but these are superseded by the posted extension. Scientific abstracts maximum 320 words.",
       "flag": null,
@@ -747,9 +839,15 @@ window.RISE_DATA = {
           "verified_by": "RISE official 2027 meeting audit",
           "source_quote": "Abstract Center Extension Sunday, October 4, 2026 – CLOSED. Authors may edit before the submission deadline, October 4, 2026, 11:59PM ET.",
           "confidence": "explicit_final_extension"
+        },
+        "open": {
+          "url": "https://annualmeeting.aans.org/abstract-center/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Abstract Center opening"
         }
-      },
-      "additionalSources": []
+      }
     },
     {
       "id": "aao-hns27",
@@ -824,7 +922,7 @@ window.RISE_DATA = {
         "Ophthalmology research"
       ],
       "url": "https://www.aao.org/annual-meeting/presenter/dates",
-      "guideline": null,
+      "guideline": "https://www.aao.org/annual-meeting/presenter/paper-submission-instructions",
       "evidence": "official",
       "note": "2027 AAO Paper/Poster and Video abstract window: March 11–April 13, 2027. Instruction Courses use a separate December 10, 2026–January 12, 2027 submission period; do not confuse the two.",
       "flag": null,
@@ -843,18 +941,18 @@ window.RISE_DATA = {
           "verified_by": "RISE official society page audit"
         },
         "open": {
-          "url": "https://www.aao.org/annual-meeting/presenter/dates",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE independent 2027 organizer webpage manual audit",
-          "source_quote": "AAO 2027 Paper/Poster and Video abstract submitter opens March 11, 2027 and closes April 13, 2027; Instruction Course submitter has separate December 10, 2026 through January 12, 2027 dates.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.aao.org/annual-meeting/presenter/paper-submission-instructions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2027-03-11"
         },
         "deadline": {
-          "url": "https://www.aao.org/annual-meeting/presenter/dates",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE independent 2027 organizer webpage manual audit",
-          "source_quote": "AAO 2027 Paper/Poster and Video abstract submitter opens March 11, 2027 and closes April 13, 2027; Instruction Course submitter has separate December 10, 2026 through January 12, 2027 dates.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.aao.org/annual-meeting/presenter/paper-submission-instructions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-04-13"
         }
       }
     },
@@ -907,8 +1005,7 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "AAOS 2027 organizer"
         }
-      },
-      "additionalSources": []
+      }
     },
     {
       "id": "aap27",
@@ -932,9 +1029,9 @@ window.RISE_DATA = {
         "Advocacy projects"
       ],
       "url": "https://aapexperience.org/call-for-educational-content/",
-      "guideline": null,
+      "guideline": "https://aapexperience.org/abstracts/",
       "evidence": "official",
-      "note": "Abstract submission expected to open February 2027 (exact day unannounced); April 9 deadline confirmed. AAP 2027 National Conference abstracts, not the separate plenary session proposal call: opening month 2027-02 confirmed; exact day not published.",
+      "note": "The AAP specifies February for the opening of abstract submissions.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -942,12 +1039,18 @@ window.RISE_DATA = {
       "openMonth": "2027-02",
       "fieldSources": {
         "openMonth": {
-          "url": "https://aapexperience.org/call-for-educational-content/",
-          "checked_at": "2026-10-13",
-          "verified_by": "RISE official-source opening-date audit",
-          "source_quote": "The Call for Abstracts will open February 2027.",
-          "confidence": "official_month_only",
-          "precision": "month"
+          "url": "https://aapexperience.org/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "month",
+          "source_summary": "Call for abstracts, Chicago 2027"
+        },
+        "deadline": {
+          "url": "https://aapexperience.org/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for abstracts, Chicago 2027"
         }
       }
     },
@@ -960,8 +1063,8 @@ window.RISE_DATA = {
       "end": "2027-07-21",
       "city": "San Francisco, CA",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2026-12-07",
+      "deadlineTime": "11:59 PM EST",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -971,14 +1074,26 @@ window.RISE_DATA = {
         "Laboratory research",
         "Academic pathology"
       ],
-      "url": "https://www.apcprods.org/m-future-meetings",
-      "guideline": null,
+      "url": "https://www.apcprods.org/aapath2027",
+      "guideline": "https://www.apcprods.org/AAPath2027-Abstracts",
       "evidence": "official",
-      "note": "Annual meeting date and location confirmed; abstract cycle not yet verified.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.apcprods.org/AAPath2027-Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-12-07"
+        }
+      },
+      "additionalSources": [
+        "https://www.apcprods.org/m-future-meetings"
+      ]
     },
     {
       "id": "aapm27",
@@ -1001,13 +1116,29 @@ window.RISE_DATA = {
         "Clinical and translational research"
       ],
       "url": "https://site.aapm.org/annual-meeting/2027",
-      "guideline": null,
+      "guideline": "https://site.aapm.org/annual-meeting/2027",
       "evidence": "official",
       "note": "Abstract site opens Nov 10, 2026; deadline Jan 26, 2027. Note: earlier Sep/Oct dates concern session proposals (RFP), not abstract submissions.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://site.aapm.org/annual-meeting/2027",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-11-10"
+        },
+        "deadline": {
+          "url": "https://site.aapm.org/annual-meeting/2027",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-26"
+        }
+      }
     },
     {
       "id": "aapmr27",
@@ -1057,7 +1188,7 @@ window.RISE_DATA = {
         "See official call for abstracts or educational program"
       ],
       "url": "https://site.aapm.org/spring-clinical/2027",
-      "guideline": null,
+      "guideline": "https://site.aapm.org/springclinical/2027/program",
       "evidence": "official",
       "note": "Clinical case presentations, medical physics research and best poster competition.",
       "flag": null,
@@ -1076,16 +1207,23 @@ window.RISE_DATA = {
           "verified_by": "Official organizer website"
         },
         "open": {
-          "url": "https://site.aapm.org/spring-clinical/2027",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official organizer website"
+          "url": "https://site.aapm.org/springclinical/2027/program",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-08-05"
         },
         "deadline": {
-          "url": "https://site.aapm.org/spring-clinical/2027",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official organizer website"
+          "url": "https://site.aapm.org/springclinical/2027/program",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-16"
         }
-      }
+      },
+      "additionalSources": [
+        "https://site.aapm.org/springclinical/2027/toolkit"
+      ]
     },
     {
       "id": "aapmsummer27",
@@ -1131,9 +1269,9 @@ window.RISE_DATA = {
       "name": "AASLD The Liver Meeting 2027",
       "society": "American Association for the Study of Liver Diseases",
       "specialty": "Gastroenterology",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
+      "start": "2027-11-12",
+      "end": "2027-11-16",
+      "city": "Philadelphia, PA",
       "open": null,
       "deadline": null,
       "types": [
@@ -1142,9 +1280,9 @@ window.RISE_DATA = {
         "Clinical research"
       ],
       "url": "https://www.aasld.org/the-liver-meeting",
-      "evidence": "unannounced",
-      "flag": "unannounced",
-      "note": "Flagship hepatology research meeting. No verified 2027 meeting or abstract dates; 2026 dates must not be carried forward.",
+      "evidence": "official",
+      "flag": null,
+      "note": "",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -1154,7 +1292,32 @@ window.RISE_DATA = {
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "fieldSources": {}
+      "fieldSources": {
+        "start": {
+          "url": "https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting starts 2027-11-12"
+        },
+        "end": {
+          "url": "https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting ends 2027-11-16"
+        },
+        "city": {
+          "url": "https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "Meeting location Philadelphia, PA"
+        }
+      },
+      "additionalSources": [
+        "https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b"
+      ]
     },
     {
       "id": "aats27",
@@ -1175,7 +1338,7 @@ window.RISE_DATA = {
         "See official call for abstracts or educational program"
       ],
       "url": "https://events.aats.org/am27",
-      "guideline": null,
+      "guideline": "https://events.aats.org/am27/call-for-abstracts",
       "evidence": "official",
       "note": "Regular abstract and surgical case-video deadline October 13, 2026.",
       "flag": null,
@@ -1287,8 +1450,8 @@ window.RISE_DATA = {
       "end": "2027-06-26",
       "city": "Tampa, FL",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-03-04",
+      "deadlineTime": "6:00 PM PT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -1298,13 +1461,22 @@ window.RISE_DATA = {
         "Interventional radiation oncology"
       ],
       "url": "https://www.americanbrachytherapy.org/",
-      "guideline": null,
+      "guideline": "https://www.americanbrachytherapy.org/meetings-events/2027-annual-conference/abstracts/",
       "evidence": "official",
-      "note": "2027 meeting dates and Tampa location confirmed by ABS; abstract window not verified.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.americanbrachytherapy.org/meetings-events/2027-annual-conference/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-03-04"
+        }
+      }
     },
     {
       "id": "acaai27",
@@ -1322,7 +1494,7 @@ window.RISE_DATA = {
       "limitNote": null,
       "fee": null,
       "types": [],
-      "url": "https://annualmeeting.acaai.org/2027/proposal_submissions.cfm",
+      "url": "https://annualmeeting.acaai.org/2027/",
       "guideline": null,
       "evidence": "official",
       "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
@@ -1389,6 +1561,13 @@ window.RISE_DATA = {
           "corroborating_sources": [
             "https://accscientificsession.acc.org/Information-Pages/Frequently-Asked-Questions/Abstract-and-Case-Submission"
           ]
+        },
+        "open": {
+          "url": "https://accscientificsession.acc.org/Submit-Your-Science/Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "ACC.27 abstract submission dates"
         }
       }
     },
@@ -1429,7 +1608,10 @@ window.RISE_DATA = {
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.acep.org/RF"
+      ]
     },
     {
       "id": "acg27",
@@ -1519,7 +1701,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "ACGME published future conference calendar"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.acgme.org/education-and-resources/annual-educational-conference/call-for-abstracts-information/"
+      ]
     },
     {
       "id": "acgme27",
@@ -1662,15 +1847,12 @@ window.RISE_DATA = {
       "url": "https://annualmeeting.acog.org/call-for-proposals-2027/",
       "guideline": null,
       "evidence": "official",
-      "note": "ACOG's official 2027 ACSM call confirms academic/industry abstracts, Stump the Professors cases, and films are accepting submissions. The 2027 abstract submission portal is linked, but the organizer has not published a date-confirmed abstract closing deadline on the accessible conference page. Do not substitute the separate session-proposal deadline or abstract reviewer deadlines.",
+      "note": "ACOG lists the academic and industry abstract categories. The submission portal requires sign-in, and the public call does not state the closing date.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "submissionSource": "https://www.abstractsonline.com/dashboard/login.asp?aId=2454&targetMKey=%7BE689B4A4-BE3B-435A-8185-1A79006B804B%7D&targetMod=submit",
-      "additionalSources": [
-        "https://annualmeeting.acog.org/call-for-proposals-2027/"
-      ]
+      "submissionSource": "https://www.abstractsonline.com/dashboard/login.asp?aId=2454&targetMKey=%7BE689B4A4-BE3B-435A-8185-1A79006B804B%7D&targetMod=submit"
     },
     {
       "id": "acp-fl-next",
@@ -1693,7 +1875,7 @@ window.RISE_DATA = {
       "url": "https://www.acponline.org/about-acp/chapters-regions/united-states/florida-chapter/news-meetings",
       "guideline": null,
       "evidence": "unannounced",
-      "note": "Florida regional meeting. Recurring Florida Chapter meeting; 2027 dates and regular abstract deadline are not yet published. No prior-year deadline carried over.",
+      "note": "The Florida chapter’s spring poster competition is listed separately from the annual scientific meeting.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -1704,6 +1886,70 @@ window.RISE_DATA = {
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "fieldSources": {}
+    },
+    {
+      "id": "acp-fl-spring27",
+      "name": "ACP Florida Spring Resident & Medical Student Poster Competition 2027",
+      "society": "American College of Physicians — Florida Chapter",
+      "specialty": "Internal Medicine",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "city": "Orlando, FL",
+      "open": null,
+      "deadline": "2027-02-08",
+      "deadlineTime": "11:59 PM ET",
+      "limit": 500,
+      "limitType": "words",
+      "limitNote": "Written abstract without graphs, photos or references.",
+      "fee": "$45 per resident poster, $25 per medical student poster",
+      "types": [
+        "Resident and medical student posters"
+      ],
+      "url": "https://www.acponline.org/about-acp/chapters-regions/united-states/florida-chapter/news-meetings",
+      "guideline": "https://www.acponline.org/sites/default/files/documents/about_acp/chapters/fl/spring_2027_florida_chapter_resident_med_student_instructions.pdf",
+      "evidence": "official",
+      "note": "This competition has a virtual preliminary round and in-person finals on April 3. Submit a written abstract, poster and recorded presentation. ACP’s Florida chapter annual scientific meeting has a separate call.",
+      "flag": null,
+      "tags": [
+        "florida-regional",
+        "trainee"
+      ],
+      "level": "regional",
+      "region": "Florida",
+      "submissionCategoriesVerified": false,
+      "presentationFormats": [
+        "Poster"
+      ],
+      "fieldSources": {
+        "start": {
+          "url": "https://www.acponline.org/sites/default/files/documents/about_acp/chapters/fl/spring_2027_florida_chapter_resident_med_student_instructions.pdf",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "In-person final round"
+        },
+        "end": {
+          "url": "https://www.acponline.org/sites/default/files/documents/about_acp/chapters/fl/spring_2027_florida_chapter_resident_med_student_instructions.pdf",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "In-person final round"
+        },
+        "city": {
+          "url": "https://www.acponline.org/sites/default/files/documents/about_acp/chapters/fl/spring_2027_florida_chapter_resident_med_student_instructions.pdf",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "In-person final round"
+        },
+        "deadline": {
+          "url": "https://www.acponline.org/sites/default/files/documents/about_acp/chapters/fl/spring_2027_florida_chapter_resident_med_student_instructions.pdf",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Florida Chapter spring poster submission deadline"
+        }
+      }
     },
     {
       "id": "acp-fl26",
@@ -1757,7 +2003,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.acponline.org/about-acp/chapters-regions/united-states/florida-chapter/news-meetings"
+      ]
     },
     {
       "id": "acp27",
@@ -1768,7 +2017,7 @@ window.RISE_DATA = {
       "end": "2027-04-17",
       "city": "Los Angeles, CA",
       "open": "2026-10-01",
-      "deadline": "2026-11-12",
+      "deadline": "2026-11-19",
       "deadlineTime": "3:00 PM ET",
       "limit": 500,
       "limitType": "words",
@@ -1783,13 +2032,29 @@ window.RISE_DATA = {
         "Physician well-being"
       ],
       "url": "https://annualmeeting.acponline.org/educational-program/abstract-competition",
-      "guideline": "https://www.acponline.org/membership/residents/competitions-awards/acp-national-abstract-competitions/acp-national-abstract-competition-faqs",
+      "guideline": "https://annualmeeting.acponline.org/educational-program/abstract-competition/acp-national-abstract-competition-faqs-internal-medicine",
       "evidence": "official",
-      "note": "ACP national competition includes research and clinical vignettes; check chapter competition rules separately.",
+      "note": "The national competition includes research and clinical vignettes. Chapter competitions have separate deadlines.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://annualmeeting.acponline.org/educational-program/abstract-competition",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "National abstract competition submission period and revised FAQ"
+        },
+        "deadline": {
+          "url": "https://annualmeeting.acponline.org/educational-program/abstract-competition",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "National abstract competition submission period and revised FAQ"
+        }
+      }
     },
     {
       "id": "acpm-pm27",
@@ -1800,8 +2065,8 @@ window.RISE_DATA = {
       "end": "2027-05-06",
       "city": "San Diego, CA",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2026-12-04",
+      "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -1809,10 +2074,10 @@ window.RISE_DATA = {
       "types": [
         "Scientific research abstract submissions (check official call)"
       ],
-      "url": "https://acpm.org/membership-partners/awards-scholarships/",
-      "guideline": null,
+      "url": "https://pm2027.acpm.org/",
+      "guideline": "https://pm2027.acpm.org/Call-for-Abstracts",
       "evidence": "official",
-      "note": "Meeting dates verified; abstract deadline not yet verified.",
+      "note": "The listed deadline is for posters. Oral presentation submissions closed October 23, 2026, at 11:59 PM ET.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -1827,19 +2092,33 @@ window.RISE_DATA = {
           "url": "https://acpm.org/membership-partners/awards-scholarships/",
           "checked_at": "2026-10-24",
           "verified_by": "Official organizer"
+        },
+        "deadline": {
+          "url": "https://pm2027.acpm.org/Call-for-Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Poster presentations",
+          "corroborating_sources": [
+            "https://27acpm-pm2027.epwebsite.com/Call-for-Abstracts"
+          ]
         }
-      }
+      },
+      "additionalSources": [
+        "https://acpm.org/membership-partners/awards-scholarships/",
+        "https://27acpm-pm2027.epwebsite.com/Call-for-Abstracts"
+      ]
     },
     {
       "id": "acr27",
       "name": "ACR Convergence 2027",
       "society": "American College of Rheumatology",
       "specialty": "Rheumatology",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
-      "open": null,
-      "deadline": null,
+      "start": "2027-10-29",
+      "end": "2027-11-03",
+      "city": "San Francisco, CA",
+      "open": "2027-02-15",
+      "deadline": "2027-04-05",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -1850,13 +2129,50 @@ window.RISE_DATA = {
         "Clinical studies"
       ],
       "url": "https://rheumatology.org/annual-meeting",
-      "guideline": null,
-      "evidence": "unannounced",
+      "guideline": "https://rheumatology.org/annual-meeting-abstracts",
+      "evidence": "official",
       "note": "",
-      "flag": "unannounced",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://rheumatology.org/annual-meeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "New Abstract Submission Dates for 2027"
+        },
+        "deadline": {
+          "url": "https://rheumatology.org/annual-meeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "New Abstract Submission Dates for 2027"
+        },
+        "start": {
+          "url": "https://rheumatology.org/annual-meeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting starts 2027-10-29"
+        },
+        "end": {
+          "url": "https://rheumatology.org/annual-meeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting ends 2027-11-03"
+        },
+        "city": {
+          "url": "https://rheumatology.org/annual-meeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "Meeting location San Francisco, CA"
+        }
+      }
     },
     {
       "id": "acro27",
@@ -1878,13 +2194,29 @@ window.RISE_DATA = {
         "Resident/early-career abstracts"
       ],
       "url": "https://acro.org/page/abstracts",
-      "guideline": null,
+      "guideline": "https://acro.org/page/annualmeeting",
       "evidence": "official",
       "note": "Physician/clinical trainee abstracts August 14–October 9, 2026. Travel grant linked in funding section.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://acro.org/page/annualmeeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-08-14"
+        },
+        "deadline": {
+          "url": "https://acro.org/page/annualmeeting",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-09"
+        }
+      }
     },
     {
       "id": "acs27",
@@ -1895,8 +2227,8 @@ window.RISE_DATA = {
       "end": "2027-10-19",
       "city": "San Diego, CA",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-03-01",
+      "deadlineTime": "1:00 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -1907,13 +2239,33 @@ window.RISE_DATA = {
         "QI"
       ],
       "url": "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/",
-      "guideline": null,
+      "guideline": "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/contribute-to-clinical-congress-2027/call-for-abstracts/",
       "evidence": "official",
-      "note": "Abstract call expected in December 2026; not the same as session proposal deadline October 14.",
+      "note": "ACS specifies a mid-December opening for Scientific Forum abstracts.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "openMonth": "2026-12",
+      "fieldSources": {
+        "openMonth": {
+          "url": "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2026/cc2026-news/mark-your-calendar-with-clinical-congress-2027-dates/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "month",
+          "source_summary": "Scientific Forum abstracts"
+        },
+        "deadline": {
+          "url": "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/contribute-to-clinical-congress-2027/call-for-abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Scientific Forum abstracts"
+        }
+      },
+      "additionalSources": [
+        "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2026/cc2026-news/mark-your-calendar-with-clinical-congress-2027-dates/"
+      ]
     },
     {
       "id": "actrims27",
@@ -1995,13 +2347,29 @@ window.RISE_DATA = {
         "Translational science"
       ],
       "url": "https://professional.diabetes.org/scientific-sessions/abstracts/abstracts-faq",
-      "guideline": null,
+      "guideline": "https://professional.diabetes.org/scientific-sessions/abstracts/abstracts-faq",
       "evidence": "official",
       "note": "Confirm the standard research submission categories with the organizer.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://professional.diabetes.org/scientific-sessions/abstracts/abstracts-faq",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-09-28"
+        },
+        "deadline": {
+          "url": "https://professional.diabetes.org/scientific-sessions/abstracts/abstracts-faq",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-05"
+        }
+      }
     },
     {
       "id": "adventhealth-gme-research-day27",
@@ -2081,7 +2449,7 @@ window.RISE_DATA = {
         "QI"
       ],
       "url": "https://www.meeting.americangeriatrics.org/submissions",
-      "guideline": null,
+      "guideline": "https://www.meeting.americangeriatrics.org/submissions",
       "evidence": "official",
       "note": "2027 AGS regular research abstracts: organizer meeting submissions overview identifies opening in mid-September 2026 (exact calendar day not stated) and closing December 2, 2026 at 11:59 p.m. ET. Educational program proposals have a separate June 30 deadline.",
       "flag": null,
@@ -2097,8 +2465,18 @@ window.RISE_DATA = {
           "source_quote": "2027 Submissions Overview: Mid-September: Call for Abstracts Opens; December 2, 2026, 11:59pm ET: Abstract Submission Deadline",
           "confidence": "month_only_official_staging_page",
           "precision": "month"
+        },
+        "deadline": {
+          "url": "https://www.meeting.americangeriatrics.org/submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-12-02"
         }
-      }
+      },
+      "additionalSources": [
+        "https://stagemeeting.americangeriatrics.org/submissions"
+      ]
     },
     {
       "id": "agsglaucoma27",
@@ -2158,9 +2536,9 @@ window.RISE_DATA = {
       "name": "AHA Scientific Sessions 2027",
       "society": "American Heart Association",
       "specialty": "Cardiology",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
+      "start": "2027-11-05",
+      "end": "2027-11-08",
+      "city": "Boston, MA",
       "open": null,
       "deadline": null,
       "deadlineTime": null,
@@ -2173,14 +2551,40 @@ window.RISE_DATA = {
         "Prevention",
         "Clinical science"
       ],
-      "url": "https://professional.heart.org/en/meetings",
+      "url": "https://professional.heart.org/en/meetings/scientific-sessions",
       "guideline": null,
-      "evidence": "unannounced",
-      "note": "",
-      "flag": "unannounced",
+      "evidence": "official",
+      "note": "The January call for session ideas is separate from the regular research abstract call.",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "start": {
+          "url": "https://professional.heart.org/en/meetings/scientific-sessions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting starts 2027-11-05"
+        },
+        "end": {
+          "url": "https://professional.heart.org/en/meetings/scientific-sessions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting ends 2027-11-08"
+        },
+        "city": {
+          "url": "https://professional.heart.org/en/meetings/scientific-sessions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "Meeting location Boston, MA"
+        }
+      },
+      "additionalSources": [
+        "https://professional.heart.org/en/meetings"
+      ]
     },
     {
       "id": "ahabcvs27",
@@ -2190,8 +2594,8 @@ window.RISE_DATA = {
       "start": "2027-07-19",
       "end": "2027-07-22",
       "city": "Boston, MA",
-      "open": null,
-      "deadline": null,
+      "open": "2027-01-20",
+      "deadline": "2027-03-17",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -2204,14 +2608,13 @@ window.RISE_DATA = {
       "url": "https://professional.heart.org/en/meetings/basic-cardiovascular-sciences",
       "guideline": "https://professional.heart.org/en/meetings/basic-cardiovascular-sciences/abstracts-and-awards",
       "evidence": "official",
-      "note": "AHA BCVS 2027 will run July 19–22, 2027. The organizer's Abstracts and Awards page explicitly states its published content is BCVS 2026 information and says to watch for spring 2027 updates. Do NOT reuse 2026 abstract dates.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "additionalSources": [
-        "https://professional.heart.org/en/meetings/bcvs-and-vascular-discovery-run-consecutively-in-2027",
-        "https://professional.heart.org/en/meetings/basic-cardiovascular-sciences/abstracts-and-awards"
+        "https://professional.heart.org/en/meetings/bcvs-and-vascular-discovery-run-consecutively-in-2027"
       ],
       "fieldSources": {
         "start": {
@@ -2223,6 +2626,20 @@ window.RISE_DATA = {
           "url": "https://professional.heart.org/en/meetings/basic-cardiovascular-sciences/abstracts-and-awards",
           "checked_at": "2026-10-24",
           "verified_by": "Official organizer"
+        },
+        "open": {
+          "url": "https://professional.heart.org/en/meetings/basic-cardiovascular-sciences/abstracts-and-awards",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "BCVS in 2027, Abstracts and Awards"
+        },
+        "deadline": {
+          "url": "https://professional.heart.org/en/meetings/basic-cardiovascular-sciences/abstracts-and-awards",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "BCVS in 2027, Abstracts and Awards"
         }
       }
     },
@@ -2234,8 +2651,8 @@ window.RISE_DATA = {
       "start": "2027-07-22",
       "end": "2027-07-25",
       "city": "Boston, MA",
-      "open": null,
-      "deadline": null,
+      "open": "2027-01-20",
+      "deadline": "2027-03-17",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -2246,17 +2663,16 @@ window.RISE_DATA = {
         "Arteriosclerosis and thrombosis"
       ],
       "url": "https://professional.heart.org/en/meetings/vascular-discovery-from-genes-to-medicine",
-      "guideline": null,
+      "guideline": "https://professional.heart.org/en/meetings/vascular-discovery-from-genes-to-medicine",
       "evidence": "official",
-      "note": "The official Vascular Discovery 2027 Key Dates give 'Autumn 2026 — Abstracts open,' but no exact date or cutoff day; this is a season-only forecast, not a verifiable opening date. Vascular Discovery (July 22–25) is DISTINCT from the BCVS meeting July 19–22.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "additionalSources": [
         "https://professional.heart.org/en/meetings/bcvs-and-vascular-discovery-run-consecutively-in-2027",
-        "https://professional.heart.org/en/professional-membership/scientific-councils/atvb/early-career/events",
-        "https://professional.heart.org/en/meetings/vascular-discovery-from-genes-to-medicine"
+        "https://professional.heart.org/en/professional-membership/scientific-councils/atvb/early-career/events"
       ],
       "fieldSources": {
         "start": {
@@ -2268,6 +2684,20 @@ window.RISE_DATA = {
           "url": "https://professional.heart.org/en/professional-membership/scientific-councils/atvb/early-career/events",
           "checked_at": "2026-10-24",
           "verified_by": "Official organizer"
+        },
+        "open": {
+          "url": "https://professional.heart.org/en/meetings/vascular-discovery-from-genes-to-medicine",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Vascular Discovery 2027 key dates"
+        },
+        "deadline": {
+          "url": "https://professional.heart.org/en/meetings/vascular-discovery-from-genes-to-medicine",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Vascular Discovery 2027 key dates"
         }
       }
     },
@@ -2279,8 +2709,8 @@ window.RISE_DATA = {
       "start": "2027-06-10",
       "end": "2027-06-13",
       "city": "San Diego, CA",
-      "open": null,
-      "deadline": null,
+      "open": "2027-01-05",
+      "deadline": "2027-02-15",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -2289,10 +2719,10 @@ window.RISE_DATA = {
       "types": [
         "Headache and migraine research"
       ],
-      "url": "https://americanheadachesociety.org/events",
-      "guideline": null,
+      "url": "https://americanheadachesociety.org/events/69th-annual-scientific-meeting",
+      "guideline": "https://americanheadachesociety.org/events/69th-annual-scientific-meeting/abstracts",
       "evidence": "official",
-      "note": "Established scientific society meeting; 2027 dates verified from official sources. Unpublished submission dates are not inferred.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -2307,8 +2737,25 @@ window.RISE_DATA = {
           "url": "https://americanheadachesociety.org/events",
           "checked_at": "2026-10-11",
           "verified_by": "RISE official society page audit"
+        },
+        "open": {
+          "url": "https://americanheadachesociety.org/events/69th-annual-scientific-meeting/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2027-01-05"
+        },
+        "deadline": {
+          "url": "https://americanheadachesociety.org/events/69th-annual-scientific-meeting/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-02-15"
         }
-      }
+      },
+      "additionalSources": [
+        "https://americanheadachesociety.org/events"
+      ]
     },
     {
       "id": "amssm-fellows27",
@@ -2519,7 +2966,10 @@ window.RISE_DATA = {
           "confidence": "explicit_statement"
         }
       },
-      "submissionSource": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=QLTZSHMP"
+      "submissionSource": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=QLTZSHMP",
+      "additionalSources": [
+        "https://www.sportsmed.org/education/abstract-and-instructional-course-submissions"
+      ]
     },
     {
       "id": "apa27",
@@ -2735,7 +3185,7 @@ window.RISE_DATA = {
         "International poster research"
       ],
       "url": "https://www.breastsurgeons.org/meeting/2027/abstracts",
-      "guideline": null,
+      "guideline": "https://www.breastsurgeons.org/meeting/2027/abstracts",
       "evidence": "official",
       "note": "Regular abstract deadline November 4, 2026, with a $60 nonrefundable submission fee and 500-word body. Early international-only poster submissions closed October 5, 2026; verify regular research categories and case-report eligibility directly.",
       "flag": null,
@@ -2746,8 +3196,15 @@ window.RISE_DATA = {
         "Quick Shot",
         "Poster"
       ],
-      "fieldSources": {},
-      "additionalSources": []
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.breastsurgeons.org/meeting/2027/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-11-04"
+        }
+      }
     },
     {
       "id": "asc27",
@@ -2759,16 +3216,16 @@ window.RISE_DATA = {
       "city": "Washington, DC",
       "open": "2026-06-20",
       "deadline": "2026-08-17",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
       "url": "https://academicsurgicalcongress.us/",
-      "guideline": null,
+      "guideline": "https://academicsurgicalcongress.us/",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -2788,15 +3245,19 @@ window.RISE_DATA = {
         },
         "open": {
           "url": "https://academicsurgicalcongress.us/",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE conference-coverage audit",
-          "source_quote": "Official 2027 abstract submission dates"
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "source_quote": "Official 2027 abstract submission dates",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-06-20"
         },
         "deadline": {
           "url": "https://academicsurgicalcongress.us/",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE conference-coverage audit",
-          "source_quote": "Official 2027 abstract submission dates"
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "source_quote": "Official 2027 abstract submission dates",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-08-17"
         }
       }
     },
@@ -2822,13 +3283,33 @@ window.RISE_DATA = {
         "Translational science"
       ],
       "url": "https://www.asco.org/annual-meeting/dates-know",
-      "guideline": "https://www.asco.org/annual-meeting/abstracts-presentations/submission-details",
+      "guideline": "https://www.asco.org/annual-meeting/abstracts-presentations/submission-details/requirements",
       "evidence": "official",
-      "note": "Regular abstract submission requirements apply. The 2027 formatting guidance was expected in November.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "ASCO Annual Meeting row"
+        },
+        "deadline": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "ASCO Annual Meeting row"
+        }
+      },
+      "additionalSources": [
+        "https://www.asco.org/annual-meeting/abstracts-presentations/submission-details",
+        "https://www.asco.org/meetings-education/meetings/abstract-submissions"
+      ]
     },
     {
       "id": "ascobr27",
@@ -2850,13 +3331,29 @@ window.RISE_DATA = {
         "Clinical innovation"
       ],
       "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
-      "guideline": null,
+      "guideline": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
       "evidence": "official",
       "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "ASCO Breakthrough row"
+        },
+        "deadline": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "ASCO Breakthrough row"
+        }
+      }
     },
     {
       "id": "ascogi27",
@@ -2878,13 +3375,29 @@ window.RISE_DATA = {
         "Research"
       ],
       "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
-      "guideline": null,
+      "guideline": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
       "evidence": "official",
       "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "GI Cancers Symposium row"
+        },
+        "deadline": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "GI Cancers Symposium row"
+        }
+      }
     },
     {
       "id": "ascogu27",
@@ -2906,13 +3419,29 @@ window.RISE_DATA = {
         "Clinical research"
       ],
       "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
-      "guideline": null,
+      "guideline": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
       "evidence": "official",
       "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "GU Cancers Symposium row"
+        },
+        "deadline": {
+          "url": "https://www.asco.org/meetings-education/meetings/abstract-submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "GU Cancers Symposium row"
+        }
+      }
     },
     {
       "id": "ascrs27",
@@ -2933,13 +3462,29 @@ window.RISE_DATA = {
         "Colorectal surgery research"
       ],
       "url": "https://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxMTY",
-      "guideline": null,
+      "guideline": "https://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxMTY",
       "evidence": "official",
       "note": "Check official regular abstract submission instructions and eligibility.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxMTY",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-05-08"
+        },
+        "deadline": {
+          "url": "https://ascrsasm2027.eventscribe.net/aaStatic.asp?SFP=UUdZUlFHQ1pAMjYxMTY",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-13"
+        }
+      }
     },
     {
       "id": "asdp27",
@@ -2978,7 +3523,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.asdp.org/ASDP/ASDP-Annual-Meeting/Calls/Call-for-Abstracts.aspx"
+      ]
     },
     {
       "id": "asds27",
@@ -3017,7 +3565,10 @@ window.RISE_DATA = {
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.asds.net/medical-professionals/annual-meeting/call-for-abstracts"
+      ]
     },
     {
       "id": "asent27",
@@ -3028,7 +3579,7 @@ window.RISE_DATA = {
       "end": "2027-03-19",
       "city": "Bethesda, MD",
       "open": "2026-09-07",
-      "deadline": "2026-10-30",
+      "deadline": "2026-11-20",
       "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
@@ -3071,9 +3622,10 @@ window.RISE_DATA = {
         },
         "deadline": {
           "url": "https://www.asent.org/event-6830500",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE official 2027 society verification",
-          "source_quote": "Official year-specific meeting or abstract call."
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Submitting Your Abstract to ASENT 2027"
         }
       }
     },
@@ -3196,14 +3748,14 @@ window.RISE_DATA = {
       "city": "Chicago, IL",
       "open": "2026-12-02",
       "deadline": "2027-01-20",
-      "deadlineTime": null,
+      "deadlineTime": "2:00 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
       "url": "https://asm.org/events/asm-microbe/present",
-      "guideline": null,
+      "guideline": "https://asm.org/events/asm-microbe/present",
       "evidence": "official",
       "note": "2027 ASM Microbe regular abstract window: December 2, 2026–January 20, 2027; separate early abstract window is November 10–December 1, 2026. Do not conflate the early deadline with the main regular deadline.",
       "flag": null,
@@ -3225,17 +3777,21 @@ window.RISE_DATA = {
         },
         "open": {
           "url": "https://asm.org/events/asm-microbe/present",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE individual manual review of organizer webpage",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "Dec. 2 Regular Abstract submission opens; Jan. 20, 2027 Regular Abstract submission closes. Early abstracts use a separate November 10–December 1, 2026 window.",
-          "confidence": "direct_official_edition_statement"
+          "confidence": "direct_official_edition_statement",
+          "precision": "day",
+          "source_summary": "Regular abstract submissions"
         },
         "deadline": {
           "url": "https://asm.org/events/asm-microbe/present",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE individual manual review of organizer webpage",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "Dec. 2 Regular Abstract submission opens; Jan. 20, 2027 Regular Abstract submission closes. Early abstracts use a separate November 10–December 1, 2026 window.",
-          "confidence": "direct_official_edition_statement"
+          "confidence": "direct_official_edition_statement",
+          "precision": "day",
+          "source_summary": "Regular abstract submissions"
         }
       }
     },
@@ -3244,9 +3800,9 @@ window.RISE_DATA = {
       "name": "ASN Kidney Week 2027",
       "society": "American Society of Nephrology",
       "specialty": "Nephrology",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
+      "start": "2027-10-27",
+      "end": "2027-10-31",
+      "city": "San Diego, CA",
       "open": null,
       "deadline": null,
       "deadlineTime": null,
@@ -3261,12 +3817,38 @@ window.RISE_DATA = {
       ],
       "url": "https://www.asn-online.org/education/kidneyweek/",
       "guideline": null,
-      "evidence": "unannounced",
+      "evidence": "official",
       "note": "",
-      "flag": "unannounced",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "start": {
+          "url": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting starts 2027-10-27"
+        },
+        "end": {
+          "url": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting ends 2027-10-31"
+        },
+        "city": {
+          "url": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "Meeting location San Diego, CA"
+        }
+      },
+      "additionalSources": [
+        "https://www.asn-online.org/education/kidneyweek/archives/future.aspx"
+      ]
     },
     {
       "id": "asnr-rehab27",
@@ -3376,7 +3958,10 @@ window.RISE_DATA = {
           "source_quote": "The abstract submission period has been extended! New submission deadline Wednesday November 11, 2026 at 11:59 pm ET.",
           "confidence": "direct_official_edition_statement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://ashnr.org/ashnr27-meeting/"
+      ]
     },
     {
       "id": "asrm-micro27",
@@ -3397,7 +3982,7 @@ window.RISE_DATA = {
       "url": "https://www.microsurg.org/future-asrm-meetings",
       "guideline": null,
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed. ASRM 2027 reconstructive microsurgery conference oral abstracts closed July 16, 2026 at 11:59 p.m. CT (ASRM category, not AAHS or ASPN).",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -3416,14 +4001,17 @@ window.RISE_DATA = {
           "source_quote": "Official 2027 meeting dates"
         },
         "deadline": {
-          "url": "https://aahsaspnasrm.confex.com/aahsaspnasrm/2027/cfp.cgi",
-          "checked_at": "2026-10-12",
-          "verified_by": "RISE manual official-source audit",
-          "source_quote": "ASRM DEADLINE: Thursday, July 16, 2026 at 11:59pm (CT)",
-          "confidence": "explicit_statement"
+          "url": "https://studio.m-anage.com/aahsaspnasrm/2027/cfp.cgi",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-07-16"
         }
       },
-      "submissionSource": "https://aahsaspnasrm.confex.com/aahsaspnasrm/2027/cfp.cgi"
+      "submissionSource": "https://studio.m-anage.com/aahsaspnasrm/2027/cfp.cgi",
+      "additionalSources": [
+        "https://aahsaspnasrm.confex.com/aahsaspnasrm/2027/cfp.cgi"
+      ]
     },
     {
       "id": "asrs27",
@@ -3435,7 +4023,7 @@ window.RISE_DATA = {
       "city": "San Francisco, CA",
       "open": "2026-12-03",
       "deadline": "2027-01-28",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -3444,7 +4032,7 @@ window.RISE_DATA = {
         "See official call for abstracts or educational program"
       ],
       "url": "https://www.asrs.org/annual-meeting",
-      "guideline": null,
+      "guideline": "https://www.asrs.org/annual-meeting/abstracts",
       "evidence": "official",
       "note": "Annual ASRS meeting regular abstracts open December 3, 2026 and close January 28, 2027. Late-breaking research uses different May–June 2027 window.",
       "flag": null,
@@ -3470,11 +4058,11 @@ window.RISE_DATA = {
           "confidence": "direct_official_edition_statement"
         },
         "deadline": {
-          "url": "https://www.asrs.org/annual-meeting",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE manual review of 2027 organizer's abstract information",
-          "source_quote": "Mark your calendar for our 45th ASRS Annual Scientific Meeting, July 28-31 in San Francisco. Abstract submissions will open on December 3, 2026 and close on January 28, 2027.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.asrs.org/annual-meeting/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-28"
         }
       }
     },
@@ -3487,7 +4075,7 @@ window.RISE_DATA = {
       "end": "2027-02-13",
       "city": "San Francisco, CA",
       "open": null,
-      "deadline": null,
+      "deadline": "2026-10-25",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -3496,10 +4084,10 @@ window.RISE_DATA = {
       "types": [
         "Research abstracts (confirm society-specific submission rules)"
       ],
-      "url": "https://www.asnr.org/future-events/",
-      "guideline": null,
+      "url": "https://www.theassr.org/meeting-overview",
+      "guideline": "https://www.theassr.org/call-for-abstracts",
       "evidence": "official",
-      "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
+      "note": "",
       "flag": null,
       "tags": [
         "resident-relevant"
@@ -3517,8 +4105,18 @@ window.RISE_DATA = {
           "url": "https://www.asnr.org/future-events/",
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
+        },
+        "deadline": {
+          "url": "https://www.theassr.org/call-for-abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-25"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.asnr.org/future-events/"
+      ]
     },
     {
       "id": "astro27",
@@ -3529,8 +4127,8 @@ window.RISE_DATA = {
       "end": "2027-09-22",
       "city": "Chicago, IL",
       "open": "2026-12-02",
-      "deadline": "2027-02-24",
-      "deadlineTime": null,
+      "deadline": "2027-03-01",
+      "deadlineTime": "11:59 PM PT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -3540,29 +4138,33 @@ window.RISE_DATA = {
         "Clinical trials",
         "QI"
       ],
-      "url": "https://www.astro.org/meetings-and-education/micro-sites/2027/am-exhibitors/general-information/future-annual-meeting",
-      "guideline": null,
+      "url": "https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/learn/abstracts",
+      "guideline": "https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/learn/abstracts",
       "evidence": "official",
-      "note": "ASTRO's October 14, 2026 announcement confirms the 2027 Annual Meeting regular abstract window: December 2, 2026 to February 24, 2027. Other 2027 symposia have separate submissions.",
+      "note": "The annual meeting abstract page lists the revised regular deadline.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "submissionSource": "https://www.astro.org/news-and-publications/astrogram/2026/astrogram_101426",
       "fieldSources": {
         "open": {
-          "url": "https://www.astro.org/ASTRO/media/ASTRO/Meetings%20and%20Education/PDFs/AM26/AM26-Daily-News_Tuesday-1.pdf",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE review of official 2027 organizer pages",
-          "source_quote": "Meeting-edition-specific organizer statement; see linked original source."
+          "url": "https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/learn/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Annual Meeting regular abstract submission timeline"
         },
         "deadline": {
-          "url": "https://www.astro.org/news-and-publications/astrogram/2026/astrogram_101426",
-          "checked_at": "2026-10-25",
-          "verified_by": "Official ASTRO newsletter published October 14, 2026",
-          "source_quote": "Abstracts submissions: December 2, 2026 – February 24, 2027"
+          "url": "https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/learn/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Annual Meeting regular abstract submission timeline"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.astro.org/meetings-and-education/micro-sites/2027/am-exhibitors/general-information/future-annual-meeting"
+      ]
     },
     {
       "id": "ata27",
@@ -3600,9 +4202,9 @@ window.RISE_DATA = {
       "start": "2027-06-05",
       "end": "2027-06-09",
       "city": "Seattle, WA",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2026-08-24",
+      "deadline": "2026-11-19",
+      "deadlineTime": "11:59 PM PT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -3611,9 +4213,9 @@ window.RISE_DATA = {
         "Transplant research"
       ],
       "url": "https://www.atcmeeting.org/",
-      "guideline": null,
+      "guideline": "https://www.atcmeeting.org/Learn/Calls-for-Content/Abstract-Program",
       "evidence": "official",
-      "note": "Established scientific society meeting; 2027 dates verified from official sources. Unpublished submission dates are not inferred.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -3631,6 +4233,20 @@ window.RISE_DATA = {
           "url": "https://www.atcmeeting.org/",
           "checked_at": "2026-10-11",
           "verified_by": "RISE official society page audit"
+        },
+        "open": {
+          "url": "https://www.atcmeeting.org/Learn/Calls-for-Content/Abstract-Program",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for Abstracts timeline for ATC 2027"
+        },
+        "deadline": {
+          "url": "https://www.atcmeeting.org/Learn/Calls-for-Content/Abstract-Program",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for Abstracts timeline for ATC 2027"
         }
       }
     },
@@ -3656,13 +4272,22 @@ window.RISE_DATA = {
         "Medical education"
       ],
       "url": "https://site.thoracic.org/conference/program/call-for-scientific-abstracts-and-case-reports",
-      "guideline": null,
+      "guideline": "https://site.thoracic.org/conference/program/call-for-scientific-abstracts-and-case-reports/submission-criteria",
       "evidence": "official",
-      "note": "ATS abstract criteria and 400-word maximum, meeting dates verified against ATS website.",
+      "note": "The November deadline applies to regular scientific abstracts and case reports. Late-breaking submissions have a separate call.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://site.thoracic.org/conference/program/call-for-scientific-abstracts-and-case-reports/submission-criteria",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Submission criteria, deadline for scientific abstracts and case reports"
+        }
+      }
     },
     {
       "id": "aua-urology27",
@@ -3672,9 +4297,9 @@ window.RISE_DATA = {
       "start": "2027-05-21",
       "end": "2027-05-24",
       "city": "San Diego, CA",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2026-08-03",
+      "deadline": "2026-11-02",
+      "deadlineTime": "11:59 PM EST",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -3682,10 +4307,10 @@ window.RISE_DATA = {
       "types": [
         "Urologic research"
       ],
-      "url": "https://www.auadailynews.org/meeting-coverage/article/22967770/mark-your-calendar-for-aua2027",
-      "guideline": null,
+      "url": "https://helpdesk.auanet.org/hc/en-us/articles/44713260128279-AUA2027-Call-for-Abstracts",
+      "guideline": "https://helpdesk.auanet.org/hc/en-us/articles/44713260128279-AUA2027-Call-for-Abstracts",
       "evidence": "official",
-      "note": "Flagship US urology meeting; note that AUA also abbreviates Association of University Anesthesiologists. 2027 abstract submission deadline not independently confirmed.",
+      "note": "The listed dates cover regular abstracts. Clinical trials in progress have a separate call.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -3700,8 +4325,25 @@ window.RISE_DATA = {
           "url": "https://www.auadailynews.org/meeting-coverage/article/22967770/mark-your-calendar-for-aua2027",
           "checked_at": "2026-10-11",
           "verified_by": "RISE official society page audit"
+        },
+        "open": {
+          "url": "https://helpdesk.auanet.org/hc/en-us/articles/44713260128279-AUA2027-Call-for-Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Abstracts row in the AUA2027 call"
+        },
+        "deadline": {
+          "url": "https://helpdesk.auanet.org/hc/en-us/articles/44713260128279-AUA2027-Call-for-Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Abstracts row in the AUA2027 call"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.auadailynews.org/meeting-coverage/article/22967770/mark-your-calendar-for-aua2027"
+      ]
     },
     {
       "id": "avf27",
@@ -3712,7 +4354,7 @@ window.RISE_DATA = {
       "end": "2027-03-02",
       "city": "Nashville, TN",
       "open": null,
-      "deadline": null,
+      "deadline": "2026-08-28",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -3721,10 +4363,10 @@ window.RISE_DATA = {
       "types": [
         "Research abstracts (confirm society-specific submission rules)"
       ],
-      "url": "https://vascular.org/vascular-specialists/meetings",
-      "guideline": null,
+      "url": "https://www.venousforum.org/education/annual-meeting/",
+      "guideline": "https://www.venousforum.org/education/annual-meeting/abstracts/",
       "evidence": "official",
-      "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
+      "note": "The American Venous Forum extended general and APP submissions through August 28. The later call is for late-breaking trials and emerging technologies.",
       "flag": null,
       "tags": [
         "resident-relevant"
@@ -3742,8 +4384,19 @@ window.RISE_DATA = {
           "url": "https://vascular.org/vascular-specialists/meetings",
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
+        },
+        "deadline": {
+          "url": "https://www.linkedin.com/company/venousforum",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "AVF announcement extending the deadline for General Sessions and APP Sessions"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.linkedin.com/company/venousforum",
+        "https://www.venousforum.org/resources/news-publications/newsletter-2026-06-page3/"
+      ]
     },
     {
       "id": "cap27",
@@ -3753,9 +4406,9 @@ window.RISE_DATA = {
       "start": "2027-09-09",
       "end": "2027-09-12",
       "city": "Chicago, IL",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2026-12-07",
+      "deadline": "2027-02-12",
+      "deadlineTime": "5:00 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -3764,14 +4417,33 @@ window.RISE_DATA = {
         "Pathology research",
         "Laboratory quality"
       ],
-      "url": "https://www.cap.org/event/cap27-college-of-american-pathologist-annual-meeting/",
-      "guideline": null,
+      "url": "https://events.cap.org/event/CAP27",
+      "guideline": "https://events.cap.org/event/CAP27/abstract",
       "evidence": "official",
-      "note": "Meeting confirmed; 2027 abstract call has not been confirmed.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://events.cap.org/event/CAP27/abstract",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-12-07"
+        },
+        "deadline": {
+          "url": "https://events.cap.org/event/CAP27/abstract",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-02-12"
+        }
+      },
+      "additionalSources": [
+        "https://www.cap.org/event/cap27-college-of-american-pathologist-annual-meeting/"
+      ]
     },
     {
       "id": "capcseminar27",
@@ -3810,7 +4482,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official organizer website"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.capc.org/seminar/posters/"
+      ]
     },
     {
       "id": "chest27",
@@ -3821,8 +4496,8 @@ window.RISE_DATA = {
       "end": "2027-10-27",
       "city": "Vancouver, Canada",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-02-24",
+      "deadlineTime": "3:00 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -3833,16 +4508,22 @@ window.RISE_DATA = {
         "Pulmonary/critical care"
       ],
       "url": "https://www.chestnet.org/learning-and-events/events/chest-annual-meeting",
-      "guideline": null,
+      "guideline": "https://info.chestnet.org/chest-call-for-abstracts",
       "evidence": "official",
-      "note": "CHEST 2027 organizer page lists a December 1, 2026 2:00 p.m. CT CALL FOR EDUCATIONAL TOPICS/SESSION IDEAS, NOT a regular scientific research abstract deadline. The 2027 standard research abstract opening/closing dates remain unverified.",
+      "note": "The deadline applies to scientific abstracts and case reports.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "additionalSources": [
-        "https://info.chestnet.org/chest-call-for-topics"
-      ]
+      "fieldSources": {
+        "deadline": {
+          "url": "https://info.chestnet.org/chest-call-for-abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Scientific abstracts and case reports"
+        }
+      }
     },
     {
       "id": "childcns27",
@@ -3860,10 +4541,10 @@ window.RISE_DATA = {
       "limitNote": null,
       "fee": null,
       "types": [],
-      "url": "https://www.childneurologysociety.org/event/56th-cns-annual-meeting/",
-      "guideline": null,
+      "url": "https://www.childneurologysociety.org/annual-meetings/56th-cns-annual-meeting/",
+      "guideline": "https://www.childneurologysociety.org/annual-meetings/56th-cns-annual-meeting/",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "Abstract submissions are scheduled for March. The January deadline applies to seminar proposals.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -3880,8 +4561,19 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "openMonth": {
+          "url": "https://www.childneurologysociety.org/annual-meetings/56th-cns-annual-meeting/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "month",
+          "source_summary": "56th CNS Annual Meeting abstracts and posters"
         }
-      }
+      },
+      "openMonth": "2027-03",
+      "additionalSources": [
+        "https://www.childneurologysociety.org/event/56th-cns-annual-meeting/"
+      ]
     },
     {
       "id": "cnsns27",
@@ -3899,7 +4591,7 @@ window.RISE_DATA = {
       "limitNote": null,
       "fee": null,
       "types": [],
-      "url": "https://painsection.cns.org/meetings/past-and-future-annual-meetings",
+      "url": "https://www.cns.org/annual-meeting/",
       "guideline": null,
       "evidence": "official",
       "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
@@ -3920,7 +4612,10 @@ window.RISE_DATA = {
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
         }
-      }
+      },
+      "additionalSources": [
+        "https://painsection.cns.org/meetings/past-and-future-annual-meetings"
+      ]
     },
     {
       "id": "creog-apgo27",
@@ -3942,7 +4637,7 @@ window.RISE_DATA = {
         "Teaching innovation"
       ],
       "url": "https://www.acog.org/education-and-events/meetings/creog-apgo-annual-meeting",
-      "guideline": null,
+      "guideline": "https://apgo.org/news/729549/2027-CREOG--APGO-Annual-Meeting-Submit-an-Abstract.htm",
       "evidence": "official",
       "note": "A research and scholarship meeting specific to OB/GYN education. Call for abstracts and session proposals closed August 4, 2026 at 5:00 PM ET; accepts oral abstracts, posters and educational films.",
       "flag": null,
@@ -3967,12 +4662,16 @@ window.RISE_DATA = {
           "source_quote": "Official year-specific meeting or abstract call."
         },
         "deadline": {
-          "url": "https://www.acog.org/education-and-events/meetings/creog-apgo-annual-meeting",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE official 2027 society verification",
-          "source_quote": "Official year-specific meeting or abstract call."
+          "url": "https://apgo.org/news/729549/2027-CREOG--APGO-Annual-Meeting-Submit-an-Abstract.htm",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-08-04"
         }
-      }
+      },
+      "additionalSources": [
+        "https://apgo.org/page/2027caam"
+      ]
     },
     {
       "id": "croi27",
@@ -3995,13 +4694,29 @@ window.RISE_DATA = {
         "Opportunistic infections"
       ],
       "url": "https://www.croiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines/",
-      "guideline": null,
+      "guideline": "https://www.croiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines/",
       "evidence": "official",
       "note": "Meeting page marks the regular submission timeline preliminary; confirm before submitting.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.croiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-08-27"
+        },
+        "deadline": {
+          "url": "https://www.croiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-01"
+        }
+      }
     },
     {
       "id": "ddw27",
@@ -4024,13 +4739,29 @@ window.RISE_DATA = {
         "Basic science"
       ],
       "url": "https://news.ddw.org/news/your-roadmap-to-ddw-2027-key-dates-to-add-to-your-calendar/",
-      "guideline": null,
+      "guideline": "https://news.ddw.org/news/prepare-to-submit-your-abstract-for-ddw-2027/",
       "evidence": "official",
       "note": "AGA resident travel awards may support accepted presenters.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://news.ddw.org/news/prepare-to-submit-your-abstract-for-ddw-2027/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-10-22"
+        },
+        "deadline": {
+          "url": "https://news.ddw.org/news/prepare-to-submit-your-abstract-for-ddw-2027/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-12-02"
+        }
+      }
     },
     {
       "id": "eaaci27",
@@ -4250,9 +4981,9 @@ window.RISE_DATA = {
       "start": "2027-06-05",
       "end": "2027-06-07",
       "city": "Toronto, ON, Canada",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2026-11-10",
+      "deadline": "2027-01-14",
+      "deadlineTime": "1:00 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -4262,9 +4993,9 @@ window.RISE_DATA = {
         "Clinical science"
       ],
       "url": "https://www.endocrine.org/meetings-and-events/endo-future-meetings",
-      "guideline": null,
+      "guideline": "https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJzdHJhY3QgSW5mb3JtYXRpb24",
       "evidence": "official",
-      "note": "International meeting. 2027 abstract dates not yet confirmed in RISE tracker. Meeting location and dates confirmed from the organizer's current published schedule.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4274,8 +5005,25 @@ window.RISE_DATA = {
           "url": "https://www.endocrine.org/meetings-and-events/endo-future-meetings",
           "checked_at": "2026-10-10",
           "verified_by": "Official organizer page"
+        },
+        "open": {
+          "url": "https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJzdHJhY3QgSW5mb3JtYXRpb24",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-11-10"
+        },
+        "deadline": {
+          "url": "https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJzdHJhY3QgSW5mb3JtYXRpb24",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-14"
         }
-      }
+      },
+      "additionalSources": [
+        "https://endo2027.endocrine.org/aaStatic.asp?SFP=UEVTWFZURlZAMjgyNDNAQWJzdHJhY3QgU3VibWlzc2lvbiBJbnN0cnVjdGlvbnM"
+      ]
     },
     {
       "id": "endo28",
@@ -4335,9 +5083,9 @@ window.RISE_DATA = {
         "Scientific program / submission categories to confirm"
       ],
       "url": "https://epa-congress.org/abstract-submission/",
-      "guideline": null,
+      "guideline": "https://epa-congress.org/abstract-submission/",
       "evidence": "official",
-      "note": "Regular abstract deadline not independently confirmed; resident awards may have a different deadline. 2027 main regular abstract deadline extended to October 7, 2026; exact opening date not confirmed on official 2027 submission page.",
+      "note": "The European Psychiatric Association extended the regular abstract deadline to October 7.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4355,10 +5103,12 @@ window.RISE_DATA = {
         },
         "deadline": {
           "url": "https://epa-congress.org/abstract-submission/",
-          "checked_at": "2026-11-02",
-          "verified_by": "Manual review of official 2027 meeting submission page",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "Abstracts must be received by the extended deadline on 7 October 2026. Abstracts received after the deadline will not be considered.",
-          "confidence": "direct_official_statement"
+          "confidence": "direct_official_statement",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-07"
         }
       }
     },
@@ -4389,7 +5139,19 @@ window.RISE_DATA = {
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://professional.heart.org/en/professional-membership/awards-and-lectures/epi-council-early-career-travel-stipend-for-epi-lifetstyle-scientific-sessions-abstract-required",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "EPI|Lifestyle abstract submission requirement for the early career travel stipend"
+        }
+      },
+      "additionalSources": [
+        "https://professional.heart.org/en/professional-membership/awards-and-lectures/epi-council-early-career-travel-stipend-for-epi-lifetstyle-scientific-sessions-abstract-required"
+      ]
     },
     {
       "id": "era27",
@@ -4399,8 +5161,8 @@ window.RISE_DATA = {
       "start": "2027-06-03",
       "end": "2027-06-06",
       "city": "Rotterdam, Netherlands",
-      "open": null,
-      "deadline": null,
+      "open": "2026-11-16",
+      "deadline": "2027-01-27",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -4410,9 +5172,9 @@ window.RISE_DATA = {
         "Research abstracts (confirm society-specific submission rules)"
       ],
       "url": "https://www.era-online.org/events/rotterdam-2027/",
-      "guideline": null,
+      "guideline": "https://www.era-online.org/events/rotterdam-2027/abstracts/",
       "evidence": "official",
-      "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
+      "note": "The January deadline applies to regular abstracts and travel grant applications.",
       "flag": null,
       "tags": [
         "resident-relevant"
@@ -4430,6 +5192,20 @@ window.RISE_DATA = {
           "url": "https://www.era-online.org/events/rotterdam-2027/",
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
+        },
+        "open": {
+          "url": "https://www.era-online.org/events/rotterdam-2027/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-11-16"
+        },
+        "deadline": {
+          "url": "https://www.era-online.org/events/rotterdam-2027/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-27"
         }
       }
     },
@@ -4492,9 +5268,9 @@ window.RISE_DATA = {
       "start": "2027-08-27",
       "end": "2027-08-30",
       "city": "Milan, Italy",
-      "open": null,
+      "open": "2026-12-15",
       "deadline": "2027-03-01",
-      "deadlineTime": null,
+      "deadlineTime": "12:00 PM CET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -4503,9 +5279,9 @@ window.RISE_DATA = {
         "Scientific program / submission categories to confirm"
       ],
       "url": "https://www.escardio.org/events/congresses/esc-congress/",
-      "guideline": "https://www.escardio.org/events/congresses/esc-congress/",
+      "guideline": "https://www.escardio.org/events/congresses/esc-congress/call-for-science/abstracts/",
       "evidence": "official",
-      "note": "Official ESC Congress 2027 page states that Call for Science opens in mid-December 2026, with regular abstract deadline March 1, 2027. The opening is month-level only; March 8 clinical case and June 1 late-breaking deadlines are separate.",
+      "note": "Regular research abstracts have a separate deadline from clinical cases.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -4521,52 +5297,87 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
         },
-        "openMonth": {
-          "url": "https://www.escardio.org/events/congresses/esc-congress/",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE independent manual official congress review",
-          "source_quote": "The Call for Science and registration open in mid-December. Abstract submission deadline 01 Mar 2027.",
-          "confidence": "official_month_only"
-        },
         "deadline": {
-          "url": "https://www.escardio.org/events/congresses/esc-congress/",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE independent manual official congress review",
-          "source_quote": "The Call for Science and registration open in mid-December. Abstract submission deadline 01 Mar 2027.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.escardio.org/events/congresses/esc-congress/call-for-science/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for Abstracts, key dates"
+        },
+        "open": {
+          "url": "https://www.escardio.org/events/congresses/esc-congress/call-for-science/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for Abstracts, key dates"
         }
       },
-      "openMonth": "2026-12"
+      "additionalSources": [
+        "https://www.escardio.org/events/congresses/esc-congress/call-for-science/abstracts/rules/"
+      ]
     },
     {
       "id": "esmo27",
       "name": "ESMO Congress 2027",
       "society": "European Society for Medical Oncology",
       "specialty": "Hematology & Oncology",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
+      "start": "2027-09-17",
+      "end": "2027-09-21",
+      "city": "Barcelona, Spain",
       "open": null,
-      "deadline": null,
+      "deadline": "2027-05-11",
       "types": [
         "Medical oncology",
         "Clinical trials",
         "Translational cancer research"
       ],
-      "url": "https://www.esmo.org/meeting-calendar",
-      "evidence": "unannounced",
-      "flag": "unannounced",
-      "note": "International flagship medical oncology congress. 2027 meeting and abstract dates require organizer confirmation.",
-      "deadlineTime": null,
+      "url": "https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts",
+      "evidence": "official",
+      "flag": null,
+      "note": "",
+      "deadlineTime": "14:00 UTC",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
-      "guideline": null,
+      "guideline": "https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts",
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "fieldSources": {}
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Abstracts and trials in progress"
+        },
+        "start": {
+          "url": "https://www.esmo.org/about-esmo-meetings/esmo-congresses",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting starts 2027-09-17"
+        },
+        "end": {
+          "url": "https://www.esmo.org/about-esmo-meetings/esmo-congresses",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting ends 2027-09-21"
+        },
+        "city": {
+          "url": "https://www.esmo.org/about-esmo-meetings/esmo-congresses",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "Meeting location Barcelona, Spain"
+        }
+      },
+      "additionalSources": [
+        "https://www.esmo.org/meeting-calendar",
+        "https://www.esmo.org/about-esmo-meetings/esmo-congresses"
+      ]
     },
     {
       "id": "estro27",
@@ -4588,14 +5399,26 @@ window.RISE_DATA = {
         "Medical physics",
         "Radiobiology"
       ],
-      "url": "https://www.estro.org/Congresses/ESTRO-2027-%281%29?viewmode=0",
-      "guideline": null,
+      "url": "https://www.estro.org/Congresses/ESTRO_20273718169791",
+      "guideline": "https://www.estro.org/Congresses/ESTRO_20273718169791",
       "evidence": "official",
       "note": "International meeting. Official regular abstract deadline November 11, 2026.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.estro.org/Congresses/ESTRO_20273718169791",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-11-11"
+        }
+      },
+      "additionalSources": [
+        "https://www.estro.org/Congresses/ESTRO-2027-%281%29"
+      ]
     },
     {
       "id": "eular27",
@@ -4671,7 +5494,7 @@ window.RISE_DATA = {
         "Poster"
       ],
       "url": "https://www.floridafacs.org/2027-annual-meeting",
-      "guideline": "https://www.floridafacs.org/2027-annual-meeting",
+      "guideline": "https://www.floridafacs.org/abstract-submissions-1",
       "evidence": "official",
       "note": "Florida ACS 2027 Resident Paper/Abstract Competition opens November 2, 2026 and closes January 31, 2027 (per 2027 abstract instructions).",
       "flag": null,
@@ -4698,9 +5521,11 @@ window.RISE_DATA = {
         },
         "deadline": {
           "url": "https://www.floridafacs.org/abstract-submissions-1",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official Florida society meeting or submission page",
-          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-31"
         },
         "open": {
           "url": "https://www.floridafacs.org/2027-annual-meeting",
@@ -4755,7 +5580,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.faderm.org/"
+      ]
     },
     {
       "id": "fl-em-fcep27",
@@ -4775,10 +5603,10 @@ window.RISE_DATA = {
       "types": [
         "Emergency medicine CME and resident engagement; 2027 abstract call unannounced"
       ],
-      "url": "https://fcep.org/events-and-cme/",
+      "url": "https://fcep.org/sbs/",
       "guideline": null,
       "evidence": "unannounced",
-      "note": "Florida regional meeting. Annual statewide meeting confirmed as recurring, but 2027 edition date, city and abstract deadline are not published.",
+      "note": "The organizer’s Symposium by the Sea page still features the 2026 competitions.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -4788,7 +5616,10 @@ window.RISE_DATA = {
       "region": "Florida",
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "fieldSources": {}
+      "fieldSources": {},
+      "additionalSources": [
+        "https://fcep.org/events-and-cme/"
+      ]
     },
     {
       "id": "fl-ent26",
@@ -4799,7 +5630,7 @@ window.RISE_DATA = {
       "end": "2026-11-15",
       "city": "Orlando, FL",
       "open": null,
-      "deadline": null,
+      "deadline": "2026-10-24",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -4810,9 +5641,9 @@ window.RISE_DATA = {
         "Florida resident ENT poster competition"
       ],
       "url": "https://fcomnow.com/",
-      "guideline": "https://fcomnow.com/poster-submissions/medstudent-resident/",
+      "guideline": "https://fcomnow.com/poster-submissions/",
       "evidence": "official",
-      "note": "Florida regional meeting. Official 2026 home page reports November 12–15; a future-events page also lists November 12–16 (end-date discrepancy). Residency poster competition restricted to Florida trainees.",
+      "note": "The FCOM portal required a preliminary title and abstract and allowed poster revisions through the submission deadline.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -4834,8 +5665,16 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+        },
+        "deadline": {
+          "url": "https://fcomnow.com/poster-portal/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "FCOM 2026 poster portal"
         }
-      }
+      },
+      "submissionSource": "https://fcomnow.com/poster-portal/"
     },
     {
       "id": "fl-ent27",
@@ -4881,7 +5720,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://fcomnow.com/poster-submissions/"
+      ]
     },
     {
       "id": "fl-fm-annual27",
@@ -5053,7 +5895,7 @@ window.RISE_DATA = {
       "types": [
         "Urology annual academic meeting; research submission rules unconfirmed"
       ],
-      "url": "https://lugpa.memberclicks.net/all-urology-wide-calendar",
+      "url": "https://flaurological.org/",
       "guideline": null,
       "evidence": "official",
       "note": "Florida regional meeting. External urology association calendar lists Dec. 11, 2026 but not meeting end date; no official society event page corroboration; confirm before travel.",
@@ -5073,7 +5915,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://lugpa.memberclicks.net/all-urology-wide-calendar"
+      ]
     },
     {
       "id": "fl-fsps26",
@@ -5232,7 +6077,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://fvs.org/"
+      ]
     },
     {
       "id": "fl-geriatric27",
@@ -5243,8 +6091,8 @@ window.RISE_DATA = {
       "end": "2027-06-13",
       "city": "Clearwater Beach, FL",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-03-31",
+      "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -5254,9 +6102,9 @@ window.RISE_DATA = {
         "David T. Lowenthal Founder's Poster Session"
       ],
       "url": "https://www.floridageriatricssociety.org/Events-%26-Meetings",
-      "guideline": null,
+      "guideline": "https://www.floridageriatricssociety.org/Call-for-Abstracts",
       "evidence": "official",
-      "note": "Florida regional meeting. Society event listing confirms June 12–13; separate home page includes a June 11 premeeting and inconsistent end-day text. Poster abstract opening noted for September; exact cutoff unverified.",
+      "note": "The poster session opens in November. The society has not specified the day.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -5278,8 +6126,23 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+        },
+        "openMonth": {
+          "url": "https://www.floridageriatricssociety.org/Call-for-Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "month",
+          "source_summary": "2027 Annual Poster Session"
+        },
+        "deadline": {
+          "url": "https://www.floridageriatricssociety.org/Call-for-Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "2027 Annual Poster Session"
         }
-      }
+      },
+      "openMonth": "2026-11"
     },
     {
       "id": "fl-gi27",
@@ -5326,7 +6189,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://flgastro.org/2027ss/"
+      ]
     },
     {
       "id": "fl-nephro27",
@@ -5349,7 +6215,7 @@ window.RISE_DATA = {
         "Posters"
       ],
       "url": "https://www.floridasocietyofnephrology.com/events/EventDetails.aspx?id=2032249",
-      "guideline": "https://www.floridasocietyofnephrology.com/page/ResearchCompetition",
+      "guideline": "https://www.floridasocietyofnephrology.com/general/custom.asp?page=ResearchCompetition",
       "evidence": "official",
       "note": "Florida regional meeting. Florida PGY-2/3 IM residents and nephrology fellows eligible for Nov 1 research competition; oral finalists and poster presentations.",
       "flag": null,
@@ -5375,12 +6241,16 @@ window.RISE_DATA = {
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         },
         "deadline": {
-          "url": "https://www.floridasocietyofnephrology.com/page/ResearchCompetition",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official Florida society meeting or submission page",
-          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+          "url": "https://www.floridasocietyofnephrology.com/general/custom.asp?page=ResearchCompetition",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-11-01"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.floridasocietyofnephrology.com/page/ResearchCompetition"
+      ]
     },
     {
       "id": "fl-neuro27",
@@ -5459,7 +6329,7 @@ window.RISE_DATA = {
         "Fellow and resident education",
         "Mentorship"
       ],
-      "url": "https://flasco.org/flasco-events/",
+      "url": "https://flasco.org/events/flasco-fellows-residents-training-program-2026-orlando/",
       "guideline": null,
       "evidence": "official",
       "note": "Florida regional meeting. JW Marriott Orlando Bonnet Creek; society advertises research presentations, but no general abstract submission date confirmed.",
@@ -5485,7 +6355,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://flasco.org/flasco-events/"
+      ]
     },
     {
       "id": "fl-onc-thoracic27",
@@ -5505,7 +6378,7 @@ window.RISE_DATA = {
       "types": [
         "Thoracic oncology clinical and translational education; abstracts to confirm"
       ],
-      "url": "https://flasco.org/flasco-events/",
+      "url": "https://flasco.org/events/2027-flasco-thoracic-oncology-summit/",
       "guideline": null,
       "evidence": "official",
       "note": "Florida regional meeting. Hilton Miami Aventura; regular resident abstract submission not confirmed.",
@@ -5531,7 +6404,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://flasco.org/flasco-events/"
+      ]
     },
     {
       "id": "fl-ophth27",
@@ -5589,7 +6465,7 @@ window.RISE_DATA = {
       "city": "Key Largo, FL",
       "open": null,
       "deadline": "2027-01-08",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -5598,7 +6474,7 @@ window.RISE_DATA = {
         "Orthopaedic scientific research abstracts"
       ],
       "url": "https://floridaorthopaedicsociety.org/page/AnnualScientificMeeting",
-      "guideline": null,
+      "guideline": "https://floridaorthopaedicsociety.org/event/FLOrthoCon2027",
       "evidence": "official",
       "note": "Florida regional meeting. Ocean Reef Club; research abstract deadline January 8, 2027.",
       "flag": null,
@@ -5624,10 +6500,11 @@ window.RISE_DATA = {
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         },
         "deadline": {
-          "url": "https://floridaorthopaedicsociety.org/page/AnnualScientificMeeting",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official Florida society meeting or submission page",
-          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+          "url": "https://floridaorthopaedicsociety.org/event/FLOrthoCon2027",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-08"
         }
       }
     },
@@ -5680,9 +6557,11 @@ window.RISE_DATA = {
         },
         "deadline": {
           "url": "https://flpath.org/page/Poster_Submissions",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official Florida society meeting or submission page",
-          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-12-01"
         }
       }
     },
@@ -5729,7 +6608,7 @@ window.RISE_DATA = {
       "end": "2027-04-04",
       "city": "Orlando, FL",
       "open": null,
-      "deadline": null,
+      "deadline": "2027-01-22",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -5738,10 +6617,10 @@ window.RISE_DATA = {
       "types": [
         "Psychiatry continuing education; abstract submission eligibility to confirm"
       ],
-      "url": "https://www.floridapsych.org/page/AnnualMeetings",
-      "guideline": null,
+      "url": "https://www.floridapsych.org/page/2027AnnualMeeting",
+      "guideline": "https://www.floridapsych.org/general/custom.asp?page=JohnEAdamsAward",
       "evidence": "official",
-      "note": "Florida regional meeting. Renaissance Orlando at SeaWorld; submission program unannounced.",
+      "note": "Extended deadline for the John E. Adams poster competition. Presenters must be FPS members enrolled in a Florida residency or fellowship.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -5763,8 +6642,18 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+        },
+        "deadline": {
+          "url": "https://www.floridapsych.org/general/custom.asp?page=JohnEAdamsAward",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Extended deadline for the John E. Adams poster competition"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.floridapsych.org/page/AnnualMeetings"
+      ]
     },
     {
       "id": "fl-radiology27",
@@ -5846,7 +6735,7 @@ window.RISE_DATA = {
         "Resident/fellow case reports",
         "Competitive oral presentations"
       ],
-      "url": "https://floridarheumatology.org/events/EventDetails.aspx?id=2012072",
+      "url": "https://floridarheumatology.org/event/FSR2027",
       "guideline": null,
       "evidence": "official",
       "note": "Florida regional meeting. Hyatt Regency Grand Cypress; organization invites Florida trainees for abstract competition, 2027 submission deadline not confirmed.",
@@ -5872,7 +6761,10 @@ window.RISE_DATA = {
           "verified_by": "Official Florida society meeting or submission page",
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://floridarheumatology.org/events/EventDetails.aspx?id=2012072"
+      ]
     },
     {
       "id": "flacc-annual27",
@@ -5893,10 +6785,10 @@ window.RISE_DATA = {
         "Cardiovascular clinical education",
         "Scientific program — submission rules pending"
       ],
-      "url": "https://www.accfl.org/Calendar",
+      "url": "https://www.accfl.org/Annual-Meeting-Home/",
       "guideline": "https://www.accfl.org/Annual-Meeting-Home/",
       "evidence": "official",
-      "note": "Florida ACC 2027 Scientific Abstract/Case Study/Quality competitions are scheduled to open March 2027 (only a month is supplied; exact opening day and closing date not announced). Registration opens February 15, 2027, which is not the abstract opening.",
+      "note": "Florida ACC lists March for its scientific abstract, case study and quality competitions.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -5921,13 +6813,19 @@ window.RISE_DATA = {
         },
         "openMonth": {
           "url": "https://www.accfl.org/Annual-Meeting-Home/",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE direct manual examination of 2027 official organizer page",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "Florida Chapter ACC 2027 Annual Meeting August 6-8: Scientific Abstract, Case Study & Quality Competitions Open March 2027",
-          "confidence": "official_month_only"
+          "confidence": "official_month_only",
+          "precision": "month",
+          "source_summary": "Scientific Abstract, Case Study and Quality Competitions"
         }
       },
-      "openMonth": "2027-03"
+      "openMonth": "2027-03",
+      "additionalSources": [
+        "https://www.accfl.org/Calendar",
+        "https://www.accfl.org/"
+      ]
     },
     {
       "id": "flacc27",
@@ -5937,8 +6835,8 @@ window.RISE_DATA = {
       "start": "2027-01-30",
       "end": "2027-01-31",
       "city": "Miami, FL",
-      "open": null,
-      "deadline": "2027-01-05",
+      "open": "2026-11-09",
+      "deadline": "2026-12-07",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -5950,9 +6848,9 @@ window.RISE_DATA = {
         "Poster competition"
       ],
       "url": "https://www.accfl.org/Fit-Forum",
-      "guideline": "https://www.accfl.org/Fit-Forum",
+      "guideline": "https://accfl.org/Fit-Forum",
       "evidence": "official",
-      "note": "Florida regional meeting. For residents, students, and adult/pediatric cardiology fellows in Florida programs; submissions due January 5, 2027. Verify event-specific format.",
+      "note": "Florida ACC required submission through Oxford Abstracts by December 7, with no extensions. The poster gallery takes place January 31.",
       "flag": null,
       "tags": [
         "florida-regional",
@@ -5976,10 +6874,18 @@ window.RISE_DATA = {
           "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
         },
         "deadline": {
+          "url": "https://accfl.org/Fit-Forum",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Winter competition opening and scientific abstract submission guidelines"
+        },
+        "open": {
           "url": "https://www.accfl.org/Fit-Forum",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official Florida society meeting or submission page",
-          "source_quote": "Organizer's date-specific 2026/2027 meeting announcement"
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Winter competition opening and scientific abstract submission guidelines"
         }
       }
     },
@@ -6052,7 +6958,7 @@ window.RISE_DATA = {
       "start": "2027-11-03",
       "end": "2027-11-06",
       "city": "Phoenix, AZ",
-      "open": null,
+      "open": "2027-02-01",
       "deadline": null,
       "deadlineTime": null,
       "limit": null,
@@ -6061,9 +6967,9 @@ window.RISE_DATA = {
       "fee": null,
       "types": [],
       "url": "https://www.geron.org/home-original",
-      "guideline": null,
+      "guideline": "https://www.geron.org/home-original",
       "evidence": "official",
-      "note": "Established multidisciplinary gerontology scientific research meeting. The organizing society's future meeting schedule confirms November 3–6, 2027 in Phoenix; 2027 abstract call not yet confirmed.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -6078,8 +6984,18 @@ window.RISE_DATA = {
           "url": "https://www.geron.org/home-original",
           "checked_at": "2026-10-11",
           "verified_by": "RISE official society 2027 future-meetings page"
+        },
+        "open": {
+          "url": "https://www.geron.org/home-original",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2027-02-01"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.geron.org/"
+      ]
     },
     {
       "id": "hrs27",
@@ -6089,7 +7005,7 @@ window.RISE_DATA = {
       "start": "2027-05-13",
       "end": "2027-05-16",
       "city": "San Francisco, CA",
-      "open": null,
+      "open": "2026-10-01",
       "deadline": "2026-12-16",
       "deadlineTime": "11:59 PM EST",
       "limit": null,
@@ -6101,23 +7017,37 @@ window.RISE_DATA = {
         "Device therapy",
         "Arrhythmia research"
       ],
-      "url": "https://heartrhythm.com/present",
-      "guideline": null,
+      "url": "https://www.heartrhythm.com/present",
+      "guideline": "https://hrsonline.my.site.com/helpcenter/s/article/What-are-the-important-dates-and-deadlines-for-Heart-Rhythm-2027",
       "evidence": "official",
-      "note": "2027 HRS Scientific Abstracts deadline December 16, 2026, 11:59 p.m. Eastern Standard Time; open as of November 2, 2026, but the exact opening date is not published on the linked organizer page. Reviewer application closes November 15, a separate process.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
       "fieldSources": {
         "deadline": {
-          "url": "https://heartrhythm.com/present",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE independent 2027 organizer webpage manual audit",
-          "source_quote": "Call for Scientific Abstracts: submissions are now open; deadline December 16, 2026 at 11:59 PM EST; official meeting May 13–16, 2027. No exact opening day provided.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://hrsonline.my.site.com/helpcenter/s/article/What-are-the-important-dates-and-deadlines-for-Heart-Rhythm-2027",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Heart Rhythm 2027 key dates",
+          "corroborating_sources": [
+            "https://heartrhythm.com/sites/default/files/2026-09/Most%20Innovative%20Abstract%202027.pdf"
+          ]
+        },
+        "open": {
+          "url": "https://hrsonline.my.site.com/helpcenter/s/article/What-are-the-important-dates-and-deadlines-for-Heart-Rhythm-2027",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Heart Rhythm 2027 key dates"
         }
-      }
+      },
+      "additionalSources": [
+        "https://heartrhythm.com/present",
+        "https://heartrhythm.com/sites/default/files/2026-09/Most%20Innovative%20Abstract%202027.pdf"
+      ]
     },
     {
       "id": "idf27",
@@ -6166,16 +7096,19 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
         }
-      }
+      },
+      "additionalSources": [
+        "https://idf2027.org/programme/abstracts/"
+      ]
     },
     {
       "id": "idweek27",
       "name": "IDWeek 2027",
       "society": "IDSA / Partner Societies",
       "specialty": "Infectious Diseases",
-      "start": null,
-      "end": null,
-      "city": "To be announced",
+      "start": "2027-10-06",
+      "end": "2027-10-09",
+      "city": "Boston, MA",
       "open": null,
       "deadline": null,
       "deadlineTime": null,
@@ -6188,14 +7121,40 @@ window.RISE_DATA = {
         "Antimicrobial stewardship",
         "Clinical research"
       ],
-      "url": "https://www.idweek.org/abstracts/abstracts/",
+      "url": "https://www.idweek.org/",
       "guideline": null,
-      "evidence": "unannounced",
-      "note": "Do not reuse 2026 submission dates as 2027 deadlines.",
-      "flag": "unannounced",
+      "evidence": "official",
+      "note": "",
+      "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "start": {
+          "url": "https://www.idweek.org/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting starts 2027-10-06"
+        },
+        "end": {
+          "url": "https://www.idweek.org/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Meeting ends 2027-10-09"
+        },
+        "city": {
+          "url": "https://www.idweek.org/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "city",
+          "source_summary": "Meeting location Boston, MA"
+        }
+      },
+      "additionalSources": [
+        "https://www.idweek.org/abstracts/abstracts/"
+      ]
     },
     {
       "id": "isc27",
@@ -6250,7 +7209,10 @@ window.RISE_DATA = {
           "confidence": "explicit_statement"
         }
       },
-      "submissionSource": "https://professional.heart.org/en/meetings/international-stroke-conference/submit-science"
+      "submissionSource": "https://professional.heart.org/en/meetings/international-stroke-conference/submit-science",
+      "additionalSources": [
+        "https://professional.heart.org/en/meetings/international-stroke-conference/awards-and-lectures/isc-abstract-awards/robert-g-siekert-new-investigator-award-in-stroke"
+      ]
     },
     {
       "id": "ishlt27",
@@ -6271,7 +7233,7 @@ window.RISE_DATA = {
         "See official call for abstracts or educational program"
       ],
       "url": "https://www.ishlt.org/annual-meeting",
-      "guideline": null,
+      "guideline": "https://www.ishlt.org/annual-meeting/science-collaboration/program/call-for-abstracts",
       "evidence": "official",
       "note": "Cardiothoracic transplant, heart failure, pulmonary vascular medicine and mechanical circulatory support. Annual travel awards open December 2026.",
       "flag": null,
@@ -6295,11 +7257,16 @@ window.RISE_DATA = {
           "verified_by": "Official organizer website"
         },
         "deadline": {
-          "url": "https://www.ishlt.org/annual-meeting",
-          "checked_at": "2026-10-24",
-          "verified_by": "Official organizer website"
+          "url": "https://www.ishlt.org/about/news-detail/2026/08/03/now-open--ishlt2027-call-for-abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-29"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.ishlt.org/about/news-detail/2026/08/03/now-open--ishlt2027-call-for-abstracts"
+      ]
     },
     {
       "id": "isth27",
@@ -6311,16 +7278,16 @@ window.RISE_DATA = {
       "city": "Vancouver, Canada",
       "open": "2026-11-23",
       "deadline": "2027-01-11",
-      "deadlineTime": null,
+      "deadlineTime": "5:00 PM EST",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
       "url": "https://www.isthcongress.org/guide",
-      "guideline": null,
+      "guideline": "https://www.isthcongress.org/abstracts",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -6339,16 +7306,18 @@ window.RISE_DATA = {
           "source_quote": "Official 2027 meeting dates"
         },
         "open": {
-          "url": "https://www.isthcongress.org/guide",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE conference-coverage audit",
-          "source_quote": "Official 2027 abstract submission dates"
+          "url": "https://www.isthcongress.org/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-11-23"
         },
         "deadline": {
-          "url": "https://www.isthcongress.org/guide",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE conference-coverage audit",
-          "source_quote": "Official 2027 abstract submission dates"
+          "url": "https://www.isthcongress.org/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-11"
         }
       }
     },
@@ -6361,7 +7330,7 @@ window.RISE_DATA = {
       "end": "2027-09-30",
       "city": "Amsterdam, Netherlands",
       "open": null,
-      "deadline": null,
+      "deadline": "2027-03-15",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -6371,9 +7340,9 @@ window.RISE_DATA = {
         "Parkinson disease and movement disorders"
       ],
       "url": "https://www.mdscongress.org/About/Past-future",
-      "guideline": null,
+      "guideline": "https://www.mdscongress.org/Abstracts/Submissions",
       "evidence": "official",
-      "note": "Established scientific society meeting; 2027 dates verified from official sources. Unpublished submission dates are not inferred.",
+      "note": "The organizer lists March 15 at 11:59 CST without specifying AM or PM. The December 14 date appears in the editing and withdrawal instructions.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -6391,6 +7360,13 @@ window.RISE_DATA = {
           "url": "https://www.mdscongress.org/About/Past-future",
           "checked_at": "2026-10-11",
           "verified_by": "RISE official society page audit"
+        },
+        "deadline": {
+          "url": "https://www.mdscongress.org/Abstracts/Submissions",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Abstract submission deadline for Amsterdam"
         }
       }
     },
@@ -6445,8 +7421,7 @@ window.RISE_DATA = {
           "source_quote": "The submission site will automatically close at 11:55 PM ET on Tuesday, September 1, 2026. Electronic Submission Rules list 11:59 PM ET on the same date.",
           "confidence": "date_confirmed_time_conflicted"
         }
-      },
-      "additionalSources": []
+      }
     },
     {
       "id": "napcrg26",
@@ -6457,8 +7432,8 @@ window.RISE_DATA = {
       "end": "2026-11-24",
       "city": "Toronto, Canada",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2026-04-19",
+      "deadlineTime": "11:59 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -6467,9 +7442,9 @@ window.RISE_DATA = {
         "Research abstracts (confirm society-specific submission rules)"
       ],
       "url": "https://napcrgwebsite.azurewebsites.net/conferences/annual/annualmeeting/",
-      "guideline": null,
+      "guideline": "https://www.napcrg.org/conferences/annual/call-for-papers/",
       "evidence": "official",
-      "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
+      "note": "The general call for papers is separate from the student, resident and fellow call.",
       "flag": null,
       "tags": [
         "resident-relevant"
@@ -6487,6 +7462,13 @@ window.RISE_DATA = {
           "url": "https://napcrgwebsite.azurewebsites.net/conferences/annual/annualmeeting/",
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
+        },
+        "deadline": {
+          "url": "https://www.napcrg.org/conferences/annual/call-for-papers/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-04-19"
         }
       }
     },
@@ -6530,7 +7512,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.napcrg.org/conferences/annual/call-for-papers/"
+      ]
     },
     {
       "id": "nkf27",
@@ -6645,7 +7630,10 @@ window.RISE_DATA = {
           "confidence": "explicit_statement"
         }
       },
-      "submissionSource": "https://www.ors.org/2027-annual-meeting/"
+      "submissionSource": "https://www.ors.org/2027-annual-meeting/",
+      "additionalSources": [
+        "https://www.ors.org/futureannualmeetings/"
+      ]
     },
     {
       "id": "pas27",
@@ -6676,7 +7664,23 @@ window.RISE_DATA = {
       "presentationFormats": [
         "Platform",
         "Poster"
-      ]
+      ],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.pas-meeting.org/2027-key-dates/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for Abstracts"
+        },
+        "deadline": {
+          "url": "https://www.pas-meeting.org/2027-key-dates/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Call for Abstracts"
+        }
+      }
     },
     {
       "id": "phm27",
@@ -6789,7 +7793,7 @@ window.RISE_DATA = {
         "Aesthetic surgery"
       ],
       "url": "https://www.plasticsurgerythemeeting.com/registration/plan-now-for-2027",
-      "guideline": null,
+      "guideline": "https://www.plasticsurgerythemeeting.com/programming/2027-abstract-proposals",
       "evidence": "official",
       "note": "2027 Plastic Surgery The Meeting general Oral and Poster Abstract deadline: February 25, 2027 (opening day not stated). Separate RESIDENT-ONLY call, restricted to current residents (not fellows/students), opens March 4, 2027 and closes April 30, 2027 at 11:59 p.m. US Eastern. Each abstract may enter only one call.",
       "flag": null,
@@ -6799,11 +7803,11 @@ window.RISE_DATA = {
       "submissionSource": "https://ww6.aievolution.com/asps/index.cfm?do=cnt.page&pg=1013",
       "fieldSources": {
         "deadline": {
-          "url": "https://ww6.aievolution.com/asps/index.cfm?do=cnt.page&pg=1013",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE manual inspection of the official meeting abstract submission portal",
-          "source_quote": "Main Meeting Call for Abstracts and Posters deadline February 25, 2027; Resident Only opens March 4, 2027, deadline April 30, 2027, 11:59 pm US Eastern.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.plasticsurgerythemeeting.com/programming/2027-abstract-proposals",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-02-25"
         }
       }
     },
@@ -6815,9 +7819,9 @@ window.RISE_DATA = {
       "start": "2027-11-14",
       "end": "2027-11-18",
       "city": "Chicago, IL",
-      "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "open": "2027-02-17",
+      "deadline": "2027-05-05",
+      "deadlineTime": "12:00 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -6828,13 +7832,29 @@ window.RISE_DATA = {
         "QI"
       ],
       "url": "https://www.rsna.org/annual-meeting/abstract-submission",
-      "guideline": null,
+      "guideline": "https://www.rsna.org/annual-meeting/abstract-submission",
       "evidence": "official",
-      "note": "2027 submission deadline not yet published. Meeting date verified from RSNA future meetings.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.rsna.org/annual-meeting/abstract-submission",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2027-02-17"
+        },
+        "deadline": {
+          "url": "https://www.rsna.org/annual-meeting/abstract-submission",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-05-05"
+        }
+      }
     },
     {
       "id": "saaapm27",
@@ -6903,7 +7923,11 @@ window.RISE_DATA = {
           "checked_at": "2026-10-10",
           "verified_by": "Official organizer"
         }
-      }
+      },
+      "additionalSources": [
+        "https://sabcs.org/key-dates/",
+        "https://sabcs.org/abstracts/"
+      ]
     },
     {
       "id": "saem27",
@@ -6927,13 +7951,29 @@ window.RISE_DATA = {
         "Medical education"
       ],
       "url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
-      "guideline": null,
+      "guideline": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/abstracts",
       "evidence": "official",
       "note": "Clinical images have a separate January 12, 2027 deadline.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "open": {
+          "url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-11-02"
+        },
+        "deadline": {
+          "url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-05"
+        }
+      }
     },
     {
       "id": "sages27",
@@ -6952,9 +7992,9 @@ window.RISE_DATA = {
       "fee": null,
       "types": [],
       "url": "https://www.sages2027.org/",
-      "guideline": null,
+      "guideline": "https://www.sages.org/wp-content/uploads/2026/06/SAGES2027SSAbsRulesGuide.pdf",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -6973,10 +8013,11 @@ window.RISE_DATA = {
           "source_quote": "Official 2027 meeting dates"
         },
         "deadline": {
-          "url": "https://www.sages2027.org/",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE conference-coverage audit",
-          "source_quote": "Official 2027 abstract submission dates"
+          "url": "https://www.sages.org/wp-content/uploads/2026/06/SAGES2027SSAbsRulesGuide.pdf",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-11"
         }
       }
     },
@@ -6988,18 +8029,18 @@ window.RISE_DATA = {
       "start": "2027-05-02",
       "end": "2027-05-04",
       "city": "Fort Lauderdale, FL",
-      "open": null,
-      "deadline": null,
+      "open": "2026-11-17",
+      "deadline": "2027-01-12",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
       "limitNote": null,
-      "fee": null,
+      "fee": "Free",
       "types": [],
-      "url": "https://www.scai.org/education-and-events/events-schedule/scai-2027-scientific-sessions",
-      "guideline": null,
+      "url": "https://www.scai.org/education-and-events/events-schedule/scai-2027-scientific-sessions-avls-annual-congress/call",
+      "guideline": "https://www.scai.org/education-and-events/events-schedule/scai-2027-scientific-sessions-avls-annual-congress/call",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "Use the Abstracts section of the joint SCAI and AVLS Call for Science.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7016,8 +8057,25 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "open": {
+          "url": "https://www.scai.org/education-and-events/events-schedule/scai-2027-scientific-sessions-avls-annual-congress/call",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "SCAI 2027 Call for Science, Abstracts, Key Dates"
+        },
+        "deadline": {
+          "url": "https://www.scai.org/education-and-events/events-schedule/scai-2027-scientific-sessions-avls-annual-congress/call",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "SCAI 2027 Call for Science, Abstracts, Key Dates"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.scai.org/sites/default/files/2026-11/Abstract_Guidelines_2027.pdf"
+      ]
     },
     {
       "id": "sccm27",
@@ -7042,7 +8100,7 @@ window.RISE_DATA = {
       "url": "https://www.sccm.org/annual-congress/future-congress-dates",
       "guideline": null,
       "evidence": "official",
-      "note": "Congress 14–16 March; pre-congress programs 12–13 March. Abstract deadline not confirmed in this review. 2027 Critical Care Congress regular abstract and case report submissions opened June 1 and closed September 3, 2026 at 11:59 p.m. CT.",
+      "note": "The congress runs March 14–16, with pre-congress programs March 12–13.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7095,7 +8153,23 @@ window.RISE_DATA = {
       "submissionCategoriesVerified": true,
       "presentationFormats": [],
       "submissionCategoryNote": "The official SGIM27 call includes scientific abstracts, clinical vignettes, and innovations. Verify the applicable subtrack before submitting.",
-      "submissionSource": "https://annualmeeting.sgim.org/present/"
+      "submissionSource": "https://annualmeeting.sgim.org/present/",
+      "fieldSources": {
+        "open": {
+          "url": "https://annualmeeting.sgim.org/present/scientific-abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-10-13"
+        },
+        "deadline": {
+          "url": "https://annualmeeting.sgim.org/present/scientific-abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-12-11"
+        }
+      }
     },
     {
       "id": "sgo27",
@@ -7118,7 +8192,7 @@ window.RISE_DATA = {
         "Surgical films"
       ],
       "url": "https://www.sgo.org/events/abstracts/",
-      "guideline": null,
+      "guideline": "https://www.sgo.org/events/abstracts/",
       "evidence": "official",
       "note": "Official extended regular abstract deadline September 21, 2026. Verify submission categories with the organizer.",
       "flag": null,
@@ -7131,10 +8205,19 @@ window.RISE_DATA = {
       "fieldSources": {
         "deadline": {
           "url": "https://www.sgo.org/events/abstracts/",
-          "checked_at": "2026-11-02",
-          "verified_by": "RISE direct inspection of 2027 official conference submission dates",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "source_quote": "SGO 2027: Deadline Extended: Submit Your Abstract by Monday, September 21, 2026, at 11:59 p.m. CT.",
-          "confidence": "direct_official_edition_statement"
+          "confidence": "direct_official_edition_statement",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-21"
+        },
+        "open": {
+          "url": "https://www.sgo.org/events/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-07-13"
         }
       }
     },
@@ -7197,7 +8280,10 @@ window.RISE_DATA = {
           "verified_by": "RISE direct official-site verification",
           "source_quote": "The deadline to submit abstracts is January 4, 2027 11:59 pm EST."
         }
-      }
+      },
+      "additionalSources": [
+        "https://sheaspring.org/about/faqs/"
+      ]
     },
     {
       "id": "shm27",
@@ -7209,11 +8295,11 @@ window.RISE_DATA = {
       "city": "Las Vegas, NV",
       "open": "2026-09-11",
       "deadline": "2026-11-23",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
-      "fee": "$55 per abstract (RISE tracker)",
+      "fee": "$55 per abstract",
       "types": [
         "Research",
         "Clinical vignette",
@@ -7223,12 +8309,22 @@ window.RISE_DATA = {
       "url": "https://shmconverge.hospitalmedicine.org/",
       "guideline": null,
       "evidence": "official",
-      "note": "Main conference March 31–April 2; pre-courses March 30.",
+      "note": "The submission portal confirms November 23 as the deadline. Accepted abstracts require in-person presentation.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
       "presentationFormats": [],
-      "researchOpportunity": "Hospital medicine and scholarly practice"
+      "researchOpportunity": "Hospital medicine and scholarly practice",
+      "submissionSource": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=EQLVXWNI",
+      "fieldSources": {
+        "deadline": {
+          "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=EQLVXWNI",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "SHM Converge 2027 submission portal"
+        }
+      }
     },
     {
       "id": "sid27",
@@ -7283,14 +8379,14 @@ window.RISE_DATA = {
       "start": "2027-02-24",
       "end": "2027-02-28",
       "city": "Toronto, ON, Canada",
-      "open": null,
+      "open": "2026-08-03",
       "deadline": "2026-10-02",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
-      "guideline": "https://www.sio-central.org/abstracts",
+      "guideline": "https://www.sio-central.org/Events/Annual-Scientific-Meeting/Abstracts",
       "flag": null,
       "tags": [
         "trainee"
@@ -7302,7 +8398,7 @@ window.RISE_DATA = {
       ],
       "url": "https://www.sio-central.org/SIOToronto",
       "evidence": "official",
-      "note": "Flagship international interventional oncology meeting in Toronto, Canada (February 24–28, 2027). SIO confirmed regular abstracts due October 2, 2026; an exact original opening date has not been verified. The regular abstract deadline is closed.",
+      "note": "The regular call is listed in the Important Dates and Deadlines table on the abstract page.",
       "fieldSources": {
         "start": {
           "url": "https://www.sio-central.org/SIOToronto",
@@ -7319,11 +8415,18 @@ window.RISE_DATA = {
           "confidence": "direct_official_edition_statement"
         },
         "deadline": {
-          "url": "https://multibriefs.com/briefs/sio/SIO091026.php",
-          "checked_at": "2026-11-23",
-          "verified_by": "RISE manual review of official 2027/2028 organizer publication",
-          "source_quote": "SIO 2027 abstract submissions are open; submit by 2 October [2026].",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.sio-central.org/Events/Annual-Scientific-Meeting/Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Important Dates and Deadlines, regular abstract rows"
+        },
+        "open": {
+          "url": "https://www.sio-central.org/Events/Annual-Scientific-Meeting/Abstracts",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Important Dates and Deadlines, regular abstract rows"
         }
       }
     },
@@ -7372,20 +8475,23 @@ window.RISE_DATA = {
           "confidence": "direct_official_edition_statement"
         },
         "open": {
-          "url": "https://www.sirmeeting.org/aaStatic.asp?SFP=VkxBUVhVSlFAMjY2MjlATWVldGluZyBpbmZvcm1hdGlvbiAtIERhdGVzIHRvIGtub3c",
-          "checked_at": "2026-11-23",
-          "verified_by": "RISE manual review of official 2027/2028 organizer publication",
-          "source_quote": "July 27, 2026 — Call for Abstracts opens",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.sirmeeting.org/aaStatic.asp?SFP=Uk1WUVNXQlNAMjY2MjVAQ2FsbCBmb3IgYWJzdHJhY3RzIC0gRkFR",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-07-27"
         },
         "deadline": {
-          "url": "https://www.sirweb.org/publications/news/deadline-for-sir-2027-annual-scientific-meeting-abstracts-approaching/",
-          "checked_at": "2026-11-23",
-          "verified_by": "RISE manual review of official 2027/2028 organizer publication",
-          "source_quote": "Regular abstracts must be submitted by Thursday, Sept. 24, 2026 at 5 p.m. ET.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://www.sirmeeting.org/aaStatic.asp?SFP=Uk1WUVNXQlNAMjY2MjVAQ2FsbCBmb3IgYWJzdHJhY3RzIC0gRkFR",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-24"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.sirmeeting.org/aaStatic.asp?SFP=Uk1WUVNXQlNAMjY2MjVAQ2FsbCBmb3IgYWJzdHJhY3RzIC0gRkFR"
+      ]
     },
     {
       "id": "sir28",
@@ -7413,9 +8519,9 @@ window.RISE_DATA = {
         "Scientific research",
         "Educational exhibits"
       ],
-      "url": "https://www.sirmeeting.org/aaStatic.asp?SFP=VkxBUVhVSlFAMjY2MjlATWVldGluZyBpbmZvcm1hdGlvbiAtIERhdGVzIHRvIGtub3c",
+      "url": "https://www.sirweb.org/education/events/sir-2028-annual-scientific-meeting/",
       "evidence": "official",
-      "note": "SIR has officially announced March 18–22, 2028 in Philadelphia. Regular 2028 abstract opening and deadline have not been published; do not carry over 2027 dates.",
+      "note": "SIR lists the Philadelphia meeting for March 18–22, 2028. The 2027 submission window belongs to the Los Angeles meeting.",
       "fieldSources": {
         "start": {
           "url": "https://www.sirmeeting.org/aaStatic.asp?SFP=VkxBUVhVSlFAMjY2MjlATWVldGluZyBpbmZvcm1hdGlvbiAtIERhdGVzIHRvIGtub3c",
@@ -7448,7 +8554,7 @@ window.RISE_DATA = {
         "Clinical research",
         "Translational immuno-oncology"
       ],
-      "url": "https://www.sitcancer.org/edu/41st-annual-meeting/archive",
+      "url": "https://www.sitcancer.org/2027/home",
       "evidence": "official",
       "note": "Includes annual meeting and pre-conference programs; abstract submissions not yet confirmed.",
       "venue": "Gaylord National Resort and Convention Center",
@@ -7473,7 +8579,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-10",
           "verified_by": "Official organizer"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.sitcancer.org/edu/41st-annual-meeting/archive"
+      ]
     },
     {
       "id": "smfm27",
@@ -7542,17 +8651,17 @@ window.RISE_DATA = {
       "end": "2027-06-08",
       "city": "Washington, DC",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2027-01-11",
+      "deadlineTime": "11:59 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
-      "url": "https://www.snmmi.org/",
-      "guideline": null,
+      "url": "https://snmmi.org/AM/AM/Scientific-Program/Post_Abstracts.aspx?hkey=78ce72fc-6bed-4475-8cda-7bebc806ae76",
+      "guideline": "https://snmmi.org/AM/AM/Scientific-Program/Post_Abstracts.aspx?hkey=78ce72fc-6bed-4475-8cda-7bebc806ae76",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "Technologist and physician or scientist submissions close January 11. The technologist student deadline is February 11 at 11:59 PM ET.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7569,8 +8678,19 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "deadline": {
+          "url": "https://snmmi.org/AM/AM/Scientific-Program/Post_Abstracts.aspx?hkey=78ce72fc-6bed-4475-8cda-7bebc806ae76",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Technologist and physician/scientist submissions"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.snmmi.org/",
+        "https://snmmi.org/Web/Web/News/Alerts/Abstract%20Deadline%20Extended.aspx"
+      ]
     },
     {
       "id": "soap27",
@@ -7620,17 +8740,17 @@ window.RISE_DATA = {
       "end": "2027-05-08",
       "city": "Chicago, IL",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2026-11-30",
+      "deadlineTime": "5:00 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
       "fee": null,
       "types": [],
       "url": "https://sobp.org/sobp-annual-meeting/",
-      "guideline": null,
+      "guideline": "https://sobp.societyconference.com/v2/",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "The society extended the oral and poster abstract deadline to November 30. Select Submissions on the meeting portal to view the schedule.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7647,6 +8767,13 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "deadline": {
+          "url": "https://sobp.societyconference.com/v2/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Submissions, Oral and Poster Abstracts, extended deadline"
         }
       }
     },
@@ -7745,7 +8872,7 @@ window.RISE_DATA = {
       "end": "2027-09-15",
       "city": "Denver, CO",
       "open": null,
-      "deadline": null,
+      "deadline": "2027-02-09",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -7753,9 +8880,9 @@ window.RISE_DATA = {
       "fee": null,
       "types": [],
       "url": "https://stfm.org/conferences/generalinformation/future-dates/",
-      "guideline": null,
+      "guideline": "https://stfm.org/conferences/cpqi/callforpresentations/",
       "evidence": "official",
-      "note": "2027 meeting dates checked against the linked official organizer page. Abstract submission details not populated unless explicitly confirmed.",
+      "note": "This call covers practice and quality improvement research.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7772,8 +8899,18 @@ window.RISE_DATA = {
           "checked_at": "2026-10-11",
           "verified_by": "RISE conference-coverage audit",
           "source_quote": "Official 2027 meeting dates"
+        },
+        "deadline": {
+          "url": "https://stfm.org/conferences/cpqi/callforpresentations/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Research proposals"
         }
-      }
+      },
+      "additionalSources": [
+        "https://stfm.org/conferences/cpqi/overview/"
+      ]
     },
     {
       "id": "stfm-spring27",
@@ -7795,7 +8932,7 @@ window.RISE_DATA = {
         "Trainee works-in-progress research posters"
       ],
       "url": "https://stfm.org/conferences/annual/overview/",
-      "guideline": "https://www.stfm.org/annualcfp",
+      "guideline": "https://stfm.org/conferences/annual/call-for-presentations/",
       "evidence": "official",
       "note": "2027 fellow/resident/student completed or works-in-progress research poster call closes January 4, 2027. The general session proposal call is separate. Exact research poster opening date not verified.",
       "flag": null,
@@ -7816,13 +8953,16 @@ window.RISE_DATA = {
           "source_quote": "Official 2027 meeting dates"
         },
         "deadline": {
-          "url": "https://www.stfm.org/annualcfp",
-          "checked_at": "2026-12-09",
-          "verified_by": "RISE direct review of official edition-specific organizer page",
-          "source_quote": "Fellow, Resident, and Student Completed or Works-in-Progress Research Posters: January 4, 2027.",
-          "confidence": "direct_official_edition_statement"
+          "url": "https://stfm.org/conferences/annual/call-for-presentations/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2027-01-04"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.stfm.org/annualcfp"
+      ]
     },
     {
       "id": "sts27",
@@ -7882,9 +9022,9 @@ window.RISE_DATA = {
       "start": "2027-02-17",
       "end": "2027-02-20",
       "city": "Orlando, FL",
-      "open": null,
+      "open": "2026-08-18",
       "deadline": "2026-10-09",
-      "deadlineTime": null,
+      "deadlineTime": "11:59 PM CT",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -7897,7 +9037,7 @@ window.RISE_DATA = {
       "url": "https://cibmtr.org/CIBMTR/Meetings/Tandem-Meetings",
       "guideline": null,
       "evidence": "official",
-      "note": "Main scientific meeting Feb 17–20, with Feb 16 preconference; abstract deadline not confirmed. CIBMTR confirms 2027 Tandem regular abstracts due Friday, October 9, 2026. The Tandem organizer's abstract page may still show 2026-cycle historical dates; avoid importing them.",
+      "note": "The main scientific meeting is February 17–20. Preconference activities start February 16.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -7905,11 +9045,18 @@ window.RISE_DATA = {
       "submissionSource": "https://www.tandemmeetings.com/Abstracts/Abstract-Information",
       "fieldSources": {
         "deadline": {
-          "url": "https://cibmtr.org/",
-          "checked_at": "2026-10-12",
-          "verified_by": "RISE manual official-source audit",
-          "source_quote": "Please submit your 2027 Tandem Meetings abstracts by Friday, October 9, 2026.",
-          "confidence": "explicit_statement"
+          "url": "https://www.tandemmeetings.com/Abstracts/Abstract-Information",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular scientific abstracts schedule"
+        },
+        "open": {
+          "url": "https://www.tandemmeetings.com/Abstracts/Abstract-Information",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular scientific abstracts schedule"
         }
       }
     },
@@ -7928,9 +9075,9 @@ window.RISE_DATA = {
         "Clinical trials",
         "Cardiovascular devices"
       ],
-      "url": "https://www.tctmd.com/node/50962",
+      "url": "https://www.tctconference.com/",
       "evidence": "official",
-      "note": "Transcatheter Cardiovascular Therapeutics meeting. Future abstract submission windows have not yet been confirmed.",
+      "note": "The TCT site confirms the San Francisco meeting dates. The regular submission window still needs verification.",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -7952,7 +9099,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-10",
           "verified_by": "Official organizer"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.tctmd.com/node/50962"
+      ]
     },
     {
       "id": "uscap27",
@@ -7974,13 +9124,22 @@ window.RISE_DATA = {
         "Pathology science"
       ],
       "url": "https://uscap.org/abstracts/",
-      "guideline": null,
+      "guideline": "https://uscap.org/abstracts/",
       "evidence": "official",
       "note": "Abstract deadline has passed. Previously presented/published work is restricted.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
-      "presentationFormats": []
+      "presentationFormats": [],
+      "fieldSources": {
+        "deadline": {
+          "url": "https://uscap.org/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-09-24"
+        }
+      }
     },
     {
       "id": "vam27",
@@ -8160,8 +9319,8 @@ window.RISE_DATA = {
       "end": "2026-11-21",
       "city": "New York, NY",
       "open": null,
-      "deadline": null,
-      "deadlineTime": null,
+      "deadline": "2026-09-30",
+      "deadlineTime": "5:00 PM ET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -8169,10 +9328,10 @@ window.RISE_DATA = {
       "types": [
         "Research abstracts (confirm society-specific submission rules)"
       ],
-      "url": "https://vascular.org/vascular-specialists/meetings",
-      "guideline": null,
+      "url": "https://www.veithsymposium.org/current/assoc_program.php",
+      "guideline": "https://frankjveithsociety.com/coming-soon-details-on-the-fjvis-session-at-the-veithsymposium-associate-faculty-program/",
       "evidence": "official",
-      "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
+      "note": "The deadline applies to the Associate Faculty Global Podium Presentations Program, which welcomes residents and fellows.",
       "flag": null,
       "tags": [
         "resident-relevant"
@@ -8190,8 +9349,18 @@ window.RISE_DATA = {
           "url": "https://vascular.org/vascular-specialists/meetings",
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
+        },
+        "deadline": {
+          "url": "https://frankjveithsociety.com/coming-soon-details-on-the-fjvis-session-at-the-veithsymposium-associate-faculty-program/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Associate Faculty presentations"
         }
-      }
+      },
+      "additionalSources": [
+        "https://myemail.constantcontact.com/Why-You-Should-Attend-VEITHsymposium.html?aid=4DVukYFMGZQ&soid=1101501104064"
+      ]
     },
     {
       "id": "vesswinter27",
@@ -8211,10 +9380,10 @@ window.RISE_DATA = {
       "types": [
         "Research abstracts (confirm society-specific submission rules)"
       ],
-      "url": "https://vascular.org/vascular-specialists/meetings",
+      "url": "https://vesurgery.org/meetings/winter/",
       "guideline": null,
       "evidence": "official",
-      "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
+      "note": "The organizer’s winter meeting page no longer shows the original abstract call. The January submission deadline on the VESS home page belongs to the separate Vascular Annual Meeting.",
       "flag": null,
       "tags": [
         "resident-relevant"
@@ -8254,7 +9423,7 @@ window.RISE_DATA = {
         "Scientific program / submission categories to confirm"
       ],
       "url": "https://www.ilds.org/what-we-do/world-congress-of-dermatology/wcd2027/",
-      "guideline": "https://www.wcd2027guadalajara.org/scientific-programme/abstract-submission/",
+      "guideline": "https://www.wcd2027guadalajara.org/scientific-programme/regular-abstract-submission/",
       "evidence": "official",
       "note": "2027 meeting dates confirmed by the organizing society. Regular abstract submission eligibility/deadline must be checked on the official page; other proposal deadlines are not automatically abstract deadlines. 2027 congress official FAQ verifies abstract submissions closed October 12, 2026. Official February 12 announcement says submissions were already open on that date, but does not establish exact opening day.",
       "flag": null,
@@ -8279,7 +9448,11 @@ window.RISE_DATA = {
           "source_quote": "Abstract submission period closed on 12 October 2026. No new abstracts can be submitted.",
           "confidence": "direct_official_statement"
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.wcd2027guadalajara.org/scientific-programme/abstract-submission/",
+        "https://www.wcd2027guadalajara.org/faqs/"
+      ]
     },
     {
       "id": "wcn27",
@@ -8298,7 +9471,7 @@ window.RISE_DATA = {
       "fee": null,
       "types": [],
       "url": "https://www.theisn.org/wcn/",
-      "guideline": null,
+      "guideline": "https://www.theisn.org/wcn/about/deadlines/",
       "evidence": "official",
       "note": "Flagship World Congress of Nephrology. Abstract deadline Oct 28, 2026; travel-grant application deadline Oct 31. World Congress of Nephrology 2027 abstract submissions: submissions open 2026-06-22.",
       "flag": null,
@@ -8319,16 +9492,20 @@ window.RISE_DATA = {
           "source_quote": "Official 2027 meeting dates"
         },
         "deadline": {
-          "url": "https://www.theisn.org/wcn/",
-          "checked_at": "2026-10-11",
-          "verified_by": "RISE official abstract page audit"
+          "url": "https://www.theisn.org/wcn/about/deadlines/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-28",
+          "source_quote": "October 28 Abstract submission deadline"
         },
         "open": {
-          "url": "https://www.theisn.org/wcn/abstracts/",
-          "checked_at": "2026-10-13",
-          "verified_by": "RISE official-source opening-date audit",
-          "source_quote": "Important dates: Submission opens June 22, 2026; Submission deadline October 28, 2026",
-          "confidence": "explicit_statement"
+          "url": "https://www.theisn.org/wcn/about/deadlines/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submissions open 2026-06-22",
+          "source_quote": "June 22 Abstract submission opens"
         }
       }
     },
@@ -8340,8 +9517,8 @@ window.RISE_DATA = {
       "start": "2027-11-16",
       "end": "2027-11-20",
       "city": "Bali, Indonesia",
-      "open": null,
-      "deadline": null,
+      "open": "2026-11-16",
+      "deadline": "2027-06-30",
       "deadlineTime": null,
       "limit": null,
       "limitType": null,
@@ -8351,9 +9528,9 @@ window.RISE_DATA = {
         "Scientific program / submission categories to confirm"
       ],
       "url": "https://wfns.org/events/14/wfns-events/370/wfns-2027-the-20th-world-congress-of-neurosurgery",
-      "guideline": null,
+      "guideline": "https://www.wfns2027bali.org/submission",
       "evidence": "official",
-      "note": "2027 meeting dates confirmed by the organizing society. Regular abstract submission eligibility/deadline must be checked on the official page; other proposal deadlines are not automatically abstract deadlines.",
+      "note": "The deadline applies to free paper abstracts.",
       "flag": null,
       "tags": null,
       "submissionCategoriesVerified": false,
@@ -8368,6 +9545,20 @@ window.RISE_DATA = {
           "url": "https://wfns.org/events/14/wfns-events/370/wfns-2027-the-20th-world-congress-of-neurosurgery",
           "checked_at": "2026-10-24",
           "verified_by": "Official society page review"
+        },
+        "open": {
+          "url": "https://www.wfns2027bali.org/submission",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Free paper abstract submission dates"
+        },
+        "deadline": {
+          "url": "https://www.wfns2027bali.org/submission",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Free paper abstract submission dates"
         }
       }
     },
@@ -8381,7 +9572,7 @@ window.RISE_DATA = {
       "city": "Kyoto, Japan",
       "open": null,
       "deadline": "2026-10-19",
-      "deadlineTime": null,
+      "deadlineTime": "23:59 CET",
       "limit": null,
       "limitType": null,
       "limitNote": null,
@@ -8390,7 +9581,7 @@ window.RISE_DATA = {
         "Research abstracts (confirm society-specific submission rules)"
       ],
       "url": "https://worldglaucomacongress.org/",
-      "guideline": null,
+      "guideline": "https://worldglaucomacongress.org/abstracts/",
       "evidence": "official",
       "note": "The WGC 2027 regular abstract deadline was October 19, 2026. Organizer published only July 2026 (month) for submission opening; precise day unknown.",
       "flag": null,
@@ -8412,17 +9603,18 @@ window.RISE_DATA = {
           "verified_by": "Official society meeting calendar"
         },
         "deadline": {
-          "url": "https://worldglaucomacongress.org/",
-          "checked_at": "2026-10-24",
-          "verified_by": "WGC official 2027 program",
-          "source_quote": "Abstract submissions closing: October 19, 2026"
+          "url": "https://worldglaucomacongress.org/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
+          "precision": "day",
+          "source_summary": "Regular submission deadline 2026-10-19"
         },
         "openMonth": {
-          "url": "https://worldglaucomacongress.org/",
-          "checked_at": "2026-10-24",
-          "verified_by": "WGC official 2027 program",
+          "url": "https://worldglaucomacongress.org/abstracts/",
+          "checked_at": "2026-12-30",
+          "verified_by": "RISE manual review of organizer materials",
           "precision": "month",
-          "source_quote": "Registration & Abstracts submission opening: July 2026"
+          "source_summary": "Opening month 2026-07"
         }
       },
       "openMonth": "2026-07"
@@ -8445,7 +9637,7 @@ window.RISE_DATA = {
       "types": [
         "Research abstracts (confirm society-specific submission rules)"
       ],
-      "url": "https://vascular.org/vascular-specialists/meetings",
+      "url": "https://womensvascular.org/",
       "guideline": null,
       "evidence": "official",
       "note": "Society meeting dates confirmed; regular abstract deadline not published or not independently verified.",
@@ -8467,7 +9659,10 @@ window.RISE_DATA = {
           "checked_at": "2026-10-24",
           "verified_by": "Official society meeting calendar"
         }
-      }
+      },
+      "additionalSources": [
+        "https://womensvascular.org/abstracts/"
+      ]
     }
   ],
   "awards": [
